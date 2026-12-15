@@ -1,0 +1,37 @@
+{
+ "version": "1.0.0",
+ "date": "2026-11-26",
+ "title": "Pool chlorine dose per 1 ppm, 8 products",
+ "title_long": "Pool chlorine dose to raise free chlorine by 1 ppm, with the stabilizer (CYA) and calcium each product adds: liquid chlorine, bleach, cal-hypo, dichlor and trichlor",
+ "subtitle": "Amount per 10,000 US gal and per m³ for +1 ppm FC, plus CYA and calcium added",
+ "description": "How much of each common pool chlorine product raises free chlorine by 1 ppm (1 mg/L as Cl2): liquid chlorine 10 % and 12.5 % (trade percent), household bleach 6 % and 8.25 % (weight % NaOCl), calcium hypochlorite 65 % and 73 %, dichlor 56 % and trichlor 90 % (weight % available chlorine). For each product: grams of available chlorine per litre (liquids), the dose per 10,000 US gallons (US fl oz or oz), per m³ and per 10 m³ (mL or g), the available chlorine of the pure compound, and how much stabilizer (cyanuric acid) or calcium hardness (as CaCO3) each 1 ppm of chlorine leaves in the water. Computed by stoichiometry from the CIAAW 2024 standard atomic weights and the available-chlorine definitions; the density of bleach is interpolated in the OxyChem Sodium Hypochlorite Handbook (Table 2). The table behind the pool chlorine calculator on zhukovskyi.space and the PoolPro app.",
+ "keywords": ["pool chlorine", "free chlorine", "ppm", "sodium hypochlorite", "bleach", "calcium hypochlorite", "trichlor", "dichlor", "cyanuric acid", "pool chemistry"],
+ "page": "https://zhukovskyi.space/calculators/pool/how-much-chlorine-to-add.html",
+ "calculator": "https://zhukovskyi.space/calculators/pool/how-much-chlorine-to-add.html",
+ "app": ["PoolPro", "https://zhukovskyi.space/apps/poolpro/"],
+ "sources": [
+  "https://www.ciaaw.org/abridged-atomic-weights.htm",
+  "https://www.forceflowscales.com/downloads/chemical-safety/hypochlorite/Hypo_Handbook_Oxy_Chem.pdf"
+ ],
+ "files": ["pool-chlorine-dose.csv", "pool-chlorine-dose.json"],
+ "columns": [
+  ["product_id", "string", "", "Short id, the same as the calculator uses (liquid10, bleach6, calhypo65 …)."],
+  ["product", "string", "", "Product as sold, with its common label strength."],
+  ["form", "string", "", "liquid or solid."],
+  ["active_compound", "string", "", "The chlorine compound: NaOCl, Ca(OCl)2, sodium dichloroisocyanurate dihydrate, trichloroisocyanuric acid."],
+  ["label_strength_pct", "numeric", "%", "The strength printed on the label, on the basis in strength_basis."],
+  ["strength_basis", "string", "", "What the label percent means: trade % (g available chlorine per 100 mL), weight % NaOCl, or weight % available chlorine."],
+  ["specific_gravity", "numeric", "", "Bleach only: specific gravity at 60 °F interpolated in OxyChem Table 2. Empty where not needed."],
+  ["available_chlorine_g_per_l", "numeric", "g/L", "Liquids: grams of available chlorine (as Cl2) per litre."],
+  ["available_chlorine_wt_pct", "numeric", "%", "Weight % available chlorine: the label value for solids, g/L ÷ (10 × SG) for bleach; empty for trade-percent liquids (density not given)."],
+  ["pure_compound_available_chlorine_pct", "numeric", "%", "Available chlorine of the pure active compound, from molar masses (upper bound for the label)."],
+  ["dose_per_10000_usgal", "numeric", "US fl oz or oz", "Amount that raises free chlorine by 1 ppm in 10,000 US gallons: US fl oz for liquids, avoirdupois oz for solids."],
+  ["dose_unit_us", "string", "", "US fl oz or oz (weight)."],
+  ["dose_per_m3", "numeric", "mL or g", "Amount that raises 1 m³ (1,000 L) by 1 ppm: mL for liquids, g for solids."],
+  ["dose_per_10_m3", "numeric", "mL or g", "The same for 10 m³."],
+  ["dose_unit_metric", "string", "", "mL or g."],
+  ["cya_ppm_per_ppm_fc", "numeric", "ppm per ppm", "Cyanuric acid (stabilizer) added with each 1 ppm of free chlorine; 0 for unstabilized products."],
+  ["calcium_hardness_ppm_per_ppm_fc", "numeric", "ppm CaCO3 per ppm", "Calcium hardness (as CaCO3) added with each 1 ppm of free chlorine; 0 except cal-hypo."]
+ ],
+ "notice": "All values computed by the author; the bleach densities are interpolated in the OxyChem Sodium Hypochlorite Handbook, which is not covered by this licence."
+}

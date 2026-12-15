@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-26",
+  "title": "Un-ionized ammonia (NH3) % by pH and temperature",
+  "title_long": "Un-ionized ammonia (NH3) as a percentage of total ammonia by pH (6.0–9.0) and temperature (0–30 °C), Emerson et al. (1975) equation as used by US EPA",
+  "subtitle": "Free NH3 share of total ammonia: pH 6.0–9.0 × 0–30 °C, 961 rows",
+  "description": "The share of total ammonia (NH3 + NH4+) present as toxic un-ionized ammonia (NH3) in fresh water, for every 0.1 pH unit from 6.0 to 9.0 and every whole degree from 0 to 30 °C (961 rows), with the temperature in °F and the pKa of the ammonium ion. Computed with the equation of Emerson, Russo, Lund and Thurston (1975), pKa = 0.09018 + 2729.92 / (273.2 + t) (t in °C) and NH3 % = 100 / (1 + 10^(pKa − pH)), written exactly as US EPA prints it in its ammonia criteria documents (1999 Update, EPA-822-R-99-014; 2013 freshwater criteria, EPA-822-R-13-001). Every value is computed; it reproduces all 38 cells checked against the Emerson et al. table reproduced in EPA's 1984 ammonia criteria document. Aquarium and pond test kits report total ammonia: multiply a reading by the percentage here to get free NH3. The table behind the ammonia chart on zhukovskyi.space and the TankLog aquarium app. Fresh water only (zero salinity); no toxicity thresholds are included.",
+  "keywords": ["ammonia", "un-ionized ammonia", "free ammonia", "NH3", "ammonium", "pKa", "aquarium", "aquaculture", "water quality", "Emerson 1975"],
+  "page": "https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html",
+  "calculator": "https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html",
+  "app": ["TankLog", "https://zhukovskyi.space/apps/tanklog/"],
+  "sources": [
+    "https://doi.org/10.1139/f75-274",
+    "https://19january2021snapshot.epa.gov/sites/static/files/2015-08/documents/aquatic-life-ambient-water-quality-criteria-for-ammonia-freshwater-2013.pdf",
+    "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/docs/cmnt081712/srcsd/usepa99update.pdf",
+    "https://19january2021snapshot.epa.gov/sites/static/files/2019-02/documents/ambient-wqc-ammonia-1984.pdf"
+  ],
+  "files": ["aquarium-ammonia-fraction.csv", "aquarium-ammonia-fraction.json"],
+  "columns": [
+    ["temp_c", "integer", "°C", "Water temperature, 0 to 30 in steps of 1."],
+    ["temp_f", "numeric", "°F", "The same temperature in Fahrenheit: temp_c × 9/5 + 32."],
+    ["ph", "numeric", "", "pH, 6.0 to 9.0 in steps of 0.1."],
+    ["pka", "numeric", "", "pKa of NH4+ at this temperature: 0.09018 + 2729.92 / (273.2 + temp_c) (Emerson et al. 1975, as printed by US EPA)."],
+    ["nh3_pct", "numeric", "%", "Un-ionized ammonia as a percentage of total ammonia: 100 / (1 + 10^(pka − ph)), 4 significant figures."]
+  ],
+  "notice": "All values computed by the author from the Emerson et al. (1975) equation; the published table values quoted in check.py are used only to check it."
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Vapour pressure deficit (VPD) table by air temperature and relative humidity, with leaf VPD and dew point, from FAO-56 Eq. 11"
+version: "1.0.0"
+date-released: 2026-11-26
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24547085"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/vpd-table"
+abstract: "Vapour pressure deficit for every whole degree from 15 to 35 °C and every 5 % relative humidity from 30 to 90 % (273 rows): saturation vapour pressure e°(T) from FAO Irrigation and Drainage Paper 56, Eq. 11 (Allen et al., 1998), the actual vapour pressure, the air VPD (leaf at air temperature), the leaf VPD for a leaf 2 °C cooler than the air (the default of the GrowLab app), and the dew point. Every value is computed; the formula reproduces all 21 e° values FAO prints in Annex 2, Table 2.3 for 15–35 °C to the third decimal. The table behind the VPD chart on zhukovskyi.space and the GrowLab hydroponics app. No target bands are included: crop VPD targets are guidance, not data."
+keywords:
+  - "vapour pressure deficit"
+  - "VPD"
+  - "VPD chart"
+  - "relative humidity"
+  - "saturation vapour pressure"
+  - "FAO-56"
+  - "dew point"
+  - "leaf temperature"
+  - "greenhouse"
+  - "hydroponics"

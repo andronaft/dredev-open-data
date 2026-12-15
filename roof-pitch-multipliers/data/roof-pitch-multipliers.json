@@ -1,0 +1,276 @@
+{
+ "title": "Roof pitch multipliers: 1/12 to 24/12",
+ "version": "1.0.0",
+ "license": "CC-BY-4.0",
+ "url": "https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html",
+ "sources": {
+  "formulas": "right-triangle geometry: slope factor = √(12² + rise²) ÷ 12, hip/valley factor = √(2 × 12² + rise²) ÷ 12, angle = atan(rise ÷ 12)",
+  "same_as": "RoofCalc app (roof.dart Pitch.factor, Pitch.hipFactor) and dredev-tools calc_math.py"
+ },
+ "rows": [
+  {
+   "pitch": "1/12",
+   "rise_in": 1,
+   "run_in": 12,
+   "angle_deg": 4.7636,
+   "grade_pct": 8.33,
+   "slope_factor": 1.00347,
+   "hip_valley_factor": 1.41667,
+   "common_rafter_in_per_ft_run": 12.0416,
+   "hip_rafter_in_per_ft_run": 17.0
+  },
+  {
+   "pitch": "2/12",
+   "rise_in": 2,
+   "run_in": 12,
+   "angle_deg": 9.4623,
+   "grade_pct": 16.67,
+   "slope_factor": 1.01379,
+   "hip_valley_factor": 1.424,
+   "common_rafter_in_per_ft_run": 12.1655,
+   "hip_rafter_in_per_ft_run": 17.088
+  },
+  {
+   "pitch": "3/12",
+   "rise_in": 3,
+   "run_in": 12,
+   "angle_deg": 14.0362,
+   "grade_pct": 25.0,
+   "slope_factor": 1.03078,
+   "hip_valley_factor": 1.43614,
+   "common_rafter_in_per_ft_run": 12.3693,
+   "hip_rafter_in_per_ft_run": 17.2337
+  },
+  {
+   "pitch": "4/12",
+   "rise_in": 4,
+   "run_in": 12,
+   "angle_deg": 18.4349,
+   "grade_pct": 33.33,
+   "slope_factor": 1.05409,
+   "hip_valley_factor": 1.45297,
+   "common_rafter_in_per_ft_run": 12.6491,
+   "hip_rafter_in_per_ft_run": 17.4356
+  },
+  {
+   "pitch": "5/12",
+   "rise_in": 5,
+   "run_in": 12,
+   "angle_deg": 22.6199,
+   "grade_pct": 41.67,
+   "slope_factor": 1.08333,
+   "hip_valley_factor": 1.47432,
+   "common_rafter_in_per_ft_run": 13.0,
+   "hip_rafter_in_per_ft_run": 17.6918
+  },
+  {
+   "pitch": "6/12",
+   "rise_in": 6,
+   "run_in": 12,
+   "angle_deg": 26.5651,
+   "grade_pct": 50.0,
+   "slope_factor": 1.11803,
+   "hip_valley_factor": 1.5,
+   "common_rafter_in_per_ft_run": 13.4164,
+   "hip_rafter_in_per_ft_run": 18.0
+  },
+  {
+   "pitch": "7/12",
+   "rise_in": 7,
+   "run_in": 12,
+   "angle_deg": 30.2564,
+   "grade_pct": 58.33,
+   "slope_factor": 1.1577,
+   "hip_valley_factor": 1.5298,
+   "common_rafter_in_per_ft_run": 13.8924,
+   "hip_rafter_in_per_ft_run": 18.3576
+  },
+  {
+   "pitch": "8/12",
+   "rise_in": 8,
+   "run_in": 12,
+   "angle_deg": 33.6901,
+   "grade_pct": 66.67,
+   "slope_factor": 1.20185,
+   "hip_valley_factor": 1.56347,
+   "common_rafter_in_per_ft_run": 14.4222,
+   "hip_rafter_in_per_ft_run": 18.7617
+  },
+  {
+   "pitch": "9/12",
+   "rise_in": 9,
+   "run_in": 12,
+   "angle_deg": 36.8699,
+   "grade_pct": 75.0,
+   "slope_factor": 1.25,
+   "hip_valley_factor": 1.60078,
+   "common_rafter_in_per_ft_run": 15.0,
+   "hip_rafter_in_per_ft_run": 19.2094
+  },
+  {
+   "pitch": "10/12",
+   "rise_in": 10,
+   "run_in": 12,
+   "angle_deg": 39.8056,
+   "grade_pct": 83.33,
+   "slope_factor": 1.30171,
+   "hip_valley_factor": 1.64148,
+   "common_rafter_in_per_ft_run": 15.6205,
+   "hip_rafter_in_per_ft_run": 19.6977
+  },
+  {
+   "pitch": "11/12",
+   "rise_in": 11,
+   "run_in": 12,
+   "angle_deg": 42.5104,
+   "grade_pct": 91.67,
+   "slope_factor": 1.35657,
+   "hip_valley_factor": 1.68531,
+   "common_rafter_in_per_ft_run": 16.2788,
+   "hip_rafter_in_per_ft_run": 20.2237
+  },
+  {
+   "pitch": "12/12",
+   "rise_in": 12,
+   "run_in": 12,
+   "angle_deg": 45.0,
+   "grade_pct": 100.0,
+   "slope_factor": 1.41421,
+   "hip_valley_factor": 1.73205,
+   "common_rafter_in_per_ft_run": 16.9706,
+   "hip_rafter_in_per_ft_run": 20.7846
+  },
+  {
+   "pitch": "13/12",
+   "rise_in": 13,
+   "run_in": 12,
+   "angle_deg": 47.2906,
+   "grade_pct": 108.33,
+   "slope_factor": 1.47432,
+   "hip_valley_factor": 1.78146,
+   "common_rafter_in_per_ft_run": 17.6918,
+   "hip_rafter_in_per_ft_run": 21.3776
+  },
+  {
+   "pitch": "14/12",
+   "rise_in": 14,
+   "run_in": 12,
+   "angle_deg": 49.3987,
+   "grade_pct": 116.67,
+   "slope_factor": 1.53659,
+   "hip_valley_factor": 1.83333,
+   "common_rafter_in_per_ft_run": 18.4391,
+   "hip_rafter_in_per_ft_run": 22.0
+  },
+  {
+   "pitch": "15/12",
+   "rise_in": 15,
+   "run_in": 12,
+   "angle_deg": 51.3402,
+   "grade_pct": 125.0,
+   "slope_factor": 1.60078,
+   "hip_valley_factor": 1.88746,
+   "common_rafter_in_per_ft_run": 19.2094,
+   "hip_rafter_in_per_ft_run": 22.6495
+  },
+  {
+   "pitch": "16/12",
+   "rise_in": 16,
+   "run_in": 12,
+   "angle_deg": 53.1301,
+   "grade_pct": 133.33,
+   "slope_factor": 1.66667,
+   "hip_valley_factor": 1.94365,
+   "common_rafter_in_per_ft_run": 20.0,
+   "hip_rafter_in_per_ft_run": 23.3238
+  },
+  {
+   "pitch": "17/12",
+   "rise_in": 17,
+   "run_in": 12,
+   "angle_deg": 54.7824,
+   "grade_pct": 141.67,
+   "slope_factor": 1.73405,
+   "hip_valley_factor": 2.00174,
+   "common_rafter_in_per_ft_run": 20.8087,
+   "hip_rafter_in_per_ft_run": 24.0208
+  },
+  {
+   "pitch": "18/12",
+   "rise_in": 18,
+   "run_in": 12,
+   "angle_deg": 56.3099,
+   "grade_pct": 150.0,
+   "slope_factor": 1.80278,
+   "hip_valley_factor": 2.06155,
+   "common_rafter_in_per_ft_run": 21.6333,
+   "hip_rafter_in_per_ft_run": 24.7386
+  },
+  {
+   "pitch": "19/12",
+   "rise_in": 19,
+   "run_in": 12,
+   "angle_deg": 57.7244,
+   "grade_pct": 158.33,
+   "slope_factor": 1.87268,
+   "hip_valley_factor": 2.12296,
+   "common_rafter_in_per_ft_run": 22.4722,
+   "hip_rafter_in_per_ft_run": 25.4755
+  },
+  {
+   "pitch": "20/12",
+   "rise_in": 20,
+   "run_in": 12,
+   "angle_deg": 59.0362,
+   "grade_pct": 166.67,
+   "slope_factor": 1.94365,
+   "hip_valley_factor": 2.18581,
+   "common_rafter_in_per_ft_run": 23.3238,
+   "hip_rafter_in_per_ft_run": 26.2298
+  },
+  {
+   "pitch": "21/12",
+   "rise_in": 21,
+   "run_in": 12,
+   "angle_deg": 60.2551,
+   "grade_pct": 175.0,
+   "slope_factor": 2.01556,
+   "hip_valley_factor": 2.25,
+   "common_rafter_in_per_ft_run": 24.1868,
+   "hip_rafter_in_per_ft_run": 27.0
+  },
+  {
+   "pitch": "22/12",
+   "rise_in": 22,
+   "run_in": 12,
+   "angle_deg": 61.3895,
+   "grade_pct": 183.33,
+   "slope_factor": 2.08833,
+   "hip_valley_factor": 2.31541,
+   "common_rafter_in_per_ft_run": 25.0599,
+   "hip_rafter_in_per_ft_run": 27.7849
+  },
+  {
+   "pitch": "23/12",
+   "rise_in": 23,
+   "run_in": 12,
+   "angle_deg": 62.4472,
+   "grade_pct": 191.67,
+   "slope_factor": 2.16185,
+   "hip_valley_factor": 2.38193,
+   "common_rafter_in_per_ft_run": 25.9422,
+   "hip_rafter_in_per_ft_run": 28.5832
+  },
+  {
+   "pitch": "24/12",
+   "rise_in": 24,
+   "run_in": 12,
+   "angle_deg": 63.4349,
+   "grade_pct": 200.0,
+   "slope_factor": 2.23607,
+   "hip_valley_factor": 2.44949,
+   "common_rafter_in_per_ft_run": 26.8328,
+   "hip_rafter_in_per_ft_run": 29.3939
+  }
+ ]
+}

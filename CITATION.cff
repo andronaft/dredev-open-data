@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Dre Dev open data: reference tables for trades and hobbies"
+message: "Each dataset has its own DOI and CITATION.cff in its folder; please cite the dataset you used."
+type: dataset
+authors:
+  - given-names: Andrii
+    family-names: Zhukovskyi
+    website: "https://zhukovskyi.space/"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/"
+repository-code: "https://github.com/andronaft/dredev-open-data"
+keywords: [open data, HVAC, refrigerant, electrical, AWG, NEC, pool chemistry, aquarium, hydroponics, VPD, roofing, rebar, brewing]

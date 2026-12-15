@@ -1,0 +1,54 @@
+{
+  "title": "Global warming potential, ozone depletion potential and ASHRAE safety class of 22 refrigerants, as listed by US EPA",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-25",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>One row per refrigerant for the 22 refrigerants in the Dre Dev PT tables: the 100-year global warming potential exactly as US EPA prints it (with the basis EPA states: AR4, WMO 2022 or the SNAP list), the ozone depletion potential where there is one, and the ASHRAE Standard 34 safety class, each with the EPA page it was read on (read 12 November 2026). One publisher for every GWP, so values can be compared; makers' literature can differ by a unit or two. Companion to the refrigerant PT tables dataset.</p><p>GWP, ODP and class values are US federal government information (public domain in the US); the CC BY 4.0 licence covers the compilation and documentation.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/hvac/pt-chart/\">https://zhukovskyi.space/calculators/hvac/pt-chart/</a>. App: <a href=\"https://zhukovskyi.space/apps/hvac-charge/\">HVAC Charge</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "refrigerant",
+    "GWP",
+    "global warming potential",
+    "ozone depletion potential",
+    "ASHRAE 34",
+    "safety class",
+    "A2L",
+    "AIM Act",
+    "HFC",
+    "US EPA"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/hvac/pt-chart/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/refrigerant-gwp-safety",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

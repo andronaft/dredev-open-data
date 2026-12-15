@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AWG and kcmil wire sizes in mm², circular mils, diameter, nearest IEC 60228 size and DC resistance at 20 °C"
+version: "1.0.0"
+date-released: 2026-11-25
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24545621"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/electrical/awg-to-mm2.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/awg-to-mm2"
+abstract: "Conversion table for the 20 conductor sizes used in North American wiring, 18 AWG to 500 kcmil: diameter (in, mm), area in circular mils and mm², the next standard IEC 60228 metric size up, and the DC resistance at 20 °C of a solid copper and aluminium conductor of that area (Ω/km and Ω/1000 ft). Every value is computed from the ASTM B258 AWG definition and standard resistivities (copper 0.017241, aluminium 1350 0.028264 Ω·mm²/m); the rounded circular-mil values printed in US code tables are included for comparison. The table behind the AWG to mm² converter on zhukovskyi.space and the Electrician Calc app."
+keywords:
+  - "AWG"
+  - "American Wire Gauge"
+  - "mm2"
+  - "kcmil"
+  - "circular mils"
+  - "wire size"
+  - "IEC 60228"
+  - "conductor resistance"
+  - "electrical"
+  - "unit conversion"

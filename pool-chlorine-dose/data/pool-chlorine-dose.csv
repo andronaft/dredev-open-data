@@ -1,0 +1,9 @@
+product_id,product,form,active_compound,label_strength_pct,strength_basis,specific_gravity,available_chlorine_g_per_l,available_chlorine_wt_pct,pure_compound_available_chlorine_pct,dose_per_10000_usgal,dose_unit_us,dose_per_m3,dose_per_10_m3,dose_unit_metric,cya_ppm_per_ppm_fc,calcium_hardness_ppm_per_ppm_fc
+liquid10,Liquid chlorine 10 %,liquid,NaOCl,10.0,trade % = g of available chlorine per 100 mL,,100.0,,95.25,12.8,US fl oz,10.0,100.0,mL,0.0,0.0
+liquid125,Liquid chlorine 12.5 %,liquid,NaOCl,12.5,trade % = g of available chlorine per 100 mL,,125.0,,95.25,10.24,US fl oz,8.0,80.0,mL,0.0,0.0
+bleach6,Bleach 6 %,liquid,NaOCl,6.0,weight % NaOCl,1.0872,62.13,5.715,95.25,20.601,US fl oz,16.0946,160.946,mL,0.0,0.0
+bleach825,Bleach 8.25 %,liquid,NaOCl,8.25,weight % NaOCl,1.1236,88.29,7.858,95.25,14.498,US fl oz,11.3266,113.266,mL,0.0,0.0
+calhypo65,Cal-hypo 65 %,solid,Ca(OCl)2,65.0,weight % available chlorine,,,65.0,99.18,2.054,oz (weight),1.5385,15.385,g,0.0,0.7058
+calhypo73,Cal-hypo 73 %,solid,Ca(OCl)2,73.0,weight % available chlorine,,,73.0,99.18,1.829,oz (weight),1.3699,13.699,g,0.0,0.7058
+dichlor,Dichlor 56 %,solid,NaCl2(C3N3O3)·2H2O,56.0,weight % available chlorine,,,56.0,55.4,2.384,oz (weight),1.7857,17.857,g,0.9103,0.0
+trichlor,Trichlor 90 %,solid,C3Cl3N3O3,90.0,weight % available chlorine,,,90.0,91.52,1.484,oz (weight),1.1111,11.111,g,0.6068,0.0

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Seawater salinity (0–45 ppt) to density and specific gravity at 25/25 °C, 20/20 °C and 60/60 °F, from the UNESCO one-atmosphere equation of state EOS-80"
+version: "1.0.0"
+date-released: 2026-11-26
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24547081"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/seawater-salinity-specific-gravity"
+abstract: "Density and specific gravity of seawater for every 0.5 ppt of salinity from 0 to 45 (91 rows), computed with the international one-atmosphere equation of state of seawater (EOS-80; Millero and Poisson 1981, UNESCO 1981): the density at 25 °C, the specific gravity on the three usual reference scales (25/25 °C, the scale of hobby refractometers; 20/20 °C; 60/60 °F, the classic hydrometer scale), and the grams of dissolved salts per litre at 25 °C. Specific gravity t/t is the density of the sample divided by that of pure water at the same temperature. Every value is computed; the equation reproduces the UNESCO check values (for example 1023.34306 kg/m³ at S = 35, 25 °C). Natural seawater of 35 ppt reads 1.0264 at 25/25 °C. The table behind the salinity and specific gravity converter on zhukovskyi.space and the TankLog aquarium app. No target ranges are included."
+keywords:
+  - "seawater"
+  - "salinity"
+  - "specific gravity"
+  - "density"
+  - "EOS-80"
+  - "UNESCO"
+  - "refractometer"
+  - "hydrometer"
+  - "reef aquarium"
+  - "marine aquarium"

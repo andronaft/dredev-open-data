@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Pool chlorine dose to raise free chlorine by 1 ppm, with the stabilizer (CYA) and calcium each product adds: liquid chlorine, bleach, cal-hypo, dichlor and trichlor"
+version: "1.0.0"
+date-released: 2026-11-26
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24547075"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/pool/how-much-chlorine-to-add.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/pool-chlorine-dose"
+abstract: "How much of each common pool chlorine product raises free chlorine by 1 ppm (1 mg/L as Cl2): liquid chlorine 10 % and 12.5 % (trade percent), household bleach 6 % and 8.25 % (weight % NaOCl), calcium hypochlorite 65 % and 73 %, dichlor 56 % and trichlor 90 % (weight % available chlorine). For each product: grams of available chlorine per litre (liquids), the dose per 10,000 US gallons (US fl oz or oz), per m³ and per 10 m³ (mL or g), the available chlorine of the pure compound, and how much stabilizer (cyanuric acid) or calcium hardness (as CaCO3) each 1 ppm of chlorine leaves in the water. Computed by stoichiometry from the CIAAW 2024 standard atomic weights and the available-chlorine definitions; the density of bleach is interpolated in the OxyChem Sodium Hypochlorite Handbook (Table 2). The table behind the pool chlorine calculator on zhukovskyi.space and the PoolPro app."
+keywords:
+  - "pool chlorine"
+  - "free chlorine"
+  - "ppm"
+  - "sodium hypochlorite"
+  - "bleach"
+  - "calcium hypochlorite"
+  - "trichlor"
+  - "dichlor"
+  - "cyanuric acid"
+  - "pool chemistry"

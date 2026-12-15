@@ -1,0 +1,49 @@
+{
+  "title": "Seawater salinity (0–45 ppt) to density and specific gravity at 25/25 °C, 20/20 °C and 60/60 °F, from the UNESCO one-atmosphere equation of state EOS-80",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>Density and specific gravity of seawater for every 0.5 ppt of salinity from 0 to 45 (91 rows), computed with the international one-atmosphere equation of state of seawater (EOS-80; Millero and Poisson 1981, UNESCO 1981): the density at 25 °C, the specific gravity on the three usual reference scales (25/25 °C, the scale of hobby refractometers; 20/20 °C; 60/60 °F, the classic hydrometer scale), and the grams of dissolved salts per litre at 25 °C. Specific gravity t/t is the density of the sample divided by that of pure water at the same temperature. Every value is computed; the equation reproduces the UNESCO check values (for example 1023.34306 kg/m³ at S = 35, 25 °C). Natural seawater of 35 ppt reads 1.0264 at 25/25 °C. The table behind the salinity and specific gravity converter on zhukovskyi.space and the TankLog aquarium app. No target ranges are included.</p><p>All values computed by the author from the published EOS-80 equation; the UNESCO check values quoted in check.py are used only to check it.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html\">https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html</a>. App: <a href=\"https://zhukovskyi.space/apps/tanklog/\">TankLog</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "seawater",
+    "salinity",
+    "specific gravity",
+    "density",
+    "EOS-80",
+    "UNESCO",
+    "refractometer",
+    "hydrometer",
+    "reef aquarium",
+    "marine aquarium"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/seawater-salinity-specific-gravity",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0198-0149(81)90122-9",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://repository.oceanbestpractices.org/handle/11329/109",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

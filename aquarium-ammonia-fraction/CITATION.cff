@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Un-ionized ammonia (NH3) as a percentage of total ammonia by pH (6.0–9.0) and temperature (0–30 °C), Emerson et al. (1975) equation as used by US EPA"
+version: "1.0.0"
+date-released: 2026-11-26
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24547079"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/aquarium-ammonia-fraction"
+abstract: "The share of total ammonia (NH3 + NH4+) present as toxic un-ionized ammonia (NH3) in fresh water, for every 0.1 pH unit from 6.0 to 9.0 and every whole degree from 0 to 30 °C (961 rows), with the temperature in °F and the pKa of the ammonium ion. Computed with the equation of Emerson, Russo, Lund and Thurston (1975), pKa = 0.09018 + 2729.92 / (273.2 + t) (t in °C) and NH3 % = 100 / (1 + 10^(pKa − pH)), written exactly as US EPA prints it in its ammonia criteria documents (1999 Update, EPA-822-R-99-014; 2013 freshwater criteria, EPA-822-R-13-001). Every value is computed; it reproduces all 38 cells checked against the Emerson et al. table reproduced in EPA's 1984 ammonia criteria document. Aquarium and pond test kits report total ammonia: multiply a reading by the percentage here to get free NH3. The table behind the ammonia chart on zhukovskyi.space and the TankLog aquarium app. Fresh water only (zero salinity); no toxicity thresholds are included."
+keywords:
+  - "ammonia"
+  - "un-ionized ammonia"
+  - "free ammonia"
+  - "NH3"
+  - "ammonium"
+  - "pKa"
+  - "aquarium"
+  - "aquaculture"
+  - "water quality"
+  - "Emerson 1975"

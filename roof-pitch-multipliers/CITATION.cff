@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Roof pitch multipliers 1/12 to 24/12: angle, grade, slope (rafter) factor and hip/valley factor"
+version: "1.0.0"
+date-released: 2026-11-26
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24547073"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/roof-pitch-multipliers"
+abstract: "Reference table for the 24 whole-inch roof pitches from 1/12 to 24/12 (rise in inches per 12 in of run): the roof angle in degrees, the grade in percent, the slope factor (common rafter length and sloped roof area per unit of horizontal run, √(144 + rise²) ÷ 12), the hip and valley factor (hip or valley length per unit of common run when both planes share the pitch, √(288 + rise²) ÷ 12), and the same two values as inches of rafter per foot of run, as printed on a framing square. Every value is computed from right-triangle geometry, so anyone can reproduce it. The table behind the roof pitch multiplier chart on zhukovskyi.space and the RoofCalc app."
+keywords:
+  - "roof pitch"
+  - "roof slope"
+  - "pitch multiplier"
+  - "slope factor"
+  - "rafter length"
+  - "hip and valley factor"
+  - "roofing"
+  - "roof area"
+  - "framing square"
+  - "construction"

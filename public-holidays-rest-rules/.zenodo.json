@@ -1,0 +1,114 @@
+{
+  "title": "Minimum daily rest between shifts by country, with the statute, and public holidays of the UK, Ireland, Germany, Spain, France, Italy, the Netherlands, Poland, Brazil, Mexico, the United States and Ukraine",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>Two tables for shift workers and rota software. The main table has one row per country or UK region (England and Wales, Scotland, Northern Ireland, Ireland, Germany, Spain, France, Italy, the Netherlands, Poland, Brazil, Mexico, the United States, Ukraine): the minimum daily rest between working days as the national law states it (11 hours in the UK, Ireland, the EU countries listed and Brazil, 12 in Spain, twice the previous shift in Ukraine, no general rule in Mexico or US federal law), the statute and article with a link to the official text read on 26 November 2026, where the public holidays come from, and the 2027 holiday list. The second table (public-holidays.csv) lists every public holiday with its date, weekday and name: UK bank holidays 2019–2028 from gov.uk (Open Government Licence v3.0, one-off holidays and substitute days included), and the national holidays of the other countries for 2026–2028, computed from their statutory rules and checked against the dates the ShiftWise shift calendar app uses. Regional and local holidays are not included.</p><p>UK bank holiday dates and names are from gov.uk under the Open Government Licence v3.0; laws are cited, not reproduced; everything else is the author's compilation and computation.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html\">https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html</a>. App: <a href=\"https://zhukovskyi.space/apps/shiftwise/\">ShiftWise: Shift Work Calendar</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "public holidays",
+    "bank holidays",
+    "daily rest",
+    "rest between shifts",
+    "working time",
+    "Working Time Directive",
+    "11 hours rest",
+    "shift work",
+    "labour law",
+    "holiday calendar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/public-holidays-rest-rules",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.gov.uk/bank-holidays.json",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/10",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.legislation.gov.uk/nisr/2016/49/regulation/12",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://revisedacts.lawreform.ie/eli/1997/act/20/section/11/revised/en/html",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.gesetze-im-internet.de/arbzg/__5.html",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://code.travail.gouv.fr/code-du-travail/l3131-1",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art7",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://wetten.overheid.nl/jci1.3:c:BWBR0007671&hoofdstuk=5&paragraaf=5.2&artikel=5:3",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.dol.gov/agencies/whd/overtime",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://zakon.rada.gov.ua/laws/show/322-08",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-26",
+  "title": "VPD table: 15–35 °C × 30–90 % RH (FAO-56)",
+  "title_long": "Vapour pressure deficit (VPD) table by air temperature and relative humidity, with leaf VPD and dew point, from FAO-56 Eq. 11",
+  "subtitle": "Saturation vapour pressure, air and leaf VPD, dew point: 273 rows",
+  "description": "Vapour pressure deficit for every whole degree from 15 to 35 °C and every 5 % relative humidity from 30 to 90 % (273 rows): saturation vapour pressure e°(T) from FAO Irrigation and Drainage Paper 56, Eq. 11 (Allen et al., 1998), the actual vapour pressure, the air VPD (leaf at air temperature), the leaf VPD for a leaf 2 °C cooler than the air (the default of the GrowLab app), and the dew point. Every value is computed; the formula reproduces all 21 e° values FAO prints in Annex 2, Table 2.3 for 15–35 °C to the third decimal. The table behind the VPD chart on zhukovskyi.space and the GrowLab hydroponics app. No target bands are included: crop VPD targets are guidance, not data.",
+  "keywords": ["vapour pressure deficit", "VPD", "VPD chart", "relative humidity", "saturation vapour pressure", "FAO-56", "dew point", "leaf temperature", "greenhouse", "hydroponics"],
+  "page": "https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html",
+  "calculator": "https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html",
+  "app": ["GrowLab", "https://zhukovskyi.space/apps/growlab/"],
+  "sources": ["https://www.fao.org/4/x0490e/x0490e07.htm", "https://www.fao.org/4/x0490e/x0490e0j.htm"],
+  "files": ["vpd-table.csv", "vpd-table.json"],
+  "columns": [
+    ["air_temp_c", "integer", "°C", "Air temperature, 15 to 35 in steps of 1."],
+    ["rh_pct", "integer", "%", "Relative humidity of the air, 30 to 90 in steps of 5."],
+    ["es_air_kpa", "numeric", "kPa", "Saturation vapour pressure at the air temperature, FAO-56 Eq. 11: 0.6108 × exp(17.27 T / (T + 237.3))."],
+    ["ea_kpa", "numeric", "kPa", "Actual vapour pressure of the air: es_air_kpa × rh_pct / 100."],
+    ["vpd_air_kpa", "numeric", "kPa", "Air VPD (leaf at air temperature): es_air_kpa − ea_kpa."],
+    ["leaf_temp_c", "numeric", "°C", "Leaf temperature used for the leaf VPD: air temperature − 2 °C (GrowLab's default offset)."],
+    ["es_leaf_kpa", "numeric", "kPa", "Saturation vapour pressure at the leaf temperature (Eq. 11)."],
+    ["vpd_leaf_kpa", "numeric", "kPa", "Leaf VPD: es_leaf_kpa − ea_kpa. Negative where the leaf is at or below the dew point (condensation)."],
+    ["dew_point_c", "numeric", "°C", "Dew point: Eq. 11 solved for the temperature at which e° = ea_kpa."]
+  ],
+  "notice": "All values computed by the author from FAO-56 Eq. 11; the FAO values quoted in the README are used only to check the formula."
+}

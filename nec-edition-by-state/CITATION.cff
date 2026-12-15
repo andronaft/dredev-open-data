@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "National Electrical Code (NEC) edition in force in each US state, DC and Puerto Rico, with homeowner-wiring rules"
+version: "1.0.0"
+date-released: 2026-11-25
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24545613"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/nec-edition-by-state"
+abstract: "The National Electrical Code (NFPA 70) edition enforced statewide in each of the 50 US states, the District of Columbia and Puerto Rico: edition year, effective date, pending adoptions and amendment notes, plus whether a homeowner may wire their own house and on what conditions for the 19 states whose statute or licensing board was read. Editions and dates were read against NFPA's NEC enforcement table (dated 3 August 2026) on 17 November 2026; owner rules from each state's own statute or board on 16-17 November 2026. Every row names its source. Same list as the Electrician Calc app and the table on zhukovskyi.space."
+keywords:
+  - "National Electrical Code"
+  - "NEC"
+  - "NFPA 70"
+  - "electrical code adoption"
+  - "US states"
+  - "building codes"
+  - "electrician"
+  - "homeowner electrical permit"
+  - "NEC 2026"
+  - "NEC 2023"

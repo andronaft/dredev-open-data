@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-26",
+  "title": "Roof pitch multipliers: 1/12 to 24/12",
+  "title_long": "Roof pitch multipliers 1/12 to 24/12: angle, grade, slope (rafter) factor and hip/valley factor",
+  "subtitle": "Angle, grade, slope factor and hip/valley factor for 24 roof pitches",
+  "description": "Reference table for the 24 whole-inch roof pitches from 1/12 to 24/12 (rise in inches per 12 in of run): the roof angle in degrees, the grade in percent, the slope factor (common rafter length and sloped roof area per unit of horizontal run, √(144 + rise²) ÷ 12), the hip and valley factor (hip or valley length per unit of common run when both planes share the pitch, √(288 + rise²) ÷ 12), and the same two values as inches of rafter per foot of run, as printed on a framing square. Every value is computed from right-triangle geometry, so anyone can reproduce it. The table behind the roof pitch multiplier chart on zhukovskyi.space and the RoofCalc app.",
+  "keywords": ["roof pitch", "roof slope", "pitch multiplier", "slope factor", "rafter length", "hip and valley factor", "roofing", "roof area", "framing square", "construction"],
+  "page": "https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html",
+  "calculator": "https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html",
+  "app": ["RoofCalc", "https://zhukovskyi.space/apps/roofcalc/"],
+  "sources": [],
+  "files": ["roof-pitch-multipliers.csv", "roof-pitch-multipliers.json"],
+  "columns": [
+    ["pitch", "string", "", "Pitch as written in the trade: rise per 12 in of run, for example 6/12."],
+    ["rise_in", "integer", "in", "Rise in inches per 12 in of horizontal run."],
+    ["run_in", "integer", "in", "Run, always 12 in."],
+    ["angle_deg", "numeric", "°", "Roof angle from horizontal: atan(rise ÷ 12), 4 decimals."],
+    ["grade_pct", "numeric", "%", "Rise ÷ run × 100, 2 decimals."],
+    ["slope_factor", "numeric", "", "√(144 + rise²) ÷ 12: sloped length (common rafter, roof area) per unit of horizontal run, 5 decimals."],
+    ["hip_valley_factor", "numeric", "", "√(288 + rise²) ÷ 12: hip or valley length per unit of common run, both planes at this pitch, 5 decimals."],
+    ["common_rafter_in_per_ft_run", "numeric", "in/ft", "√(144 + rise²): inches of common rafter per foot of run (slope_factor × 12)."],
+    ["hip_rafter_in_per_ft_run", "numeric", "in/ft", "√(288 + rise²): inches of hip or valley rafter per foot of common run (hip_valley_factor × 12)."]
+  ],
+  "notice": "All values computed by the author from right-triangle geometry."
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Degrees Brix and Plato to specific gravity, gravity points and potential alcohol, 0 to 40 degrees in steps of 0.5",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>Conversion table from degrees Brix or Plato (sugar % by weight) to specific gravity for 0 to 40 degrees in steps of 0.5 (81 rows), with gravity points, the ASBC polynomial back to degrees, and the potential alcohol by volume if the wort or must ferments to 1.000 by the standard homebrew formula (OG − FG) × 131.25 and by Michael Hall's formula (Zymurgy, 1995). Degrees to SG uses the equation Brewer's Friend publishes as the Lyons equation; Brix and Plato are treated as one scale, as homebrew tools do. Every value is computed; the SG matches the US National Bureau of Standards sucrose table (Circular C457, apparent SG 20/20 °C) to five decimals up to 10 °Bx and within 0.0003 up to 40 °Bx. The table behind the Brix, Plato and SG chart on zhukovskyi.space and the Ferment app.</p><p>All values computed by the author from the published formulas; the five NBS Circular C457 values quoted in the README (a US government work) are used only as a check.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/brewing/brix-plato-sg-chart.html\">https://zhukovskyi.space/calculators/brewing/brix-plato-sg-chart.html</a>. App: <a href=\"https://zhukovskyi.space/apps/ferment/\">Ferment</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "Brix",
+    "Plato",
+    "specific gravity",
+    "Brix to SG",
+    "Plato to SG",
+    "hydrometer",
+    "homebrewing",
+    "mead",
+    "cider",
+    "potential alcohol"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/brewing/brix-plato-sg-chart.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/brix-plato-specific-gravity",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.brewersfriend.com/brix-converter/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.brewersfriend.com/plato-to-sg-conversion-chart/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.brewersfriend.com/2011/06/16/alcohol-by-volume-calculator-updated/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular457.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

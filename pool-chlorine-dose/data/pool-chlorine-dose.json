@@ -1,0 +1,229 @@
+{
+ "title": "Pool chlorine dose per 1 ppm, 8 products",
+ "version": "1.0.0",
+ "license": "CC-BY-4.0",
+ "url": "https://zhukovskyi.space/calculators/pool/how-much-chlorine-to-add.html",
+ "sources": {
+  "atomic_weights": {
+   "what": "CIAAW abridged standard atomic weights 2024",
+   "url": "https://www.ciaaw.org/abridged-atomic-weights.htm",
+   "values": {
+    "H": 1.008,
+    "C": 12.011,
+    "N": 14.007,
+    "O": 15.999,
+    "Na": 22.99,
+    "Cl": 35.45,
+    "Ca": 40.078
+   },
+   "read": "2026-11-26"
+  },
+  "bleach_density": {
+   "what": "OxyChem, Sodium Hypochlorite Handbook, Table 2 (page 9 of 20): specific gravity at 60 °F against weight % NaOCl; rows 5.0–8.0 wt % available chlorine, interpolated linearly",
+   "url": "https://www.forceflowscales.com/downloads/chemical-safety/hypochlorite/Hypo_Handbook_Oxy_Chem.pdf",
+   "points_wt_pct_naocl_sg": [
+    [
+     5.25,
+     1.075
+    ],
+    [
+     5.51,
+     1.079
+    ],
+    [
+     5.78,
+     1.083
+    ],
+    [
+     6.04,
+     1.088
+    ],
+    [
+     6.3,
+     1.092
+    ],
+    [
+     7.35,
+     1.109
+    ],
+    [
+     8.4,
+     1.126
+    ]
+   ],
+   "read": "2026-11-26"
+  },
+  "definitions": {
+   "what": "OxyChem handbook page 5: available chlorine = chlorine equivalent in oxidising power to the hypochlorite present; wt % available chlorine = g/L ÷ (10 × SG); trade % = g/L ÷ 10",
+   "url": "https://www.forceflowscales.com/downloads/chemical-safety/hypochlorite/Hypo_Handbook_Oxy_Chem.pdf"
+  }
+ },
+ "constants": {
+  "molar_mass_g_per_mol": {
+   "Cl2": 70.9,
+   "cyanuric_acid": 129.075,
+   "CaCO3": 100.086,
+   "NaOCl": 74.439,
+   "Ca(OCl)2": 142.976,
+   "NaCl2(C3N3O3)·2H2O": 255.971,
+   "C3Cl3N3O3": 232.401
+  },
+  "litres_per_us_gallon": 3.785411784,
+  "ml_per_us_fl_oz": 29.5735295625,
+  "g_per_oz": 28.349523125
+ },
+ "rows": [
+  {
+   "product_id": "liquid10",
+   "product": "Liquid chlorine 10 %",
+   "form": "liquid",
+   "active_compound": "NaOCl",
+   "label_strength_pct": 10.0,
+   "strength_basis": "trade % = g of available chlorine per 100 mL",
+   "specific_gravity": null,
+   "available_chlorine_g_per_l": 100.0,
+   "available_chlorine_wt_pct": null,
+   "pure_compound_available_chlorine_pct": 95.25,
+   "dose_per_10000_usgal": 12.8,
+   "dose_unit_us": "US fl oz",
+   "dose_per_m3": 10.0,
+   "dose_per_10_m3": 100.0,
+   "dose_unit_metric": "mL",
+   "cya_ppm_per_ppm_fc": 0.0,
+   "calcium_hardness_ppm_per_ppm_fc": 0.0
+  },
+  {
+   "product_id": "liquid125",
+   "product": "Liquid chlorine 12.5 %",
+   "form": "liquid",
+   "active_compound": "NaOCl",
+   "label_strength_pct": 12.5,
+   "strength_basis": "trade % = g of available chlorine per 100 mL",
+   "specific_gravity": null,
+   "available_chlorine_g_per_l": 125.0,
+   "available_chlorine_wt_pct": null,
+   "pure_compound_available_chlorine_pct": 95.25,
+   "dose_per_10000_usgal": 10.24,
+   "dose_unit_us": "US fl oz",
+   "dose_per_m3": 8.0,
+   "dose_per_10_m3": 80.0,
+   "dose_unit_metric": "mL",
+   "cya_ppm_per_ppm_fc": 0.0,
+   "calcium_hardness_ppm_per_ppm_fc": 0.0
+  },
+  {
+   "product_id": "bleach6",
+   "product": "Bleach 6 %",
+   "form": "liquid",
+   "active_compound": "NaOCl",
+   "label_strength_pct": 6.0,
+   "strength_basis": "weight % NaOCl",
+   "specific_gravity": 1.0872,
+   "available_chlorine_g_per_l": 62.13,
+   "available_chlorine_wt_pct": 5.715,
+   "pure_compound_available_chlorine_pct": 95.25,
+   "dose_per_10000_usgal": 20.601,
+   "dose_unit_us": "US fl oz",
+   "dose_per_m3": 16.0946,
+   "dose_per_10_m3": 160.946,
+   "dose_unit_metric": "mL",
+   "cya_ppm_per_ppm_fc": 0.0,
+   "calcium_hardness_ppm_per_ppm_fc": 0.0
+  },
+  {
+   "product_id": "bleach825",
+   "product": "Bleach 8.25 %",
+   "form": "liquid",
+   "active_compound": "NaOCl",
+   "label_strength_pct": 8.25,
+   "strength_basis": "weight % NaOCl",
+   "specific_gravity": 1.1236,
+   "available_chlorine_g_per_l": 88.29,
+   "available_chlorine_wt_pct": 7.858,
+   "pure_compound_available_chlorine_pct": 95.25,
+   "dose_per_10000_usgal": 14.498,
+   "dose_unit_us": "US fl oz",
+   "dose_per_m3": 11.3266,
+   "dose_per_10_m3": 113.266,
+   "dose_unit_metric": "mL",
+   "cya_ppm_per_ppm_fc": 0.0,
+   "calcium_hardness_ppm_per_ppm_fc": 0.0
+  },
+  {
+   "product_id": "calhypo65",
+   "product": "Cal-hypo 65 %",
+   "form": "solid",
+   "active_compound": "Ca(OCl)2",
+   "label_strength_pct": 65.0,
+   "strength_basis": "weight % available chlorine",
+   "specific_gravity": null,
+   "available_chlorine_g_per_l": null,
+   "available_chlorine_wt_pct": 65.0,
+   "pure_compound_available_chlorine_pct": 99.18,
+   "dose_per_10000_usgal": 2.054,
+   "dose_unit_us": "oz (weight)",
+   "dose_per_m3": 1.5385,
+   "dose_per_10_m3": 15.385,
+   "dose_unit_metric": "g",
+   "cya_ppm_per_ppm_fc": 0.0,
+   "calcium_hardness_ppm_per_ppm_fc": 0.7058
+  },
+  {
+   "product_id": "calhypo73",
+   "product": "Cal-hypo 73 %",
+   "form": "solid",
+   "active_compound": "Ca(OCl)2",
+   "label_strength_pct": 73.0,
+   "strength_basis": "weight % available chlorine",
+   "specific_gravity": null,
+   "available_chlorine_g_per_l": null,
+   "available_chlorine_wt_pct": 73.0,
+   "pure_compound_available_chlorine_pct": 99.18,
+   "dose_per_10000_usgal": 1.829,
+   "dose_unit_us": "oz (weight)",
+   "dose_per_m3": 1.3699,
+   "dose_per_10_m3": 13.699,
+   "dose_unit_metric": "g",
+   "cya_ppm_per_ppm_fc": 0.0,
+   "calcium_hardness_ppm_per_ppm_fc": 0.7058
+  },
+  {
+   "product_id": "dichlor",
+   "product": "Dichlor 56 %",
+   "form": "solid",
+   "active_compound": "NaCl2(C3N3O3)·2H2O",
+   "label_strength_pct": 56.0,
+   "strength_basis": "weight % available chlorine",
+   "specific_gravity": null,
+   "available_chlorine_g_per_l": null,
+   "available_chlorine_wt_pct": 56.0,
+   "pure_compound_available_chlorine_pct": 55.4,
+   "dose_per_10000_usgal": 2.384,
+   "dose_unit_us": "oz (weight)",
+   "dose_per_m3": 1.7857,
+   "dose_per_10_m3": 17.857,
+   "dose_unit_metric": "g",
+   "cya_ppm_per_ppm_fc": 0.9103,
+   "calcium_hardness_ppm_per_ppm_fc": 0.0
+  },
+  {
+   "product_id": "trichlor",
+   "product": "Trichlor 90 %",
+   "form": "solid",
+   "active_compound": "C3Cl3N3O3",
+   "label_strength_pct": 90.0,
+   "strength_basis": "weight % available chlorine",
+   "specific_gravity": null,
+   "available_chlorine_g_per_l": null,
+   "available_chlorine_wt_pct": 90.0,
+   "pure_compound_available_chlorine_pct": 91.52,
+   "dose_per_10000_usgal": 1.484,
+   "dose_unit_us": "oz (weight)",
+   "dose_per_m3": 1.1111,
+   "dose_per_10_m3": 11.111,
+   "dose_unit_metric": "g",
+   "cya_ppm_per_ppm_fc": 0.6068,
+   "calcium_hardness_ppm_per_ppm_fc": 0.0
+  }
+ ]
+}

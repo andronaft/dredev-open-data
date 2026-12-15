@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Minimum daily rest between shifts by country, with the statute, and public holidays of the UK, Ireland, Germany, Spain, France, Italy, the Netherlands, Poland, Brazil, Mexico, the United States and Ukraine"
+version: "1.0.0"
+date-released: 2026-11-26
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24547077"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/public-holidays-rest-rules"
+abstract: "Two tables for shift workers and rota software. The main table has one row per country or UK region (England and Wales, Scotland, Northern Ireland, Ireland, Germany, Spain, France, Italy, the Netherlands, Poland, Brazil, Mexico, the United States, Ukraine): the minimum daily rest between working days as the national law states it (11 hours in the UK, Ireland, the EU countries listed and Brazil, 12 in Spain, twice the previous shift in Ukraine, no general rule in Mexico or US federal law), the statute and article with a link to the official text read on 26 November 2026, where the public holidays come from, and the 2027 holiday list. The second table (public-holidays.csv) lists every public holiday with its date, weekday and name: UK bank holidays 2019–2028 from gov.uk (Open Government Licence v3.0, one-off holidays and substitute days included), and the national holidays of the other countries for 2026–2028, computed from their statutory rules and checked against the dates the ShiftWise shift calendar app uses. Regional and local holidays are not included."
+keywords:
+  - "public holidays"
+  - "bank holidays"
+  - "daily rest"
+  - "rest between shifts"
+  - "working time"
+  - "Working Time Directive"
+  - "11 hours rest"
+  - "shift work"
+  - "labour law"
+  - "holiday calendar"

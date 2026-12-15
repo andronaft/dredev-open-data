@@ -1,0 +1,746 @@
+{
+ "title": "Seawater salinity to specific gravity (EOS-80)",
+ "version": "1.0.0",
+ "license": "CC-BY-4.0",
+ "url": "https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html",
+ "sources": {
+  "equation": "F. J. Millero and A. Poisson (1981), International one-atmosphere equation of state of seawater, Deep-Sea Research 28A, 625–629, https://doi.org/10.1016/0198-0149(81)90122-9",
+  "eos80": "UNESCO (1981), Background papers and supporting data on the International Equation of State of Seawater 1980, Unesco Technical Papers in Marine Science 36; N. P. Fofonoff and R. C. Millard (1983), Algorithms for computation of fundamental properties of seawater, Unesco Technical Papers in Marine Science 44, https://repository.oceanbestpractices.org/handle/11329/109",
+  "app": "TankLog, lib/calc/dosing.dart (class Seawater) and test/calc_test.dart (check values)"
+ },
+ "constants": {
+  "specific_gravity": "SG t/t = ρ(S, t) / ρ(0, t)",
+  "t_60f_c": 15.5556,
+  "salt_g_per_l": "S × ρ(S, 25 °C) / 1000"
+ },
+ "rows": [
+  {
+   "salinity_ppt": 0.0,
+   "density_25c_kg_m3": 997.048,
+   "sg_25_25": 1.0,
+   "sg_20_20": 1.0,
+   "sg_60_60f": 1.0,
+   "salt_g_per_l": 0.0
+  },
+  {
+   "salinity_ppt": 0.5,
+   "density_25c_kg_m3": 997.426,
+   "sg_25_25": 1.00038,
+   "sg_20_20": 1.00038,
+   "sg_60_60f": 1.00039,
+   "salt_g_per_l": 0.5
+  },
+  {
+   "salinity_ppt": 1.0,
+   "density_25c_kg_m3": 997.803,
+   "sg_25_25": 1.00076,
+   "sg_20_20": 1.00077,
+   "sg_60_60f": 1.00077,
+   "salt_g_per_l": 1.0
+  },
+  {
+   "salinity_ppt": 1.5,
+   "density_25c_kg_m3": 998.18,
+   "sg_25_25": 1.00114,
+   "sg_20_20": 1.00115,
+   "sg_60_60f": 1.00116,
+   "salt_g_per_l": 1.5
+  },
+  {
+   "salinity_ppt": 2.0,
+   "density_25c_kg_m3": 998.556,
+   "sg_25_25": 1.00151,
+   "sg_20_20": 1.00153,
+   "sg_60_60f": 1.00154,
+   "salt_g_per_l": 2.0
+  },
+  {
+   "salinity_ppt": 2.5,
+   "density_25c_kg_m3": 998.932,
+   "sg_25_25": 1.00189,
+   "sg_20_20": 1.00191,
+   "sg_60_60f": 1.00193,
+   "salt_g_per_l": 2.5
+  },
+  {
+   "salinity_ppt": 3.0,
+   "density_25c_kg_m3": 999.308,
+   "sg_25_25": 1.00227,
+   "sg_20_20": 1.00229,
+   "sg_60_60f": 1.00231,
+   "salt_g_per_l": 3.0
+  },
+  {
+   "salinity_ppt": 3.5,
+   "density_25c_kg_m3": 999.684,
+   "sg_25_25": 1.00264,
+   "sg_20_20": 1.00267,
+   "sg_60_60f": 1.0027,
+   "salt_g_per_l": 3.5
+  },
+  {
+   "salinity_ppt": 4.0,
+   "density_25c_kg_m3": 1000.059,
+   "sg_25_25": 1.00302,
+   "sg_20_20": 1.00305,
+   "sg_60_60f": 1.00308,
+   "salt_g_per_l": 4.0
+  },
+  {
+   "salinity_ppt": 4.5,
+   "density_25c_kg_m3": 1000.434,
+   "sg_25_25": 1.0034,
+   "sg_20_20": 1.00343,
+   "sg_60_60f": 1.00346,
+   "salt_g_per_l": 4.5
+  },
+  {
+   "salinity_ppt": 5.0,
+   "density_25c_kg_m3": 1000.809,
+   "sg_25_25": 1.00377,
+   "sg_20_20": 1.00381,
+   "sg_60_60f": 1.00385,
+   "salt_g_per_l": 5.0
+  },
+  {
+   "salinity_ppt": 5.5,
+   "density_25c_kg_m3": 1001.184,
+   "sg_25_25": 1.00415,
+   "sg_20_20": 1.00419,
+   "sg_60_60f": 1.00423,
+   "salt_g_per_l": 5.51
+  },
+  {
+   "salinity_ppt": 6.0,
+   "density_25c_kg_m3": 1001.559,
+   "sg_25_25": 1.00452,
+   "sg_20_20": 1.00457,
+   "sg_60_60f": 1.00461,
+   "salt_g_per_l": 6.01
+  },
+  {
+   "salinity_ppt": 6.5,
+   "density_25c_kg_m3": 1001.934,
+   "sg_25_25": 1.0049,
+   "sg_20_20": 1.00495,
+   "sg_60_60f": 1.005,
+   "salt_g_per_l": 6.51
+  },
+  {
+   "salinity_ppt": 7.0,
+   "density_25c_kg_m3": 1002.308,
+   "sg_25_25": 1.00528,
+   "sg_20_20": 1.00533,
+   "sg_60_60f": 1.00538,
+   "salt_g_per_l": 7.02
+  },
+  {
+   "salinity_ppt": 7.5,
+   "density_25c_kg_m3": 1002.683,
+   "sg_25_25": 1.00565,
+   "sg_20_20": 1.0057,
+   "sg_60_60f": 1.00576,
+   "salt_g_per_l": 7.52
+  },
+  {
+   "salinity_ppt": 8.0,
+   "density_25c_kg_m3": 1003.058,
+   "sg_25_25": 1.00603,
+   "sg_20_20": 1.00608,
+   "sg_60_60f": 1.00615,
+   "salt_g_per_l": 8.02
+  },
+  {
+   "salinity_ppt": 8.5,
+   "density_25c_kg_m3": 1003.432,
+   "sg_25_25": 1.0064,
+   "sg_20_20": 1.00646,
+   "sg_60_60f": 1.00653,
+   "salt_g_per_l": 8.53
+  },
+  {
+   "salinity_ppt": 9.0,
+   "density_25c_kg_m3": 1003.807,
+   "sg_25_25": 1.00678,
+   "sg_20_20": 1.00684,
+   "sg_60_60f": 1.00691,
+   "salt_g_per_l": 9.03
+  },
+  {
+   "salinity_ppt": 9.5,
+   "density_25c_kg_m3": 1004.181,
+   "sg_25_25": 1.00715,
+   "sg_20_20": 1.00722,
+   "sg_60_60f": 1.0073,
+   "salt_g_per_l": 9.54
+  },
+  {
+   "salinity_ppt": 10.0,
+   "density_25c_kg_m3": 1004.556,
+   "sg_25_25": 1.00753,
+   "sg_20_20": 1.0076,
+   "sg_60_60f": 1.00768,
+   "salt_g_per_l": 10.05
+  },
+  {
+   "salinity_ppt": 10.5,
+   "density_25c_kg_m3": 1004.93,
+   "sg_25_25": 1.00791,
+   "sg_20_20": 1.00798,
+   "sg_60_60f": 1.00806,
+   "salt_g_per_l": 10.55
+  },
+  {
+   "salinity_ppt": 11.0,
+   "density_25c_kg_m3": 1005.305,
+   "sg_25_25": 1.00828,
+   "sg_20_20": 1.00836,
+   "sg_60_60f": 1.00844,
+   "salt_g_per_l": 11.06
+  },
+  {
+   "salinity_ppt": 11.5,
+   "density_25c_kg_m3": 1005.679,
+   "sg_25_25": 1.00866,
+   "sg_20_20": 1.00874,
+   "sg_60_60f": 1.00883,
+   "salt_g_per_l": 11.57
+  },
+  {
+   "salinity_ppt": 12.0,
+   "density_25c_kg_m3": 1006.054,
+   "sg_25_25": 1.00903,
+   "sg_20_20": 1.00912,
+   "sg_60_60f": 1.00921,
+   "salt_g_per_l": 12.07
+  },
+  {
+   "salinity_ppt": 12.5,
+   "density_25c_kg_m3": 1006.428,
+   "sg_25_25": 1.00941,
+   "sg_20_20": 1.00949,
+   "sg_60_60f": 1.00959,
+   "salt_g_per_l": 12.58
+  },
+  {
+   "salinity_ppt": 13.0,
+   "density_25c_kg_m3": 1006.803,
+   "sg_25_25": 1.00978,
+   "sg_20_20": 1.00987,
+   "sg_60_60f": 1.00997,
+   "salt_g_per_l": 13.09
+  },
+  {
+   "salinity_ppt": 13.5,
+   "density_25c_kg_m3": 1007.177,
+   "sg_25_25": 1.01016,
+   "sg_20_20": 1.01025,
+   "sg_60_60f": 1.01036,
+   "salt_g_per_l": 13.6
+  },
+  {
+   "salinity_ppt": 14.0,
+   "density_25c_kg_m3": 1007.552,
+   "sg_25_25": 1.01054,
+   "sg_20_20": 1.01063,
+   "sg_60_60f": 1.01074,
+   "salt_g_per_l": 14.11
+  },
+  {
+   "salinity_ppt": 14.5,
+   "density_25c_kg_m3": 1007.926,
+   "sg_25_25": 1.01091,
+   "sg_20_20": 1.01101,
+   "sg_60_60f": 1.01112,
+   "salt_g_per_l": 14.61
+  },
+  {
+   "salinity_ppt": 15.0,
+   "density_25c_kg_m3": 1008.301,
+   "sg_25_25": 1.01129,
+   "sg_20_20": 1.01139,
+   "sg_60_60f": 1.01151,
+   "salt_g_per_l": 15.12
+  },
+  {
+   "salinity_ppt": 15.5,
+   "density_25c_kg_m3": 1008.676,
+   "sg_25_25": 1.01166,
+   "sg_20_20": 1.01177,
+   "sg_60_60f": 1.01189,
+   "salt_g_per_l": 15.63
+  },
+  {
+   "salinity_ppt": 16.0,
+   "density_25c_kg_m3": 1009.051,
+   "sg_25_25": 1.01204,
+   "sg_20_20": 1.01215,
+   "sg_60_60f": 1.01227,
+   "salt_g_per_l": 16.14
+  },
+  {
+   "salinity_ppt": 16.5,
+   "density_25c_kg_m3": 1009.425,
+   "sg_25_25": 1.01241,
+   "sg_20_20": 1.01253,
+   "sg_60_60f": 1.01265,
+   "salt_g_per_l": 16.66
+  },
+  {
+   "salinity_ppt": 17.0,
+   "density_25c_kg_m3": 1009.8,
+   "sg_25_25": 1.01279,
+   "sg_20_20": 1.01291,
+   "sg_60_60f": 1.01304,
+   "salt_g_per_l": 17.17
+  },
+  {
+   "salinity_ppt": 17.5,
+   "density_25c_kg_m3": 1010.175,
+   "sg_25_25": 1.01317,
+   "sg_20_20": 1.01329,
+   "sg_60_60f": 1.01342,
+   "salt_g_per_l": 17.68
+  },
+  {
+   "salinity_ppt": 18.0,
+   "density_25c_kg_m3": 1010.55,
+   "sg_25_25": 1.01354,
+   "sg_20_20": 1.01367,
+   "sg_60_60f": 1.0138,
+   "salt_g_per_l": 18.19
+  },
+  {
+   "salinity_ppt": 18.5,
+   "density_25c_kg_m3": 1010.925,
+   "sg_25_25": 1.01392,
+   "sg_20_20": 1.01404,
+   "sg_60_60f": 1.01419,
+   "salt_g_per_l": 18.7
+  },
+  {
+   "salinity_ppt": 19.0,
+   "density_25c_kg_m3": 1011.3,
+   "sg_25_25": 1.01429,
+   "sg_20_20": 1.01442,
+   "sg_60_60f": 1.01457,
+   "salt_g_per_l": 19.21
+  },
+  {
+   "salinity_ppt": 19.5,
+   "density_25c_kg_m3": 1011.675,
+   "sg_25_25": 1.01467,
+   "sg_20_20": 1.0148,
+   "sg_60_60f": 1.01495,
+   "salt_g_per_l": 19.73
+  },
+  {
+   "salinity_ppt": 20.0,
+   "density_25c_kg_m3": 1012.05,
+   "sg_25_25": 1.01505,
+   "sg_20_20": 1.01518,
+   "sg_60_60f": 1.01533,
+   "salt_g_per_l": 20.24
+  },
+  {
+   "salinity_ppt": 20.5,
+   "density_25c_kg_m3": 1012.425,
+   "sg_25_25": 1.01542,
+   "sg_20_20": 1.01556,
+   "sg_60_60f": 1.01572,
+   "salt_g_per_l": 20.75
+  },
+  {
+   "salinity_ppt": 21.0,
+   "density_25c_kg_m3": 1012.801,
+   "sg_25_25": 1.0158,
+   "sg_20_20": 1.01594,
+   "sg_60_60f": 1.0161,
+   "salt_g_per_l": 21.27
+  },
+  {
+   "salinity_ppt": 21.5,
+   "density_25c_kg_m3": 1013.176,
+   "sg_25_25": 1.01618,
+   "sg_20_20": 1.01632,
+   "sg_60_60f": 1.01648,
+   "salt_g_per_l": 21.78
+  },
+  {
+   "salinity_ppt": 22.0,
+   "density_25c_kg_m3": 1013.551,
+   "sg_25_25": 1.01655,
+   "sg_20_20": 1.0167,
+   "sg_60_60f": 1.01687,
+   "salt_g_per_l": 22.3
+  },
+  {
+   "salinity_ppt": 22.5,
+   "density_25c_kg_m3": 1013.927,
+   "sg_25_25": 1.01693,
+   "sg_20_20": 1.01708,
+   "sg_60_60f": 1.01725,
+   "salt_g_per_l": 22.81
+  },
+  {
+   "salinity_ppt": 23.0,
+   "density_25c_kg_m3": 1014.303,
+   "sg_25_25": 1.01731,
+   "sg_20_20": 1.01746,
+   "sg_60_60f": 1.01763,
+   "salt_g_per_l": 23.33
+  },
+  {
+   "salinity_ppt": 23.5,
+   "density_25c_kg_m3": 1014.678,
+   "sg_25_25": 1.01768,
+   "sg_20_20": 1.01784,
+   "sg_60_60f": 1.01802,
+   "salt_g_per_l": 23.84
+  },
+  {
+   "salinity_ppt": 24.0,
+   "density_25c_kg_m3": 1015.054,
+   "sg_25_25": 1.01806,
+   "sg_20_20": 1.01822,
+   "sg_60_60f": 1.0184,
+   "salt_g_per_l": 24.36
+  },
+  {
+   "salinity_ppt": 24.5,
+   "density_25c_kg_m3": 1015.43,
+   "sg_25_25": 1.01844,
+   "sg_20_20": 1.0186,
+   "sg_60_60f": 1.01878,
+   "salt_g_per_l": 24.88
+  },
+  {
+   "salinity_ppt": 25.0,
+   "density_25c_kg_m3": 1015.806,
+   "sg_25_25": 1.01881,
+   "sg_20_20": 1.01898,
+   "sg_60_60f": 1.01917,
+   "salt_g_per_l": 25.4
+  },
+  {
+   "salinity_ppt": 25.5,
+   "density_25c_kg_m3": 1016.182,
+   "sg_25_25": 1.01919,
+   "sg_20_20": 1.01936,
+   "sg_60_60f": 1.01955,
+   "salt_g_per_l": 25.91
+  },
+  {
+   "salinity_ppt": 26.0,
+   "density_25c_kg_m3": 1016.558,
+   "sg_25_25": 1.01957,
+   "sg_20_20": 1.01974,
+   "sg_60_60f": 1.01994,
+   "salt_g_per_l": 26.43
+  },
+  {
+   "salinity_ppt": 26.5,
+   "density_25c_kg_m3": 1016.934,
+   "sg_25_25": 1.01994,
+   "sg_20_20": 1.02012,
+   "sg_60_60f": 1.02032,
+   "salt_g_per_l": 26.95
+  },
+  {
+   "salinity_ppt": 27.0,
+   "density_25c_kg_m3": 1017.31,
+   "sg_25_25": 1.02032,
+   "sg_20_20": 1.0205,
+   "sg_60_60f": 1.0207,
+   "salt_g_per_l": 27.47
+  },
+  {
+   "salinity_ppt": 27.5,
+   "density_25c_kg_m3": 1017.686,
+   "sg_25_25": 1.0207,
+   "sg_20_20": 1.02088,
+   "sg_60_60f": 1.02109,
+   "salt_g_per_l": 27.99
+  },
+  {
+   "salinity_ppt": 28.0,
+   "density_25c_kg_m3": 1018.063,
+   "sg_25_25": 1.02108,
+   "sg_20_20": 1.02126,
+   "sg_60_60f": 1.02147,
+   "salt_g_per_l": 28.51
+  },
+  {
+   "salinity_ppt": 28.5,
+   "density_25c_kg_m3": 1018.439,
+   "sg_25_25": 1.02145,
+   "sg_20_20": 1.02165,
+   "sg_60_60f": 1.02186,
+   "salt_g_per_l": 29.03
+  },
+  {
+   "salinity_ppt": 29.0,
+   "density_25c_kg_m3": 1018.816,
+   "sg_25_25": 1.02183,
+   "sg_20_20": 1.02203,
+   "sg_60_60f": 1.02224,
+   "salt_g_per_l": 29.55
+  },
+  {
+   "salinity_ppt": 29.5,
+   "density_25c_kg_m3": 1019.193,
+   "sg_25_25": 1.02221,
+   "sg_20_20": 1.02241,
+   "sg_60_60f": 1.02263,
+   "salt_g_per_l": 30.07
+  },
+  {
+   "salinity_ppt": 30.0,
+   "density_25c_kg_m3": 1019.569,
+   "sg_25_25": 1.02259,
+   "sg_20_20": 1.02279,
+   "sg_60_60f": 1.02301,
+   "salt_g_per_l": 30.59
+  },
+  {
+   "salinity_ppt": 30.5,
+   "density_25c_kg_m3": 1019.946,
+   "sg_25_25": 1.02297,
+   "sg_20_20": 1.02317,
+   "sg_60_60f": 1.02339,
+   "salt_g_per_l": 31.11
+  },
+  {
+   "salinity_ppt": 31.0,
+   "density_25c_kg_m3": 1020.323,
+   "sg_25_25": 1.02334,
+   "sg_20_20": 1.02355,
+   "sg_60_60f": 1.02378,
+   "salt_g_per_l": 31.63
+  },
+  {
+   "salinity_ppt": 31.5,
+   "density_25c_kg_m3": 1020.7,
+   "sg_25_25": 1.02372,
+   "sg_20_20": 1.02393,
+   "sg_60_60f": 1.02416,
+   "salt_g_per_l": 32.15
+  },
+  {
+   "salinity_ppt": 32.0,
+   "density_25c_kg_m3": 1021.078,
+   "sg_25_25": 1.0241,
+   "sg_20_20": 1.02431,
+   "sg_60_60f": 1.02455,
+   "salt_g_per_l": 32.67
+  },
+  {
+   "salinity_ppt": 32.5,
+   "density_25c_kg_m3": 1021.455,
+   "sg_25_25": 1.02448,
+   "sg_20_20": 1.0247,
+   "sg_60_60f": 1.02493,
+   "salt_g_per_l": 33.2
+  },
+  {
+   "salinity_ppt": 33.0,
+   "density_25c_kg_m3": 1021.832,
+   "sg_25_25": 1.02486,
+   "sg_20_20": 1.02508,
+   "sg_60_60f": 1.02532,
+   "salt_g_per_l": 33.72
+  },
+  {
+   "salinity_ppt": 33.5,
+   "density_25c_kg_m3": 1022.21,
+   "sg_25_25": 1.02524,
+   "sg_20_20": 1.02546,
+   "sg_60_60f": 1.0257,
+   "salt_g_per_l": 34.24
+  },
+  {
+   "salinity_ppt": 34.0,
+   "density_25c_kg_m3": 1022.588,
+   "sg_25_25": 1.02562,
+   "sg_20_20": 1.02584,
+   "sg_60_60f": 1.02609,
+   "salt_g_per_l": 34.77
+  },
+  {
+   "salinity_ppt": 34.5,
+   "density_25c_kg_m3": 1022.965,
+   "sg_25_25": 1.02599,
+   "sg_20_20": 1.02622,
+   "sg_60_60f": 1.02647,
+   "salt_g_per_l": 35.29
+  },
+  {
+   "salinity_ppt": 35.0,
+   "density_25c_kg_m3": 1023.343,
+   "sg_25_25": 1.02637,
+   "sg_20_20": 1.0266,
+   "sg_60_60f": 1.02686,
+   "salt_g_per_l": 35.82
+  },
+  {
+   "salinity_ppt": 35.5,
+   "density_25c_kg_m3": 1023.721,
+   "sg_25_25": 1.02675,
+   "sg_20_20": 1.02699,
+   "sg_60_60f": 1.02725,
+   "salt_g_per_l": 36.34
+  },
+  {
+   "salinity_ppt": 36.0,
+   "density_25c_kg_m3": 1024.099,
+   "sg_25_25": 1.02713,
+   "sg_20_20": 1.02737,
+   "sg_60_60f": 1.02763,
+   "salt_g_per_l": 36.87
+  },
+  {
+   "salinity_ppt": 36.5,
+   "density_25c_kg_m3": 1024.477,
+   "sg_25_25": 1.02751,
+   "sg_20_20": 1.02775,
+   "sg_60_60f": 1.02802,
+   "salt_g_per_l": 37.39
+  },
+  {
+   "salinity_ppt": 37.0,
+   "density_25c_kg_m3": 1024.855,
+   "sg_25_25": 1.02789,
+   "sg_20_20": 1.02813,
+   "sg_60_60f": 1.0284,
+   "salt_g_per_l": 37.92
+  },
+  {
+   "salinity_ppt": 37.5,
+   "density_25c_kg_m3": 1025.234,
+   "sg_25_25": 1.02827,
+   "sg_20_20": 1.02852,
+   "sg_60_60f": 1.02879,
+   "salt_g_per_l": 38.45
+  },
+  {
+   "salinity_ppt": 38.0,
+   "density_25c_kg_m3": 1025.612,
+   "sg_25_25": 1.02865,
+   "sg_20_20": 1.0289,
+   "sg_60_60f": 1.02917,
+   "salt_g_per_l": 38.97
+  },
+  {
+   "salinity_ppt": 38.5,
+   "density_25c_kg_m3": 1025.991,
+   "sg_25_25": 1.02903,
+   "sg_20_20": 1.02928,
+   "sg_60_60f": 1.02956,
+   "salt_g_per_l": 39.5
+  },
+  {
+   "salinity_ppt": 39.0,
+   "density_25c_kg_m3": 1026.37,
+   "sg_25_25": 1.02941,
+   "sg_20_20": 1.02966,
+   "sg_60_60f": 1.02995,
+   "salt_g_per_l": 40.03
+  },
+  {
+   "salinity_ppt": 39.5,
+   "density_25c_kg_m3": 1026.749,
+   "sg_25_25": 1.02979,
+   "sg_20_20": 1.03005,
+   "sg_60_60f": 1.03033,
+   "salt_g_per_l": 40.56
+  },
+  {
+   "salinity_ppt": 40.0,
+   "density_25c_kg_m3": 1027.127,
+   "sg_25_25": 1.03017,
+   "sg_20_20": 1.03043,
+   "sg_60_60f": 1.03072,
+   "salt_g_per_l": 41.09
+  },
+  {
+   "salinity_ppt": 40.5,
+   "density_25c_kg_m3": 1027.507,
+   "sg_25_25": 1.03055,
+   "sg_20_20": 1.03081,
+   "sg_60_60f": 1.03111,
+   "salt_g_per_l": 41.61
+  },
+  {
+   "salinity_ppt": 41.0,
+   "density_25c_kg_m3": 1027.886,
+   "sg_25_25": 1.03093,
+   "sg_20_20": 1.0312,
+   "sg_60_60f": 1.03149,
+   "salt_g_per_l": 42.14
+  },
+  {
+   "salinity_ppt": 41.5,
+   "density_25c_kg_m3": 1028.265,
+   "sg_25_25": 1.03131,
+   "sg_20_20": 1.03158,
+   "sg_60_60f": 1.03188,
+   "salt_g_per_l": 42.67
+  },
+  {
+   "salinity_ppt": 42.0,
+   "density_25c_kg_m3": 1028.644,
+   "sg_25_25": 1.03169,
+   "sg_20_20": 1.03196,
+   "sg_60_60f": 1.03227,
+   "salt_g_per_l": 43.2
+  },
+  {
+   "salinity_ppt": 42.5,
+   "density_25c_kg_m3": 1029.024,
+   "sg_25_25": 1.03207,
+   "sg_20_20": 1.03235,
+   "sg_60_60f": 1.03265,
+   "salt_g_per_l": 43.73
+  },
+  {
+   "salinity_ppt": 43.0,
+   "density_25c_kg_m3": 1029.404,
+   "sg_25_25": 1.03245,
+   "sg_20_20": 1.03273,
+   "sg_60_60f": 1.03304,
+   "salt_g_per_l": 44.26
+  },
+  {
+   "salinity_ppt": 43.5,
+   "density_25c_kg_m3": 1029.783,
+   "sg_25_25": 1.03283,
+   "sg_20_20": 1.03312,
+   "sg_60_60f": 1.03343,
+   "salt_g_per_l": 44.8
+  },
+  {
+   "salinity_ppt": 44.0,
+   "density_25c_kg_m3": 1030.163,
+   "sg_25_25": 1.03321,
+   "sg_20_20": 1.0335,
+   "sg_60_60f": 1.03381,
+   "salt_g_per_l": 45.33
+  },
+  {
+   "salinity_ppt": 44.5,
+   "density_25c_kg_m3": 1030.543,
+   "sg_25_25": 1.03359,
+   "sg_20_20": 1.03388,
+   "sg_60_60f": 1.0342,
+   "salt_g_per_l": 45.86
+  },
+  {
+   "salinity_ppt": 45.0,
+   "density_25c_kg_m3": 1030.924,
+   "sg_25_25": 1.03398,
+   "sg_20_20": 1.03427,
+   "sg_60_60f": 1.03459,
+   "salt_g_per_l": 46.39
+  }
+ ]
+}

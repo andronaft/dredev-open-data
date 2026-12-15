@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Global warming potential, ozone depletion potential and ASHRAE safety class of 22 refrigerants, as listed by US EPA"
+version: "1.0.0"
+date-released: 2026-11-25
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24545617"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/hvac/pt-chart/"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/refrigerant-gwp-safety"
+abstract: "One row per refrigerant for the 22 refrigerants in the Dre Dev PT tables: the 100-year global warming potential exactly as US EPA prints it (with the basis EPA states: AR4, WMO 2022 or the SNAP list), the ozone depletion potential where there is one, and the ASHRAE Standard 34 safety class, each with the EPA page it was read on (read 12 November 2026). One publisher for every GWP, so values can be compared; makers' literature can differ by a unit or two. Companion to the refrigerant PT tables dataset."
+keywords:
+  - "refrigerant"
+  - "GWP"
+  - "global warming potential"
+  - "ozone depletion potential"
+  - "ASHRAE 34"
+  - "safety class"
+  - "A2L"
+  - "AIM Act"
+  - "HFC"
+  - "US EPA"

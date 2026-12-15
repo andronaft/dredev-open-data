@@ -1,0 +1,64 @@
+{
+  "title": "Refrigerant pressure-temperature (saturation) tables for 22 refrigerants",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-20",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>Saturation pressure against temperature for 22 refrigerants (R-410A, R-454B, R-32, R-22, R-134a, R-404A, R-407C, R-290, R-744, R-717 and others), one row every 5 °F, with liquid (bubble) and vapor (dew) columns for blends, in psig, psia and kPa. 17 refrigerants are read from published manufacturer PT charts (Arkema Forane 2025 and 2019, Chemours Opteon YF) with unit conversion as the only arithmetic; R-290, R-600a, R-744, R-717 and R-12 are computed with CoolProp 8.0.0. Each row names its source. These are the tables behind the free PT charts on zhukovskyi.space and the HVAC Charge app.</p><p>The values in the arkema-* and chemours-yf rows were published by Arkema and Chemours; the CC BY 4.0 licence covers the compilation, the conversions and the documentation, not those numbers.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/hvac/pt-chart/\">https://zhukovskyi.space/calculators/hvac/pt-chart/</a>. App: <a href=\"https://zhukovskyi.space/apps/hvac-charge/\">HVAC Charge</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "refrigerant",
+    "pressure-temperature chart",
+    "saturation pressure",
+    "bubble point",
+    "dew point",
+    "HVAC",
+    "refrigeration",
+    "R-454B",
+    "R-32",
+    "R-410A"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/hvac/refrigerant-pt-data.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/refrigerant-pt",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://zhukovskyi.space/calculators/hvac/pt-chart/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://forane.arkema.com/files/live/sites/shared_arkema/files/downloads/fluorochemicals/Forane%20Ref%20PT%20Regular%20Chart%20EN",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://forane.arkema.com/files/live/sites/fluorogases_forane_arkema/files/downloads/literature/general-forane-literature/forane-wall-chart-americas.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.opteon.com/en/-/media/files/opteon/opteon-yf-thermodynamic-properties-eng.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "http://www.coolprop.org/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

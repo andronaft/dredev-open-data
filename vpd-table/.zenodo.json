@@ -1,0 +1,49 @@
+{
+  "title": "Vapour pressure deficit (VPD) table by air temperature and relative humidity, with leaf VPD and dew point, from FAO-56 Eq. 11",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>Vapour pressure deficit for every whole degree from 15 to 35 °C and every 5 % relative humidity from 30 to 90 % (273 rows): saturation vapour pressure e°(T) from FAO Irrigation and Drainage Paper 56, Eq. 11 (Allen et al., 1998), the actual vapour pressure, the air VPD (leaf at air temperature), the leaf VPD for a leaf 2 °C cooler than the air (the default of the GrowLab app), and the dew point. Every value is computed; the formula reproduces all 21 e° values FAO prints in Annex 2, Table 2.3 for 15–35 °C to the third decimal. The table behind the VPD chart on zhukovskyi.space and the GrowLab hydroponics app. No target bands are included: crop VPD targets are guidance, not data.</p><p>All values computed by the author from FAO-56 Eq. 11; the FAO values quoted in the README are used only to check the formula.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html\">https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html</a>. App: <a href=\"https://zhukovskyi.space/apps/growlab/\">GrowLab</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "vapour pressure deficit",
+    "VPD",
+    "VPD chart",
+    "relative humidity",
+    "saturation vapour pressure",
+    "FAO-56",
+    "dew point",
+    "leaf temperature",
+    "greenhouse",
+    "hydroponics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/vpd-table",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.fao.org/4/x0490e/x0490e07.htm",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.fao.org/4/x0490e/x0490e0j.htm",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

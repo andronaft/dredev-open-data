@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-26",
+  "title": "Shift rota patterns: hours and days off",
+  "title_long": "Shift rota patterns written out day by day: 4 on 4 off, 2-2-3 Pitman, DuPont, Continental and others, with average hours per week and days off per year",
+  "subtitle": "13 shift patterns day by day: cycle, shift length, hours per week, days off",
+  "description": "Thirteen common shift rotas, each written out day by day as a string of letters (D day, N night, E early, L late, X 8-hour night, T 10-hour day, W 9 to 5, F 24-hour, O off), with the cycle as runs, the cycle length, shifts and days off per cycle, the shift length, hours per cycle, the average hours per week (hours per cycle ÷ cycle days × 7), the average days off per year (days off per cycle ÷ cycle days × 365.25), the longest run of shifts and the longest break. It covers the six patterns of the free shift calendars on zhukovskyi.space (4 on 4 off, 2-2-3 Pitman, DuPont, 3 on 3 off, 4 on 3 off, Continental) and the eleven presets of the ShiftWise shift calendar app (with its default shift times); where a pattern is in both, the two sequences are checked to be the same. Every number is computed from the cycle; scheduled hours only, without unpaid breaks, leave or overtime.",
+  "keywords": ["shift work", "shift pattern", "rota", "roster", "4 on 4 off", "2-2-3", "Pitman", "DuPont", "Continental", "12-hour shifts", "working time"],
+  "page": "https://zhukovskyi.space/calculators/shifts/",
+  "calculator": "https://zhukovskyi.space/calculators/shifts/",
+  "app": ["ShiftWise: Shift Work Calendar", "https://zhukovskyi.space/apps/shiftwise/"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shift_plan",
+    "https://soon.works/shift-patterns/pitman",
+    "https://soon.works/shift-patterns/continental",
+    "https://soon.works/shift-patterns",
+    "https://www.rosterelf.com/uk/guides/shift-patterns"
+  ],
+  "files": ["shift-rota-patterns.csv", "shift-rota-patterns.json"],
+  "columns": [
+    ["pattern", "string", "", "Short key, the same as in the ShiftWise app and the site's code."],
+    ["name", "string", "", "Name of the pattern."],
+    ["cycle", "string", "", "One letter per day of the cycle: D day, N night (12 h), E early, L late, X night (8 h), T 10-hour day, W 9 to 5, F 24-hour, O off."],
+    ["cycle_runs", "string", "", "The cycle as runs of the same letter, for example D×4 O×4."],
+    ["cycle_days", "integer", "days", "Length of the cycle."],
+    ["shifts_per_cycle", "integer", "shifts", "Working days in one cycle."],
+    ["days_off_per_cycle", "integer", "days", "Days off in one cycle."],
+    ["shift_types", "string", "", "The letters used, with shift length and, for ShiftWise presets, the app's default start and end times."],
+    ["shift_hours", "integer", "h", "Scheduled length of each shift (every shift of a pattern has the same length)."],
+    ["hours_per_cycle", "integer", "h", "shifts_per_cycle × shift_hours."],
+    ["avg_hours_per_week", "numeric", "h/week", "hours_per_cycle ÷ cycle_days × 7."],
+    ["days_off_per_year", "numeric", "days/year", "days_off_per_cycle ÷ cycle_days × 365.25."],
+    ["longest_run_of_shifts", "integer", "shifts", "Most shifts in a row, counting across the end of the cycle into the next."],
+    ["longest_break_days", "integer", "days", "Most days off in a row, counting across the end of the cycle."],
+    ["in_shiftwise_app", "string", "", "yes if the pattern is a preset in the ShiftWise app."],
+    ["site_page", "string", "", "The pattern's calendar page on zhukovskyi.space; empty if there is none."],
+    ["sequence_source", "string", "", "Where the day-by-day sequence was read (URLs), or the ShiftWise preset."]
+  ],
+  "notice": "All values computed by the author from the day-by-day cycles; pattern names are common usage, and employers run their own variants."
+}

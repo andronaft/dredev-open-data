@@ -1,0 +1,44 @@
+{
+  "title": "National Electrical Code (NEC) edition in force in each US state, DC and Puerto Rico, with homeowner-wiring rules",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-25",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>The National Electrical Code (NFPA 70) edition enforced statewide in each of the 50 US states, the District of Columbia and Puerto Rico: edition year, effective date, pending adoptions and amendment notes, plus whether a homeowner may wire their own house and on what conditions for the 19 states whose statute or licensing board was read. Editions and dates were read against NFPA's NEC enforcement table (dated 3 August 2026) on 17 November 2026; owner rules from each state's own statute or board on 16-17 November 2026. Every row names its source. Same list as the Electrician Calc app and the table on zhukovskyi.space.</p><p>Facts only, in our own words: no text or table layout is copied from NFPA 70 or NFPA's pages. NEC®, National Electrical Code® and NFPA 70® are registered trademarks of the National Fire Protection Association; this dataset is not affiliated with or endorsed by NFPA.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html\">https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html</a>. App: <a href=\"https://zhukovskyi.space/apps/electrician-calc/\">Electrician Calc</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "National Electrical Code",
+    "NEC",
+    "NFPA 70",
+    "electrical code adoption",
+    "US states",
+    "building codes",
+    "electrician",
+    "homeowner electrical permit",
+    "NEC 2026",
+    "NEC 2023"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/nec-edition-by-state",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.nfpa.org/education-and-research/electrical/nec-enforcement-maps",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Shift rota patterns written out day by day: 4 on 4 off, 2-2-3 Pitman, DuPont, Continental and others, with average hours per week and days off per year",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>Thirteen common shift rotas, each written out day by day as a string of letters (D day, N night, E early, L late, X 8-hour night, T 10-hour day, W 9 to 5, F 24-hour, O off), with the cycle as runs, the cycle length, shifts and days off per cycle, the shift length, hours per cycle, the average hours per week (hours per cycle ÷ cycle days × 7), the average days off per year (days off per cycle ÷ cycle days × 365.25), the longest run of shifts and the longest break. It covers the six patterns of the free shift calendars on zhukovskyi.space (4 on 4 off, 2-2-3 Pitman, DuPont, 3 on 3 off, 4 on 3 off, Continental) and the eleven presets of the ShiftWise shift calendar app (with its default shift times); where a pattern is in both, the two sequences are checked to be the same. Every number is computed from the cycle; scheduled hours only, without unpaid breaks, leave or overtime.</p><p>All values computed by the author from the day-by-day cycles; pattern names are common usage, and employers run their own variants.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/shifts/\">https://zhukovskyi.space/calculators/shifts/</a>. App: <a href=\"https://zhukovskyi.space/apps/shiftwise/\">ShiftWise: Shift Work Calendar</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "shift work",
+    "shift pattern",
+    "rota",
+    "roster",
+    "4 on 4 off",
+    "2-2-3",
+    "Pitman",
+    "DuPont",
+    "Continental",
+    "12-hour shifts",
+    "working time"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/shifts/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/shift-rota-patterns",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://en.wikipedia.org/wiki/Shift_plan",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://soon.works/shift-patterns/pitman",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://soon.works/shift-patterns/continental",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://soon.works/shift-patterns",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.rosterelf.com/uk/guides/shift-patterns",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

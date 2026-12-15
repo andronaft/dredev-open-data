@@ -1,0 +1,238 @@
+{
+ "title": "Refrigerant GWP, ODP and safety class (US EPA)",
+ "version": "1.0.0",
+ "checked": "2026-11-12",
+ "license": "CC-BY-4.0",
+ "url": "https://zhukovskyi.space/calculators/hvac/pt-chart/",
+ "sources": {
+  "https://www.epa.gov/snap/substitutes-refrigerated-transport": "US EPA SNAP, Substitutes in Refrigerated Transport (page updated 20 March 2026)",
+  "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps": "US EPA SNAP, Substitutes in Residential and Light Commercial Air Conditioning and Heat Pumps (page updated 19 March 2026)",
+  "https://www.epa.gov/snap/substitutes-household-refrigerators-and-freezers": "US EPA SNAP, Substitutes in Household Refrigerators and Freezers (page updated 16 March 2026)",
+  "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances": "US EPA, Ozone-Depleting Substances (page updated 9 April 2026)",
+  "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment": "US EPA SNAP, Substitutes in Refrigerated Food Processing and Dispensing Equipment (page updated 20 March 2026)",
+  "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table": "US EPA, Technology Transitions GWP Reference Table (page updated 2 April 2026)"
+ },
+ "built_from": "dredev-tools refdata.py @ 6063d47",
+ "rows": [
+  {
+   "refrigerant": "R-410A",
+   "gwp_100yr": 2088,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-454B",
+   "gwp_100yr": 465,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A2L",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-32",
+   "gwp_100yr": 675,
+   "gwp_basis": "IPCC 2007 (AR4)",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A2L",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-22",
+   "gwp_100yr": 1810,
+   "gwp_basis": "AR4",
+   "gwp_source": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances",
+   "odp": 0.055,
+   "odp_source": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-134a",
+   "gwp_100yr": 1430,
+   "gwp_basis": "IPCC 2007 (AR4)",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-404A",
+   "gwp_100yr": 3922,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-407C",
+   "gwp_100yr": 1774,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-407A",
+   "gwp_100yr": 2110,
+   "gwp_basis": "SNAP list",
+   "gwp_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-448A",
+   "gwp_100yr": 1386,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-449A",
+   "gwp_100yr": 1396,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-452A",
+   "gwp_100yr": 2140,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-transport"
+  },
+  {
+   "refrigerant": "R-513A",
+   "gwp_100yr": 630,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-1234yf",
+   "gwp_100yr": 1,
+   "gwp_basis": "WMO 2022",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A2L",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-507A",
+   "gwp_100yr": 3985,
+   "gwp_basis": "AR4, calculated for the blend",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-427A",
+   "gwp_100yr": 2140,
+   "gwp_basis": "SNAP list",
+   "gwp_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-408A",
+   "gwp_100yr": 3152,
+   "gwp_basis": "SNAP list",
+   "gwp_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment",
+   "odp": 0.026,
+   "odp_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-409A",
+   "gwp_100yr": 1558,
+   "gwp_basis": "SNAP list",
+   "gwp_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment",
+   "odp": 0.047,
+   "odp_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-290",
+   "gwp_100yr": 3.3,
+   "gwp_basis": "IPCC 2007 (AR4)",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A3",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps"
+  },
+  {
+   "refrigerant": "R-600a",
+   "gwp_100yr": 1,
+   "gwp_basis": "WMO 2022",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A3",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-household-refrigerators-and-freezers"
+  },
+  {
+   "refrigerant": "R-744",
+   "gwp_100yr": 1,
+   "gwp_basis": "IPCC 2007 (AR4)",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "A1",
+   "safety_class_source": "https://www.epa.gov/snap/substitutes-refrigerated-food-processing-and-dispensing-equipment"
+  },
+  {
+   "refrigerant": "R-717",
+   "gwp_100yr": 1,
+   "gwp_basis": "WMO 2022",
+   "gwp_source": "https://www.epa.gov/climate-hfcs-reduction/technology-transitions-gwp-reference-table",
+   "odp": 0,
+   "odp_source": "",
+   "safety_class": "B2L",
+   "safety_class_source": ""
+  },
+  {
+   "refrigerant": "R-12",
+   "gwp_100yr": 10900,
+   "gwp_basis": "AR4",
+   "gwp_source": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances",
+   "odp": 1,
+   "odp_source": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances",
+   "safety_class": "A1",
+   "safety_class_source": ""
+  }
+ ]
+}

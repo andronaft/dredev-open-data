@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. If your work depends on one refrigerant, cite the manufacturer's table or CoolProp named in the source column as well."
+type: dataset
+title: "Refrigerant pressure-temperature (saturation) tables for 22 refrigerants"
+version: "1.0.0"
+date-released: 2026-11-20
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+doi: "10.5281/zenodo.24545607"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/calculators/hvac/refrigerant-pt-data.html"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/refrigerant-pt"
+abstract: "Saturation pressure against temperature for 22 refrigerants (R-410A, R-454B, R-32, R-22, R-134a, R-404A, R-407C, R-290, R-744, R-717 and others), one row every 5 °F, with liquid (bubble) and vapor (dew) columns for blends, in psig, psia and kPa. 17 refrigerants are read from published manufacturer PT charts (Arkema Forane 2025 and 2019, Chemours Opteon YF) with unit conversion as the only arithmetic; R-290, R-600a, R-744, R-717 and R-12 are computed with CoolProp 8.0.0. Each row names its source. These are the tables behind the free PT charts on zhukovskyi.space and the HVAC Charge app."
+keywords:
+  - "refrigerant"
+  - "pressure-temperature chart"
+  - "saturation pressure"
+  - "bubble point"
+  - "dew point"
+  - "HVAC"
+  - "refrigeration"
+  - "R-454B"
+  - "R-32"
+  - "R-410A"

@@ -1,0 +1,59 @@
+{
+  "title": "Reinforcing bar sizes of the US (#3–#18), Europe (Ø6–Ø40) and Canada (10M–55M): nominal diameter, area and mass computed at 7,850 kg/m³",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>One row for each of 30 reinforcing bar sizes: US inch-pound bars #3 to #18 (ASTM A615/A615M), European bars Ø6 to Ø40 mm (EN 10080 preferred series) and Canadian metric bars 10M to 55M (CSA G30.18). Each row has the nominal diameter in mm and inches, and the cross-sectional area (mm², in²) and mass (kg/m, lb/ft) computed by the author from that diameter: area = π/4 × d², mass = area × 7,850 kg/m³. Only the nominal diameters come from the standards, as printed in free public tables (Caltrans Bridge Design Details 13.1, Hong Kong CS2:2012, RSIC Manual of Standard Practice); the nominal areas and masses printed in the standards are rounded and can differ from these by up to 0.6 % (Canadian 15M: 1.570 kg/m printed, 1.578 computed from 16.0 mm). The table behind the rebar size chart on zhukovskyi.space and the rebar tools of the SlabCalc app.</p><p>Area and mass computed by the author; only the nominal diameters come from ASTM A615/A615M, EN 10080 and CSA G30.18, whose own tables are not reproduced. ASTM, EN and CSA standard names are used only to identify the sizes.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/concrete/concrete-slab-calculator.html\">https://zhukovskyi.space/calculators/concrete/concrete-slab-calculator.html</a>. App: <a href=\"https://zhukovskyi.space/apps/slabcalc/\">SlabCalc</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "rebar",
+    "reinforcing bar",
+    "rebar sizes",
+    "rebar weight",
+    "ASTM A615",
+    "EN 10080",
+    "CSA G30.18",
+    "concrete",
+    "construction",
+    "unit conversion"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/concrete/rebar-size-chart.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/rebar-sizes-us-eu-canada",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://zhukovskyi.space/calculators/concrete/concrete-slab-calculator.html",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/bridgedesigndetails/chapter-12/202509bdd131reinforcement-a11y.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.cedd.gov.hk/filemanager/eng/content_77/cs2_2012.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://rebar.org/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

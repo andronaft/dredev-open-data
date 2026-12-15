@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-26",
+  "title": "Seawater salinity to specific gravity (EOS-80)",
+  "title_long": "Seawater salinity (0–45 ppt) to density and specific gravity at 25/25 °C, 20/20 °C and 60/60 °F, from the UNESCO one-atmosphere equation of state EOS-80",
+  "subtitle": "Salinity ppt to SG on the 77, 68 and 60 °F scales, density, salt g/L",
+  "description": "Density and specific gravity of seawater for every 0.5 ppt of salinity from 0 to 45 (91 rows), computed with the international one-atmosphere equation of state of seawater (EOS-80; Millero and Poisson 1981, UNESCO 1981): the density at 25 °C, the specific gravity on the three usual reference scales (25/25 °C, the scale of hobby refractometers; 20/20 °C; 60/60 °F, the classic hydrometer scale), and the grams of dissolved salts per litre at 25 °C. Specific gravity t/t is the density of the sample divided by that of pure water at the same temperature. Every value is computed; the equation reproduces the UNESCO check values (for example 1023.34306 kg/m³ at S = 35, 25 °C). Natural seawater of 35 ppt reads 1.0264 at 25/25 °C. The table behind the salinity and specific gravity converter on zhukovskyi.space and the TankLog aquarium app. No target ranges are included.",
+  "keywords": ["seawater", "salinity", "specific gravity", "density", "EOS-80", "UNESCO", "refractometer", "hydrometer", "reef aquarium", "marine aquarium"],
+  "page": "https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html",
+  "calculator": "https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html",
+  "app": ["TankLog", "https://zhukovskyi.space/apps/tanklog/"],
+  "sources": [
+    "https://doi.org/10.1016/0198-0149(81)90122-9",
+    "https://repository.oceanbestpractices.org/handle/11329/109"
+  ],
+  "files": ["seawater-salinity-specific-gravity.csv", "seawater-salinity-specific-gravity.json"],
+  "columns": [
+    ["salinity_ppt", "numeric", "ppt (g/kg)", "Practical salinity, 0 to 45 in steps of 0.5; numerically the same as parts per thousand by mass."],
+    ["density_25c_kg_m3", "numeric", "kg/m³", "Density at 25 °C and one atmosphere, EOS-80 one-atmosphere equation."],
+    ["sg_25_25", "numeric", "", "Specific gravity 25/25 °C (77/77 °F): density at 25 °C ÷ density of pure water at 25 °C. The scale of hobby refractometers."],
+    ["sg_20_20", "numeric", "", "Specific gravity 20/20 °C (68/68 °F)."],
+    ["sg_60_60f", "numeric", "", "Specific gravity 60/60 °F (15.556/15.556 °C), the classic hydrometer scale."],
+    ["salt_g_per_l", "numeric", "g/L", "Dissolved salts per litre of this water at 25 °C: salinity_ppt × density_25c_kg_m3 / 1000."]
+  ],
+  "notice": "All values computed by the author from the published EOS-80 equation; the UNESCO check values quoted in check.py are used only to check it."
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Un-ionized ammonia (NH3) as a percentage of total ammonia by pH (6.0–9.0) and temperature (0–30 °C), Emerson et al. (1975) equation as used by US EPA",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>The share of total ammonia (NH3 + NH4+) present as toxic un-ionized ammonia (NH3) in fresh water, for every 0.1 pH unit from 6.0 to 9.0 and every whole degree from 0 to 30 °C (961 rows), with the temperature in °F and the pKa of the ammonium ion. Computed with the equation of Emerson, Russo, Lund and Thurston (1975), pKa = 0.09018 + 2729.92 / (273.2 + t) (t in °C) and NH3 % = 100 / (1 + 10^(pKa − pH)), written exactly as US EPA prints it in its ammonia criteria documents (1999 Update, EPA-822-R-99-014; 2013 freshwater criteria, EPA-822-R-13-001). Every value is computed; it reproduces all 38 cells checked against the Emerson et al. table reproduced in EPA's 1984 ammonia criteria document. Aquarium and pond test kits report total ammonia: multiply a reading by the percentage here to get free NH3. The table behind the ammonia chart on zhukovskyi.space and the TankLog aquarium app. Fresh water only (zero salinity); no toxicity thresholds are included.</p><p>All values computed by the author from the Emerson et al. (1975) equation; the published table values quoted in check.py are used only to check it.</p><p>Web calculator: <a href=\"https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html\">https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html</a>. App: <a href=\"https://zhukovskyi.space/apps/tanklog/\">TankLog</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "ammonia",
+    "un-ionized ammonia",
+    "free ammonia",
+    "NH3",
+    "ammonium",
+    "pKa",
+    "aquarium",
+    "aquaculture",
+    "water quality",
+    "Emerson 1975"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/aquarium-ammonia-fraction",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://doi.org/10.1139/f75-274",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://19january2021snapshot.epa.gov/sites/static/files/2015-08/documents/aquatic-life-ambient-water-quality-criteria-for-ammonia-freshwater-2013.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/docs/cmnt081712/srcsd/usepa99update.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://19january2021snapshot.epa.gov/sites/static/files/2019-02/documents/ambient-wqc-ammonia-1984.pdf",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

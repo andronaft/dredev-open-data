@@ -1,0 +1,5260 @@
+{
+  "title": "Minimum daily rest between shifts and public holidays, by country",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "url": "https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html",
+  "sources": {
+    "rest_rules": "each row's rest_law_url, read on 2026-11-26",
+    "uk_bank_holidays": "https://www.gov.uk/bank-holidays.json (fetched 2026-11-26), Open Government Licence v3.0; the same dates as the ShiftWise app (lib/feature/bank_holidays_data.dart at b3a7536)",
+    "other_holidays": "computed from the national rules in the ShiftWise app (lib/feature/bank_holidays.dart at b3a7536); 2026 equals the dates the app's tests pin (test/bank_holidays_test.dart)",
+    "easter": "anonymous Gregorian algorithm; Orthodox Easter by Meeus's Julian algorithm + 13 days"
+  },
+  "rows": [
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "region_name": "England and Wales",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 consecutive hours of rest in each 24-hour period (workers 18 and over; 12 hours for young workers).",
+      "rest_law": "Working Time Regulations 1998, regulation 10(1)",
+      "rest_law_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/10",
+      "holidays_scope": "Bank holidays, gov.uk list (one-off holidays included)",
+      "holidays_source_url": "https://www.gov.uk/bank-holidays",
+      "holiday_years": "2019–2028",
+      "holidays_in_2027": 8,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-26 Good Friday; 2027-03-29 Easter Monday; 2027-05-03 Early May bank holiday; 2027-05-31 Spring bank holiday; 2027-08-30 Summer bank holiday; 2027-12-27 Christmas Day; 2027-12-28 Boxing Day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "region_name": "Scotland",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 consecutive hours of rest in each 24-hour period (workers 18 and over; 12 hours for young workers).",
+      "rest_law": "Working Time Regulations 1998, regulation 10(1)",
+      "rest_law_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/10",
+      "holidays_scope": "Bank holidays, gov.uk list (one-off holidays included)",
+      "holidays_source_url": "https://www.gov.uk/bank-holidays",
+      "holiday_years": "2019–2028",
+      "holidays_in_2027": 9,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-01-04 2nd January; 2027-03-26 Good Friday; 2027-05-03 Early May bank holiday; 2027-05-31 Spring bank holiday; 2027-08-02 Summer bank holiday; 2027-11-30 St Andrew's Day; 2027-12-27 Christmas Day; 2027-12-28 Boxing Day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "region_name": "Northern Ireland",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 consecutive hours of rest in each 24-hour period (workers 18 and over; 12 hours for young workers).",
+      "rest_law": "Working Time Regulations (Northern Ireland) 2016, regulation 12(1)",
+      "rest_law_url": "https://www.legislation.gov.uk/nisr/2016/49/regulation/12",
+      "holidays_scope": "Bank holidays, gov.uk list (one-off holidays included)",
+      "holidays_source_url": "https://www.gov.uk/bank-holidays",
+      "holiday_years": "2019–2028",
+      "holidays_in_2027": 10,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-17 St Patrick's Day; 2027-03-26 Good Friday; 2027-03-29 Easter Monday; 2027-05-03 Early May bank holiday; 2027-05-31 Spring bank holiday; 2027-07-12 Battle of the Boyne (Orangemen's Day); 2027-08-30 Summer bank holiday; 2027-12-27 Christmas Day; 2027-12-28 Boxing Day"
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "region_name": "Ireland",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 consecutive hours of rest in each period of 24 hours.",
+      "rest_law": "Organisation of Working Time Act 1997, section 11",
+      "rest_law_url": "https://revisedacts.lawreform.ie/eli/1997/act/20/section/11/revised/en/html",
+      "holidays_scope": "Public holidays (Citizens Information); a holiday on a weekend stays on its date and gives an entitlement instead",
+      "holidays_source_url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/public-holidays/",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 10,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-02-01 St Brigid's Day; 2027-03-17 St Patrick's Day; 2027-03-29 Easter Monday; 2027-05-03 May bank holiday; 2027-06-07 June bank holiday; 2027-08-02 August bank holiday; 2027-10-25 October bank holiday; 2027-12-25 Christmas Day; 2027-12-26 St Stephen's Day"
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "region_name": "Germany",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 uninterrupted hours after the end of the daily working time; up to 1 hour less in the sectors listed in § 5(2) (hospitals and care, hotels and restaurants, transport, broadcasting, farming) if each cut is made up within a calendar month or four weeks by a rest of at least 12 hours.",
+      "rest_law": "Arbeitszeitgesetz (ArbZG), § 5(1)",
+      "rest_law_url": "https://www.gesetze-im-internet.de/arbzg/__5.html",
+      "holidays_scope": "The nine holidays common to all 16 states' holiday laws (states add their own)",
+      "holidays_source_url": "",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 9,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-26 Good Friday; 2027-03-29 Easter Monday; 2027-05-01 Labour Day; 2027-05-06 Ascension Day; 2027-05-17 Whit Monday; 2027-10-03 Day of German Unity; 2027-12-25 Christmas Day; 2027-12-26 Second Day of Christmas"
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "region_name": "Spain",
+      "min_daily_rest_hours": 12,
+      "rest_rule": "At least 12 hours between the end of one working day and the start of the next.",
+      "rest_law": "Estatuto de los Trabajadores (Real Decreto Legislativo 2/2015), article 34.3",
+      "rest_law_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+      "holidays_scope": "The ten national days (Estatuto de los Trabajadores art. 37.2); regions can swap some of them",
+      "holidays_source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 10,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-01-06 Epiphany; 2027-03-26 Good Friday; 2027-05-01 Labour Day; 2027-08-15 Assumption of Mary; 2027-10-12 National Day of Spain; 2027-11-01 All Saints' Day; 2027-12-06 Constitution Day; 2027-12-08 Immaculate Conception; 2027-12-25 Christmas Day"
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "region_name": "France",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 consecutive hours of daily rest; exceptions in L3131-2 and L3131-3.",
+      "rest_law": "Code du travail, article L3131-1",
+      "rest_law_url": "https://code.travail.gouv.fr/code-du-travail/l3131-1",
+      "holidays_scope": "Code du travail, article L3133-1 (Alsace-Moselle adds Good Friday and 26 December)",
+      "holidays_source_url": "https://code.travail.gouv.fr/code-du-travail/l3133-1",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 11,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-29 Easter Monday; 2027-05-01 Labour Day; 2027-05-06 Ascension Day; 2027-05-08 Victory in Europe Day; 2027-05-17 Whit Monday; 2027-07-14 National Day (14 July); 2027-08-15 Assumption of Mary; 2027-11-01 All Saints' Day; 2027-11-11 Armistice Day; 2027-12-25 Christmas Day"
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "region_name": "Italy",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "11 hours of consecutive rest every 24 hours.",
+      "rest_law": "Decreto legislativo 8 aprile 2003, n. 66, article 7",
+      "rest_law_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art7",
+      "holidays_scope": "Law 260/1949 as amended and Law 151/2025 (4 October from 2026); local patron saints not included",
+      "holidays_source_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 13,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-01-06 Epiphany; 2027-03-28 Easter Sunday; 2027-03-29 Easter Monday; 2027-04-25 Liberation Day; 2027-05-01 Labour Day; 2027-06-02 Republic Day; 2027-08-15 Assumption of Mary; 2027-10-04 St Francis of Assisi; 2027-11-01 All Saints' Day; 2027-12-08 Immaculate Conception; 2027-12-25 Christmas Day; 2027-12-26 St Stephen's Day"
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "region_name": "Netherlands",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 uninterrupted hours in every 24 hours (workers 18 and over), once in every 7 × 24 hours reducible to 8 if the work requires it.",
+      "rest_law": "Arbeidstijdenwet, article 5:3(2)",
+      "rest_law_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0007671&hoofdstuk=5&paragraaf=5.2&artikel=5:3",
+      "holidays_scope": "Official holidays (Rijksoverheid); whether one is a paid day off depends on the collective agreement",
+      "holidays_source_url": "https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/officiele-feestdagen",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 11,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-26 Good Friday; 2027-03-28 Easter Sunday; 2027-03-29 Easter Monday; 2027-04-27 King's Day; 2027-05-05 Liberation Day; 2027-05-06 Ascension Day; 2027-05-16 Whit Sunday; 2027-05-17 Whit Monday; 2027-12-25 Christmas Day; 2027-12-26 Second Day of Christmas"
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "region_name": "Poland",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "At least 11 hours of uninterrupted rest in every 24 hours (with the exceptions of § 3 and arts. 136 § 2 and 137).",
+      "rest_law": "Kodeks pracy, art. 132 § 1 (consolidated text, Dz. U. 2026 poz. 1245)",
+      "rest_law_url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+      "holidays_scope": "Ustawa o dniach wolnych od pracy (1951) as amended; Christmas Eve a day off from 2025",
+      "holidays_source_url": "https://www.gov.pl/web/rodzina/wolna-wigilia-od-przyszlego-roku",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 14,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-01-06 Epiphany; 2027-03-28 Easter Sunday; 2027-03-29 Easter Monday; 2027-05-01 Labour Day; 2027-05-03 Constitution Day (3 May); 2027-05-16 Pentecost Sunday; 2027-05-27 Corpus Christi; 2027-08-15 Assumption of Mary; 2027-11-01 All Saints' Day; 2027-11-11 Independence Day; 2027-12-24 Christmas Eve; 2027-12-25 Christmas Day; 2027-12-26 Second Day of Christmas"
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "region_name": "Brazil",
+      "min_daily_rest_hours": 11,
+      "rest_rule": "A minimum of 11 consecutive hours of rest between two working days.",
+      "rest_law": "Consolidação das Leis do Trabalho (Decreto-Lei 5.452/1943), art. 66",
+      "rest_law_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+      "holidays_scope": "National holidays (Leis 662/1949, 6.802/1980 and others), 20 November since Lei 14.759/2023; Carnival and Corpus Christi are optional and not included",
+      "holidays_source_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 10,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-26 Good Friday; 2027-04-21 Tiradentes; 2027-05-01 Labour Day; 2027-09-07 Independence Day; 2027-10-12 Our Lady of Aparecida; 2027-11-02 All Souls' Day; 2027-11-15 Proclamation of the Republic; 2027-11-20 Black Consciousness Day (Zumbi); 2027-12-25 Christmas Day"
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "region_name": "Mexico",
+      "min_daily_rest_hours": "",
+      "rest_rule": "No minimum rest between two working days in the chapter on the working day (arts. 58–68); instead ordinary plus overtime hours may not pass 12 a day (art. 68) and every six days worked give one paid rest day (art. 69).",
+      "rest_law": "Ley Federal del Trabajo, arts. 58–69 (text in force, last reform DOF 14-05-2026)",
+      "rest_law_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "holidays_scope": "Ley Federal del Trabajo, art. 74 (election days not included)",
+      "holidays_source_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 7,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-02-01 Constitution Day (for 5 February); 2027-03-15 Benito Juárez's birthday (for 21 March); 2027-05-01 Labour Day; 2027-09-16 Independence Day; 2027-11-15 Revolution Day (for 20 November); 2027-12-25 Christmas Day"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "region_name": "United States",
+      "min_daily_rest_hours": "",
+      "rest_rule": "No federal minimum: the Fair Labor Standards Act sets no limit on the hours of employees 16 and over and has no daily-rest rule. Some states, sectors (for example transport hours of service) and contracts do.",
+      "rest_law": "Fair Labor Standards Act (US Department of Labor)",
+      "rest_law_url": "https://www.dol.gov/agencies/whd/overtime",
+      "holidays_scope": "The 11 federal holidays of 5 U.S.C. 6103 as OPM lists them; a Saturday holiday is kept on the Friday before, a Sunday one on the Monday after",
+      "holidays_source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 12,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-01-18 Birthday of Martin Luther King, Jr.; 2027-02-15 Washington's Birthday; 2027-05-31 Memorial Day; 2027-06-18 Juneteenth National Independence Day; 2027-07-05 Independence Day; 2027-09-06 Labor Day; 2027-10-11 Columbus Day; 2027-11-11 Veterans Day; 2027-11-25 Thanksgiving Day; 2027-12-24 Christmas Day; 2027-12-31 New Year's Day"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "region_name": "Ukraine",
+      "min_daily_rest_hours": "",
+      "rest_rule": "The break between shifts must be at least twice the length of the previous shift, lunch break included; two shifts in a row are forbidden.",
+      "rest_law": "Кодекс законів про працю України (КЗпП), стаття 59",
+      "rest_law_url": "https://zakon.rada.gov.ua/laws/show/322-08",
+      "holidays_scope": "Labour Code art. 73 as amended by Law 3006-IX (2023), Orthodox Easter and Trinity. While martial law lasts they are not days off (Law 2136-IX, art. 6 part 6: art. 73 of the Labour Code does not apply; read 26 November 2026 at zakon.rada.gov.ua/laws/show/2136-20)",
+      "holidays_source_url": "https://zakon.rada.gov.ua/laws/show/322-08",
+      "holiday_years": "2026–2028",
+      "holidays_in_2027": 11,
+      "holidays_2027": "2027-01-01 New Year's Day; 2027-03-08 International Women's Day; 2027-05-01 Labour Day; 2027-05-02 Easter (Orthodox); 2027-05-08 Day of Remembrance and Victory over Nazism; 2027-06-20 Trinity (Orthodox); 2027-06-28 Constitution Day; 2027-07-15 Statehood Day; 2027-08-24 Independence Day; 2027-10-01 Defenders Day; 2027-12-25 Christmas Day"
+    }
+  ],
+  "holidays": [
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-01-01",
+      "weekday": "Tuesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-04-19",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-04-22",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-05-06",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-05-27",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-08-26",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-12-25",
+      "weekday": "Wednesday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2019-12-26",
+      "weekday": "Thursday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-01-01",
+      "weekday": "Wednesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-04-10",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-04-13",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-05-08",
+      "weekday": "Friday",
+      "name": "Early May bank holiday (VE day)",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-05-25",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-08-31",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2020-12-28",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-04-02",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-04-05",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-05-03",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-05-31",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-08-30",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-12-27",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2021-12-28",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-01-03",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-04-15",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-04-18",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-05-02",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-06-02",
+      "weekday": "Thursday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-06-03",
+      "weekday": "Friday",
+      "name": "Platinum Jubilee bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-08-29",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-09-19",
+      "weekday": "Monday",
+      "name": "Bank Holiday for the State Funeral of Queen Elizabeth II",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-12-26",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2022-12-27",
+      "weekday": "Tuesday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-01-02",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-04-07",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-04-10",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-05-01",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-05-08",
+      "weekday": "Monday",
+      "name": "Bank holiday for the coronation of King Charles III",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-05-29",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-08-28",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2023-12-26",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-01-01",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-03-29",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-04-01",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-05-06",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-05-27",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-08-26",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-12-25",
+      "weekday": "Wednesday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2024-12-26",
+      "weekday": "Thursday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-01-01",
+      "weekday": "Wednesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-04-18",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-04-21",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-05-05",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-05-26",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-08-25",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-12-25",
+      "weekday": "Thursday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2025-12-26",
+      "weekday": "Friday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-05-04",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-08-31",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-05-03",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-05-31",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-08-30",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-12-27",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2027-12-28",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-01-03",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-05-29",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-08-28",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "england-and-wales",
+      "country_code": "GB",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-01-01",
+      "weekday": "Tuesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-01-02",
+      "weekday": "Wednesday",
+      "name": "2nd January",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-04-19",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-05-06",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-05-27",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-08-05",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-12-02",
+      "weekday": "Monday",
+      "name": "St Andrew's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-12-25",
+      "weekday": "Wednesday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2019-12-26",
+      "weekday": "Thursday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-01-01",
+      "weekday": "Wednesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-01-02",
+      "weekday": "Thursday",
+      "name": "2nd January",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-04-10",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-05-08",
+      "weekday": "Friday",
+      "name": "Early May bank holiday (VE day)",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-05-25",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-08-03",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-11-30",
+      "weekday": "Monday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2020-12-28",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-01-04",
+      "weekday": "Monday",
+      "name": "2nd January",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-04-02",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-05-03",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-05-31",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-08-02",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-11-30",
+      "weekday": "Tuesday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-12-27",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2021-12-28",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-01-03",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-01-04",
+      "weekday": "Tuesday",
+      "name": "2nd January",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-04-15",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-05-02",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-06-02",
+      "weekday": "Thursday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-06-03",
+      "weekday": "Friday",
+      "name": "Platinum Jubilee bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-08-01",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-09-19",
+      "weekday": "Monday",
+      "name": "Bank Holiday for the State Funeral of Queen Elizabeth II",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-11-30",
+      "weekday": "Wednesday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-12-26",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2022-12-27",
+      "weekday": "Tuesday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-01-02",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-01-03",
+      "weekday": "Tuesday",
+      "name": "2nd January",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-04-07",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-05-01",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-05-08",
+      "weekday": "Monday",
+      "name": "Bank holiday for the coronation of King Charles III",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-05-29",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-08-07",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-11-30",
+      "weekday": "Thursday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2023-12-26",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-01-01",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-01-02",
+      "weekday": "Tuesday",
+      "name": "2nd January",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-03-29",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-05-06",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-05-27",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-08-05",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-12-02",
+      "weekday": "Monday",
+      "name": "St Andrew's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-12-25",
+      "weekday": "Wednesday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2024-12-26",
+      "weekday": "Thursday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-01-01",
+      "weekday": "Wednesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-01-02",
+      "weekday": "Thursday",
+      "name": "2nd January",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-04-18",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-05-05",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-05-26",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-08-04",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-12-01",
+      "weekday": "Monday",
+      "name": "St Andrew's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-12-25",
+      "weekday": "Thursday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2025-12-26",
+      "weekday": "Friday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-01-02",
+      "weekday": "Friday",
+      "name": "2nd January",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-05-04",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-06-15",
+      "weekday": "Monday",
+      "name": "World Cup bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-08-03",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-11-30",
+      "weekday": "Monday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "name": "2nd January",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-05-03",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-05-31",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-08-02",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-11-30",
+      "weekday": "Tuesday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-12-27",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2027-12-28",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-01-03",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-01-04",
+      "weekday": "Tuesday",
+      "name": "2nd January",
+      "note": "substitute day"
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-05-29",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-08-07",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-11-30",
+      "weekday": "Thursday",
+      "name": "St Andrew's Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "scotland",
+      "country_code": "GB",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-01-01",
+      "weekday": "Tuesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-03-18",
+      "weekday": "Monday",
+      "name": "St Patrick's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-04-19",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-04-22",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-05-06",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-05-27",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-07-12",
+      "weekday": "Friday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-08-26",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-12-25",
+      "weekday": "Wednesday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2019-12-26",
+      "weekday": "Thursday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-01-01",
+      "weekday": "Wednesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-03-17",
+      "weekday": "Tuesday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-04-10",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-04-13",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-05-08",
+      "weekday": "Friday",
+      "name": "Early May bank holiday (VE day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-05-25",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-07-13",
+      "weekday": "Monday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-08-31",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2020-12-28",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-03-17",
+      "weekday": "Wednesday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-04-02",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-04-05",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-05-03",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-05-31",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-07-12",
+      "weekday": "Monday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-08-30",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-12-27",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2021-12-28",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-01-03",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-03-17",
+      "weekday": "Thursday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-04-15",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-04-18",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-05-02",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-06-02",
+      "weekday": "Thursday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-06-03",
+      "weekday": "Friday",
+      "name": "Platinum Jubilee bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-07-12",
+      "weekday": "Tuesday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-08-29",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-09-19",
+      "weekday": "Monday",
+      "name": "Bank Holiday for the State Funeral of Queen Elizabeth II",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-12-26",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2022-12-27",
+      "weekday": "Tuesday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-01-02",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-03-17",
+      "weekday": "Friday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-04-07",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-04-10",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-05-01",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-05-08",
+      "weekday": "Monday",
+      "name": "Bank holiday for the coronation of King Charles III",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-05-29",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-07-12",
+      "weekday": "Wednesday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-08-28",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2023-12-26",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-01-01",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-03-18",
+      "weekday": "Monday",
+      "name": "St Patrick's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-03-29",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-04-01",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-05-06",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-05-27",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-07-12",
+      "weekday": "Friday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-08-26",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-12-25",
+      "weekday": "Wednesday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2024-12-26",
+      "weekday": "Thursday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-01-01",
+      "weekday": "Wednesday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-03-17",
+      "weekday": "Monday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-04-18",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-04-21",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-05-05",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-05-26",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-07-14",
+      "weekday": "Monday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-08-25",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-12-25",
+      "weekday": "Thursday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2025-12-26",
+      "weekday": "Friday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-03-17",
+      "weekday": "Tuesday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-05-04",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-07-13",
+      "weekday": "Monday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-08-31",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-03-17",
+      "weekday": "Wednesday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-05-03",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-05-31",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-07-12",
+      "weekday": "Monday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-08-30",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-12-27",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2027-12-28",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-01-03",
+      "weekday": "Monday",
+      "name": "New Year's Day",
+      "note": "substitute day"
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-03-17",
+      "weekday": "Friday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Early May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-05-29",
+      "weekday": "Monday",
+      "name": "Spring bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-07-12",
+      "weekday": "Wednesday",
+      "name": "Battle of the Boyne (Orangemen's Day)",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-08-28",
+      "weekday": "Monday",
+      "name": "Summer bank holiday",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "northern-ireland",
+      "country_code": "GB",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "Boxing Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-02-02",
+      "weekday": "Monday",
+      "name": "St Brigid's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-03-17",
+      "weekday": "Tuesday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-05-04",
+      "weekday": "Monday",
+      "name": "May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-06-01",
+      "weekday": "Monday",
+      "name": "June bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-08-03",
+      "weekday": "Monday",
+      "name": "August bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-10-26",
+      "weekday": "Monday",
+      "name": "October bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "name": "St Stephen's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-02-01",
+      "weekday": "Monday",
+      "name": "St Brigid's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-03-17",
+      "weekday": "Wednesday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-05-03",
+      "weekday": "Monday",
+      "name": "May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-06-07",
+      "weekday": "Monday",
+      "name": "June bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-08-02",
+      "weekday": "Monday",
+      "name": "August bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-10-25",
+      "weekday": "Monday",
+      "name": "October bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2027-12-26",
+      "weekday": "Sunday",
+      "name": "St Stephen's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-02-07",
+      "weekday": "Monday",
+      "name": "St Brigid's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-03-17",
+      "weekday": "Friday",
+      "name": "St Patrick's Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "May bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-06-05",
+      "weekday": "Monday",
+      "name": "June bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-08-07",
+      "weekday": "Monday",
+      "name": "August bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-10-30",
+      "weekday": "Monday",
+      "name": "October bank holiday",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "ireland",
+      "country_code": "IE",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "St Stephen's Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-05-14",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-10-03",
+      "weekday": "Saturday",
+      "name": "Day of German Unity",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-05-06",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-05-17",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-10-03",
+      "weekday": "Sunday",
+      "name": "Day of German Unity",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2027-12-26",
+      "weekday": "Sunday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-05-25",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-06-05",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-10-03",
+      "weekday": "Tuesday",
+      "name": "Day of German Unity",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "germany",
+      "country_code": "DE",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-01-06",
+      "weekday": "Tuesday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-08-15",
+      "weekday": "Saturday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-10-12",
+      "weekday": "Monday",
+      "name": "National Day of Spain",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-11-01",
+      "weekday": "Sunday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": "Constitution Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": "Immaculate Conception",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-08-15",
+      "weekday": "Sunday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-10-12",
+      "weekday": "Tuesday",
+      "name": "National Day of Spain",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-11-01",
+      "weekday": "Monday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-12-06",
+      "weekday": "Monday",
+      "name": "Constitution Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-12-08",
+      "weekday": "Wednesday",
+      "name": "Immaculate Conception",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-01-06",
+      "weekday": "Thursday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-08-15",
+      "weekday": "Tuesday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-10-12",
+      "weekday": "Thursday",
+      "name": "National Day of Spain",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-11-01",
+      "weekday": "Wednesday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-12-06",
+      "weekday": "Wednesday",
+      "name": "Constitution Day",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-12-08",
+      "weekday": "Friday",
+      "name": "Immaculate Conception",
+      "note": ""
+    },
+    {
+      "region": "spain",
+      "country_code": "ES",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-05-08",
+      "weekday": "Friday",
+      "name": "Victory in Europe Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-05-14",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-07-14",
+      "weekday": "Tuesday",
+      "name": "National Day (14 July)",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-08-15",
+      "weekday": "Saturday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-11-01",
+      "weekday": "Sunday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-11-11",
+      "weekday": "Wednesday",
+      "name": "Armistice Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-05-06",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-05-08",
+      "weekday": "Saturday",
+      "name": "Victory in Europe Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-05-17",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-07-14",
+      "weekday": "Wednesday",
+      "name": "National Day (14 July)",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-08-15",
+      "weekday": "Sunday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-11-01",
+      "weekday": "Monday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-11-11",
+      "weekday": "Thursday",
+      "name": "Armistice Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-05-08",
+      "weekday": "Monday",
+      "name": "Victory in Europe Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-05-25",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-06-05",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-07-14",
+      "weekday": "Friday",
+      "name": "National Day (14 July)",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-08-15",
+      "weekday": "Tuesday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-11-01",
+      "weekday": "Wednesday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-11-11",
+      "weekday": "Saturday",
+      "name": "Armistice Day",
+      "note": ""
+    },
+    {
+      "region": "france",
+      "country_code": "FR",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-01-06",
+      "weekday": "Tuesday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-04-05",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-04-25",
+      "weekday": "Saturday",
+      "name": "Liberation Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-06-02",
+      "weekday": "Tuesday",
+      "name": "Republic Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-08-15",
+      "weekday": "Saturday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-10-04",
+      "weekday": "Sunday",
+      "name": "St Francis of Assisi",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-11-01",
+      "weekday": "Sunday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": "Immaculate Conception",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "name": "St Stephen's Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-03-28",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-04-25",
+      "weekday": "Sunday",
+      "name": "Liberation Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-06-02",
+      "weekday": "Wednesday",
+      "name": "Republic Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-08-15",
+      "weekday": "Sunday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-10-04",
+      "weekday": "Monday",
+      "name": "St Francis of Assisi",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-11-01",
+      "weekday": "Monday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-12-08",
+      "weekday": "Wednesday",
+      "name": "Immaculate Conception",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2027-12-26",
+      "weekday": "Sunday",
+      "name": "St Stephen's Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-01-06",
+      "weekday": "Thursday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-04-16",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-04-25",
+      "weekday": "Tuesday",
+      "name": "Liberation Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-06-02",
+      "weekday": "Friday",
+      "name": "Republic Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-08-15",
+      "weekday": "Tuesday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-10-04",
+      "weekday": "Wednesday",
+      "name": "St Francis of Assisi",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-11-01",
+      "weekday": "Wednesday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-12-08",
+      "weekday": "Friday",
+      "name": "Immaculate Conception",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "italy",
+      "country_code": "IT",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "St Stephen's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-04-05",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-04-27",
+      "weekday": "Monday",
+      "name": "King's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-05-05",
+      "weekday": "Tuesday",
+      "name": "Liberation Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-05-14",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-05-24",
+      "weekday": "Sunday",
+      "name": "Whit Sunday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-03-28",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-04-27",
+      "weekday": "Tuesday",
+      "name": "King's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-05-05",
+      "weekday": "Wednesday",
+      "name": "Liberation Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-05-06",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-05-16",
+      "weekday": "Sunday",
+      "name": "Whit Sunday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-05-17",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2027-12-26",
+      "weekday": "Sunday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-04-16",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-04-27",
+      "weekday": "Thursday",
+      "name": "King's Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-05-05",
+      "weekday": "Friday",
+      "name": "Liberation Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-05-25",
+      "weekday": "Thursday",
+      "name": "Ascension Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-06-04",
+      "weekday": "Sunday",
+      "name": "Whit Sunday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-06-05",
+      "weekday": "Monday",
+      "name": "Whit Monday",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "netherlands",
+      "country_code": "NL",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-01-06",
+      "weekday": "Tuesday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-04-05",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-04-06",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-05-03",
+      "weekday": "Sunday",
+      "name": "Constitution Day (3 May)",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-05-24",
+      "weekday": "Sunday",
+      "name": "Pentecost Sunday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-06-04",
+      "weekday": "Thursday",
+      "name": "Corpus Christi",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-08-15",
+      "weekday": "Saturday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-11-01",
+      "weekday": "Sunday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-11-11",
+      "weekday": "Wednesday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-12-24",
+      "weekday": "Thursday",
+      "name": "Christmas Eve",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-03-28",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-03-29",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-05-03",
+      "weekday": "Monday",
+      "name": "Constitution Day (3 May)",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-05-16",
+      "weekday": "Sunday",
+      "name": "Pentecost Sunday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-05-27",
+      "weekday": "Thursday",
+      "name": "Corpus Christi",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-08-15",
+      "weekday": "Sunday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-11-01",
+      "weekday": "Monday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-11-11",
+      "weekday": "Thursday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-12-24",
+      "weekday": "Friday",
+      "name": "Christmas Eve",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2027-12-26",
+      "weekday": "Sunday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-01-06",
+      "weekday": "Thursday",
+      "name": "Epiphany",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-04-16",
+      "weekday": "Sunday",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-04-17",
+      "weekday": "Monday",
+      "name": "Easter Monday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-05-03",
+      "weekday": "Wednesday",
+      "name": "Constitution Day (3 May)",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-06-04",
+      "weekday": "Sunday",
+      "name": "Pentecost Sunday",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-06-15",
+      "weekday": "Thursday",
+      "name": "Corpus Christi",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-08-15",
+      "weekday": "Tuesday",
+      "name": "Assumption of Mary",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-11-01",
+      "weekday": "Wednesday",
+      "name": "All Saints' Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-11-11",
+      "weekday": "Saturday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-12-24",
+      "weekday": "Sunday",
+      "name": "Christmas Eve",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "poland",
+      "country_code": "PL",
+      "date": "2028-12-26",
+      "weekday": "Tuesday",
+      "name": "Second Day of Christmas",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-04-03",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-04-21",
+      "weekday": "Tuesday",
+      "name": "Tiradentes",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-09-07",
+      "weekday": "Monday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-10-12",
+      "weekday": "Monday",
+      "name": "Our Lady of Aparecida",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-11-02",
+      "weekday": "Monday",
+      "name": "All Souls' Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-11-15",
+      "weekday": "Sunday",
+      "name": "Proclamation of the Republic",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-11-20",
+      "weekday": "Friday",
+      "name": "Black Consciousness Day (Zumbi)",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-03-26",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-04-21",
+      "weekday": "Wednesday",
+      "name": "Tiradentes",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-09-07",
+      "weekday": "Tuesday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-10-12",
+      "weekday": "Tuesday",
+      "name": "Our Lady of Aparecida",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-11-02",
+      "weekday": "Tuesday",
+      "name": "All Souls' Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-11-15",
+      "weekday": "Monday",
+      "name": "Proclamation of the Republic",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-11-20",
+      "weekday": "Saturday",
+      "name": "Black Consciousness Day (Zumbi)",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-04-14",
+      "weekday": "Friday",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-04-21",
+      "weekday": "Friday",
+      "name": "Tiradentes",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-09-07",
+      "weekday": "Thursday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-10-12",
+      "weekday": "Thursday",
+      "name": "Our Lady of Aparecida",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-11-02",
+      "weekday": "Thursday",
+      "name": "All Souls' Day",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-11-15",
+      "weekday": "Wednesday",
+      "name": "Proclamation of the Republic",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-11-20",
+      "weekday": "Monday",
+      "name": "Black Consciousness Day (Zumbi)",
+      "note": ""
+    },
+    {
+      "region": "brazil",
+      "country_code": "BR",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-02-02",
+      "weekday": "Monday",
+      "name": "Constitution Day (for 5 February)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-03-16",
+      "weekday": "Monday",
+      "name": "Benito Juárez's birthday (for 21 March)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-09-16",
+      "weekday": "Wednesday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-11-16",
+      "weekday": "Monday",
+      "name": "Revolution Day (for 20 November)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-02-01",
+      "weekday": "Monday",
+      "name": "Constitution Day (for 5 February)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-03-15",
+      "weekday": "Monday",
+      "name": "Benito Juárez's birthday (for 21 March)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-09-16",
+      "weekday": "Thursday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-11-15",
+      "weekday": "Monday",
+      "name": "Revolution Day (for 20 November)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-02-07",
+      "weekday": "Monday",
+      "name": "Constitution Day (for 5 February)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-03-20",
+      "weekday": "Monday",
+      "name": "Benito Juárez's birthday (for 21 March)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-09-16",
+      "weekday": "Saturday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-11-20",
+      "weekday": "Monday",
+      "name": "Revolution Day (for 20 November)",
+      "note": ""
+    },
+    {
+      "region": "mexico",
+      "country_code": "MX",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-01-19",
+      "weekday": "Monday",
+      "name": "Birthday of Martin Luther King, Jr.",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-02-16",
+      "weekday": "Monday",
+      "name": "Washington's Birthday",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-05-25",
+      "weekday": "Monday",
+      "name": "Memorial Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-06-19",
+      "weekday": "Friday",
+      "name": "Juneteenth National Independence Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-07-03",
+      "weekday": "Friday",
+      "name": "Independence Day",
+      "note": "observed (falls on Saturday 4 July)"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-09-07",
+      "weekday": "Monday",
+      "name": "Labor Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-10-12",
+      "weekday": "Monday",
+      "name": "Columbus Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-11-11",
+      "weekday": "Wednesday",
+      "name": "Veterans Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-11-26",
+      "weekday": "Thursday",
+      "name": "Thanksgiving Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-01-18",
+      "weekday": "Monday",
+      "name": "Birthday of Martin Luther King, Jr.",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-02-15",
+      "weekday": "Monday",
+      "name": "Washington's Birthday",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-05-31",
+      "weekday": "Monday",
+      "name": "Memorial Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-06-18",
+      "weekday": "Friday",
+      "name": "Juneteenth National Independence Day",
+      "note": "observed (falls on Saturday 19 June)"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-07-05",
+      "weekday": "Monday",
+      "name": "Independence Day",
+      "note": "observed (falls on Sunday 4 July)"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-09-06",
+      "weekday": "Monday",
+      "name": "Labor Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-10-11",
+      "weekday": "Monday",
+      "name": "Columbus Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-11-11",
+      "weekday": "Thursday",
+      "name": "Veterans Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-11-25",
+      "weekday": "Thursday",
+      "name": "Thanksgiving Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-12-24",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": "observed (falls on Saturday 25 December)"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2027-12-31",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": "observed for 1 January 2028, a Saturday"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-01-17",
+      "weekday": "Monday",
+      "name": "Birthday of Martin Luther King, Jr.",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-02-21",
+      "weekday": "Monday",
+      "name": "Washington's Birthday",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-05-29",
+      "weekday": "Monday",
+      "name": "Memorial Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-06-19",
+      "weekday": "Monday",
+      "name": "Juneteenth National Independence Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-07-04",
+      "weekday": "Tuesday",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-09-04",
+      "weekday": "Monday",
+      "name": "Labor Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-10-09",
+      "weekday": "Monday",
+      "name": "Columbus Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-11-10",
+      "weekday": "Friday",
+      "name": "Veterans Day",
+      "note": "observed (falls on Saturday 11 November)"
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-11-23",
+      "weekday": "Thursday",
+      "name": "Thanksgiving Day",
+      "note": ""
+    },
+    {
+      "region": "united-states",
+      "country_code": "US",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": ""
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-01-01",
+      "weekday": "Thursday",
+      "name": "New Year's Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-03-08",
+      "weekday": "Sunday",
+      "name": "International Women's Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-04-12",
+      "weekday": "Sunday",
+      "name": "Easter (Orthodox)",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-05-01",
+      "weekday": "Friday",
+      "name": "Labour Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-05-08",
+      "weekday": "Friday",
+      "name": "Day of Remembrance and Victory over Nazism",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-05-31",
+      "weekday": "Sunday",
+      "name": "Trinity (Orthodox)",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-06-28",
+      "weekday": "Sunday",
+      "name": "Constitution Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-07-15",
+      "weekday": "Wednesday",
+      "name": "Statehood Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-08-24",
+      "weekday": "Monday",
+      "name": "Independence Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-10-01",
+      "weekday": "Thursday",
+      "name": "Defenders Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "name": "Christmas Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "name": "New Year's Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-03-08",
+      "weekday": "Monday",
+      "name": "International Women's Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "name": "Labour Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-05-02",
+      "weekday": "Sunday",
+      "name": "Easter (Orthodox)",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-05-08",
+      "weekday": "Saturday",
+      "name": "Day of Remembrance and Victory over Nazism",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-06-20",
+      "weekday": "Sunday",
+      "name": "Trinity (Orthodox)",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-06-28",
+      "weekday": "Monday",
+      "name": "Constitution Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-07-15",
+      "weekday": "Thursday",
+      "name": "Statehood Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-08-24",
+      "weekday": "Tuesday",
+      "name": "Independence Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-10-01",
+      "weekday": "Friday",
+      "name": "Defenders Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2027-12-25",
+      "weekday": "Saturday",
+      "name": "Christmas Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-01-01",
+      "weekday": "Saturday",
+      "name": "New Year's Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-03-08",
+      "weekday": "Wednesday",
+      "name": "International Women's Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-04-16",
+      "weekday": "Sunday",
+      "name": "Easter (Orthodox)",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-05-01",
+      "weekday": "Monday",
+      "name": "Labour Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-05-08",
+      "weekday": "Monday",
+      "name": "Day of Remembrance and Victory over Nazism",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-06-04",
+      "weekday": "Sunday",
+      "name": "Trinity (Orthodox)",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-06-28",
+      "weekday": "Wednesday",
+      "name": "Constitution Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-07-15",
+      "weekday": "Saturday",
+      "name": "Statehood Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-08-24",
+      "weekday": "Thursday",
+      "name": "Independence Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-10-01",
+      "weekday": "Sunday",
+      "name": "Defenders Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    },
+    {
+      "region": "ukraine",
+      "country_code": "UA",
+      "date": "2028-12-25",
+      "weekday": "Monday",
+      "name": "Christmas Day",
+      "note": "not a day off while martial law lasts (Law 2136-IX)"
+    }
+  ]
+}

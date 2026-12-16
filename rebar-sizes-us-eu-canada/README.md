@@ -83,7 +83,7 @@ Spot an error? Open an issue with the bar size and your source, or write to mobi
 - Web calculator: [https://zhukovskyi.space/calculators/concrete/concrete-slab-calculator.html](https://zhukovskyi.space/calculators/concrete/concrete-slab-calculator.html)
 - Dataset page: [https://zhukovskyi.space/calculators/concrete/rebar-size-chart.html](https://zhukovskyi.space/calculators/concrete/rebar-size-chart.html)
 - App: [SlabCalc](https://zhukovskyi.space/apps/slabcalc/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547083), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/rebar-sizes-us-eu-canada)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547083), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/rebar-sizes-us-eu-canada), [Hugging Face](https://huggingface.co/datasets/dredeveloper/rebar-sizes-us-eu-canada)
 
 ## Version
 

@@ -70,7 +70,7 @@ Spot an error? Open an issue with the salinity and your calculation, or write to
 
 - Web calculator: [https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html](https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html)
 - App: [TankLog](https://zhukovskyi.space/apps/tanklog/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547081), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/seawater-salinity-specific-gravity)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547081), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/seawater-salinity-specific-gravity), [Hugging Face](https://huggingface.co/datasets/dredeveloper/seawater-salinity-specific-gravity)
 
 ## Version
 

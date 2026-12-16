@@ -62,7 +62,7 @@ Spot an error? Open an issue with the size and your calculation, or write to mob
 
 - Web calculator: [https://zhukovskyi.space/calculators/electrical/awg-to-mm2.html](https://zhukovskyi.space/calculators/electrical/awg-to-mm2.html)
 - App: [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24545621), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/awg-to-mm2)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24545621), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/awg-to-mm2), [Hugging Face](https://huggingface.co/datasets/dredeveloper/awg-to-mm2)
 
 ## Version
 

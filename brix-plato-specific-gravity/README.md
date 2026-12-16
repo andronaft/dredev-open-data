@@ -92,7 +92,7 @@ Spot an error? Open an issue with the row and your calculation, or write to mobi
 
 - Web calculator: [https://zhukovskyi.space/calculators/brewing/brix-plato-sg-chart.html](https://zhukovskyi.space/calculators/brewing/brix-plato-sg-chart.html)
 - App: [Ferment](https://zhukovskyi.space/apps/ferment/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547087), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/brix-plato-specific-gravity)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547087), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/brix-plato-specific-gravity), [Hugging Face](https://huggingface.co/datasets/dredeveloper/brix-plato-specific-gravity)
 
 ## Version
 

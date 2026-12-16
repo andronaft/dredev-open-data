@@ -76,7 +76,7 @@ Spot an error? Open an issue with the row and your calculation, or write to mobi
 
 - Web calculator: [https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html](https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html)
 - App: [GrowLab](https://zhukovskyi.space/apps/growlab/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547085), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/vpd-table)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547085), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/vpd-table), [Hugging Face](https://huggingface.co/datasets/dredeveloper/vpd-table)
 
 ## Version
 

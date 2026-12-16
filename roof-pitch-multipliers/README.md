@@ -64,7 +64,7 @@ Spot an error? Open an issue with the pitch and your calculation, or write to mo
 
 - Web calculator: [https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html](https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html)
 - App: [RoofCalc](https://zhukovskyi.space/apps/roofcalc/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547073), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/roof-pitch-multipliers)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547073), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/roof-pitch-multipliers), [Hugging Face](https://huggingface.co/datasets/dredeveloper/roof-pitch-multipliers)
 
 ## Version
 

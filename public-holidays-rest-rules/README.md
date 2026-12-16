@@ -99,7 +99,7 @@ Spot an error? Open an issue with the row and the official source, or write to m
 
 - Web calculator: [https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html](https://zhukovskyi.space/calculators/shifts/public-holidays-and-rest.html)
 - App: [ShiftWise: Shift Work Calendar](https://zhukovskyi.space/apps/shiftwise/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547077), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/public-holidays-rest-rules)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547077), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/public-holidays-rest-rules), [Hugging Face](https://huggingface.co/datasets/dredeveloper/public-holidays-rest-rules)
 
 ## Version
 

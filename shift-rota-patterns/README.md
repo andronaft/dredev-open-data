@@ -67,7 +67,7 @@ Spot an error? Open an issue with the pattern and your count, or write to mobile
 
 - Web calculator: [https://zhukovskyi.space/calculators/shifts/](https://zhukovskyi.space/calculators/shifts/)
 - App: [ShiftWise: Shift Work Calendar](https://zhukovskyi.space/apps/shiftwise/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547071), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/shift-rota-patterns)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547071), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/shift-rota-patterns), [Hugging Face](https://huggingface.co/datasets/dredeveloper/shift-rota-patterns)
 
 ## Version
 

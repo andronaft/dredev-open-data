@@ -76,7 +76,7 @@ write to mobile.support@zhukovskyi.space. Corrections go into the next version w
 
 - Web calculator: [https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html](https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html)
 - App: [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24545613), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/nec-edition-by-state)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24545613), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/nec-edition-by-state), [Hugging Face](https://huggingface.co/datasets/dredeveloper/nec-edition-by-state)
 
 ## Version
 

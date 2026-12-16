@@ -89,7 +89,7 @@ Spot an error? Open an issue with the product and your calculation, or write to 
 
 - Web calculator: [https://zhukovskyi.space/calculators/pool/how-much-chlorine-to-add.html](https://zhukovskyi.space/calculators/pool/how-much-chlorine-to-add.html)
 - App: [PoolPro](https://zhukovskyi.space/apps/poolpro/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547075), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/pool-chlorine-dose)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547075), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/pool-chlorine-dose), [Hugging Face](https://huggingface.co/datasets/dredeveloper/pool-chlorine-dose)
 
 ## Version
 

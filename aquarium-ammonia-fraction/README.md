@@ -71,7 +71,7 @@ Spot an error? Open an issue with the temperature, pH and your calculation, or w
 
 - Web calculator: [https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html](https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html)
 - App: [TankLog](https://zhukovskyi.space/apps/tanklog/) (Dre Dev), which uses the same data
-- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547079), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/aquarium-ammonia-fraction)
+- Copies of this dataset: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.24547079), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/aquarium-ammonia-fraction), [Hugging Face](https://huggingface.co/datasets/dredeveloper/aquarium-ammonia-fraction)
 
 ## Version
 

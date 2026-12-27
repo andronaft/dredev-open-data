@@ -1,0 +1,38 @@
+{
+  "title": "Does adding “no ads” to a Google Play search help? 3,203 results in seven countries",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-27",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>The same eight kinds of game searched on Google Play in seven countries on 27 December 2026, each once plainly (“sudoku”) and once with the local words for “no ads” (“sudoku ohne werbung”): 112 searches, 3,203 results, 779 different apps. Each row has the search, the position, the app, and whether its store page says it contains ads or in-app purchases. In the 54 pairs where both searches returned something, 75 % of the results of the plain search and 78 % of the results with the words are marked as containing ads. Only the top improves: 96 % of the first results are marked in the plain search and 69 % with the words. The mark comes from the developer.</p>",
+  "keywords": [
+    "mobile games",
+    "advertising",
+    "Google Play",
+    "app store search",
+    "contains ads",
+    "search quality",
+    "puzzle games",
+    "in-app purchases",
+    "localization"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/blog/does-searching-no-ads-work-on-google-play/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/no-ads-search-seven-countries",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}

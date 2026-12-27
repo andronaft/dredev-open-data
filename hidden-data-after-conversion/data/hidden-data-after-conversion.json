@@ -1,0 +1,1119 @@
+{
+ "title": "What stays hidden in files after common tools (December 2026)",
+ "version": "1.0.0",
+ "tested": "2026-12-27",
+ "license": "CC-BY-4.0",
+ "url": "https://zhukovskyi.space/tools/fileforge/guides/#tests",
+ "rows": [
+  {
+   "test": "pdf-delete-page",
+   "tool": "PDF24",
+   "operation": "delete a page",
+   "hidden_item": "picture from the deleted page",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "PDF24",
+   "operation": "delete a page",
+   "hidden_item": "bookmark with the name",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "Smallpdf",
+   "operation": "delete a page",
+   "hidden_item": "picture from the deleted page",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "Smallpdf",
+   "operation": "delete a page",
+   "hidden_item": "bookmark with the name",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "FileForge",
+   "operation": "delete a page",
+   "hidden_item": "picture from the deleted page",
+   "left": "no",
+   "note": "version after 1.10",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "FileForge",
+   "operation": "delete a page",
+   "hidden_item": "bookmark with the name",
+   "left": "no",
+   "note": "version after 1.10",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "macOS 26 PDFKit",
+   "operation": "delete a page",
+   "hidden_item": "picture from the deleted page",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "macOS 26 PDFKit",
+   "operation": "delete a page",
+   "hidden_item": "bookmark with the name",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "iLovePDF",
+   "operation": "delete a page",
+   "hidden_item": "picture from the deleted page",
+   "left": "yes",
+   "note": "with a block of text",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-delete-page",
+   "tool": "BentoPDF",
+   "operation": "delete a page",
+   "hidden_item": "picture from the deleted page",
+   "left": "yes",
+   "note": "with a block of text",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-crop",
+   "tool": "PDF24",
+   "operation": "crop a page",
+   "hidden_item": "name and picture in the cut-off margin",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-crop",
+   "tool": "BentoPDF",
+   "operation": "crop a page",
+   "hidden_item": "name and picture in the cut-off margin",
+   "left": "yes",
+   "note": "default mode",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-crop",
+   "tool": "macOS 26 PDFKit",
+   "operation": "crop a page",
+   "hidden_item": "name and picture in the cut-off margin",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-crop",
+   "tool": "FileForge",
+   "operation": "crop a page",
+   "hidden_item": "name and picture in the cut-off margin",
+   "left": "yes",
+   "note": "default mode",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-crop",
+   "tool": "FileForge",
+   "operation": "crop, option to remove for good",
+   "hidden_item": "name and picture in the cut-off margin",
+   "left": "no",
+   "note": "the page becomes a picture; version after 1.10",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "document-cropped-picture",
+   "tool": "Google Docs",
+   "operation": "export as Word",
+   "hidden_item": "cropped-away part of a picture",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-picture-in-word/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "document-cropped-picture",
+   "tool": "Google Docs",
+   "operation": "export as PDF",
+   "hidden_item": "cropped-away part of a picture",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/cropped-picture-in-word/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "PDF24",
+   "operation": "redact",
+   "hidden_item": "text under the black box",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "PDF24",
+   "operation": "redact",
+   "hidden_item": "the same name in title, bookmark and comment",
+   "left": "no",
+   "note": "an option that is on by default",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "BentoPDF",
+   "operation": "redact",
+   "hidden_item": "text under the black box",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "BentoPDF",
+   "operation": "redact",
+   "hidden_item": "the same name in title, bookmark and comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "FileForge",
+   "operation": "redact",
+   "hidden_item": "text under the black box",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "FileForge",
+   "operation": "redact",
+   "hidden_item": "the same name in title, bookmark and comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "iLovePDF",
+   "operation": "redact",
+   "hidden_item": "text under the black box",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "iLovePDF",
+   "operation": "redact",
+   "hidden_item": "the same name in title, bookmark and comment",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "Smallpdf",
+   "operation": "redact",
+   "hidden_item": "text under the black box",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "pdf-redact",
+   "tool": "Smallpdf",
+   "operation": "redact",
+   "hidden_item": "the same name in title, bookmark and comment",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "TinyPNG",
+   "operation": "compress JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "TinyPNG",
+   "operation": "compress JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "Squoosh",
+   "operation": "compress JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "Squoosh",
+   "operation": "compress JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "Image Compressor",
+   "operation": "compress JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "Image Compressor",
+   "operation": "compress JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "iLoveIMG",
+   "operation": "compress JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "iLoveIMG",
+   "operation": "compress JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "iLoveIMG",
+   "operation": "resize JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "iLoveIMG",
+   "operation": "resize JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "iLoveIMG",
+   "operation": "HEIC to JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "iLoveIMG",
+   "operation": "HEIC to JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "Convertio",
+   "operation": "HEIC to JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "Convertio",
+   "operation": "HEIC to JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "heictojpg.com",
+   "operation": "HEIC to JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "heictojpg.com",
+   "operation": "HEIC to JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "FreeConvert",
+   "operation": "HEIC to JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "FreeConvert",
+   "operation": "HEIC to JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "macOS 26 sips",
+   "operation": "HEIC to JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "macOS 26 sips",
+   "operation": "HEIC to JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "FileForge",
+   "operation": "compress JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "FileForge",
+   "operation": "compress JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "FileForge",
+   "operation": "HEIC to JPG",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-convert",
+   "tool": "FileForge",
+   "operation": "HEIC to JPG",
+   "hidden_item": "author name, camera and serial number",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-to-pdf",
+   "tool": "Chrome 159",
+   "operation": "photo to PDF",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "page with the photo, Save as PDF",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-to-pdf",
+   "tool": "macOS 26 sips",
+   "operation": "photo to PDF",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-to-pdf",
+   "tool": "macOS 26 PDFKit",
+   "operation": "photo to PDF",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-to-pdf",
+   "tool": "macOS 26 cupsfilter",
+   "operation": "photo to PDF",
+   "hidden_item": "GPS coordinates",
+   "left": "yes",
+   "note": "the print system",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-to-pdf",
+   "tool": "Pillow",
+   "operation": "photo to PDF",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "saves the picture anew",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "photo-to-pdf",
+   "tool": "FileForge",
+   "operation": "photo to PDF",
+   "hidden_item": "GPS coordinates",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "FreeConvert",
+   "operation": "compress",
+   "hidden_item": "GPS coordinates in an iPhone-style MOV",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "FreeConvert",
+   "operation": "compress",
+   "hidden_item": "GPS coordinates in an Android-style MP4",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "Clideo",
+   "operation": "compress",
+   "hidden_item": "GPS coordinates in an iPhone-style MOV",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "Clideo",
+   "operation": "compress",
+   "hidden_item": "GPS coordinates in an Android-style MP4",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "123apps Online Video Cutter",
+   "operation": "trim",
+   "hidden_item": "GPS coordinates in an iPhone-style MOV",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "123apps Online Video Cutter",
+   "operation": "trim",
+   "hidden_item": "GPS coordinates in an Android-style MP4",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "ffmpeg 7.1",
+   "operation": "new encoding, default settings",
+   "hidden_item": "GPS coordinates in an iPhone-style MOV",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "ffmpeg 7.1",
+   "operation": "new encoding, default settings",
+   "hidden_item": "GPS coordinates in an Android-style MP4",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "macOS 26 avconvert",
+   "operation": "new encoding",
+   "hidden_item": "GPS coordinates in an iPhone-style MOV",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "macOS 26 avconvert",
+   "operation": "new encoding",
+   "hidden_item": "GPS coordinates in an Android-style MP4",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "FileForge",
+   "operation": "trim or convert",
+   "hidden_item": "GPS coordinates in an iPhone-style MOV",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "video-convert",
+   "tool": "FileForge",
+   "operation": "trim or convert",
+   "hidden_item": "GPS coordinates in an Android-style MP4",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "Convertio",
+   "operation": "Word to PDF",
+   "hidden_item": "comment",
+   "left": "yes",
+   "note": "printed in the margin",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "Convertio",
+   "operation": "Word to PDF",
+   "hidden_item": "deleted text of a tracked change",
+   "left": "yes",
+   "note": "printed crossed out",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "Convertio",
+   "operation": "Word to PDF",
+   "hidden_item": "author in the properties",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "Google Docs",
+   "operation": "Word to PDF",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "Google Docs",
+   "operation": "Word to PDF",
+   "hidden_item": "deleted text of a tracked change",
+   "left": "yes",
+   "note": "printed crossed out",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "Google Docs",
+   "operation": "Word to PDF",
+   "hidden_item": "author in the properties",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "iLovePDF",
+   "operation": "Word to PDF",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "iLovePDF",
+   "operation": "Word to PDF",
+   "hidden_item": "deleted text of a tracked change",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "iLovePDF",
+   "operation": "Word to PDF",
+   "hidden_item": "author in the properties",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "PDF24",
+   "operation": "Word to PDF",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "PDF24",
+   "operation": "Word to PDF",
+   "hidden_item": "deleted text of a tracked change",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "PDF24",
+   "operation": "Word to PDF",
+   "hidden_item": "author in the properties",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "FileForge",
+   "operation": "Word to PDF",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "FileForge",
+   "operation": "Word to PDF",
+   "hidden_item": "deleted text of a tracked change",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "word-to-pdf",
+   "tool": "FileForge",
+   "operation": "Word to PDF",
+   "hidden_item": "author in the properties",
+   "left": "no",
+   "note": "read from the page sent to the print window",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "Google Sheets",
+   "operation": "Excel to PDF",
+   "hidden_item": "hidden sheets",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "Google Sheets",
+   "operation": "Excel to PDF",
+   "hidden_item": "hidden row and hidden column",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "Google Sheets",
+   "operation": "Excel to PDF",
+   "hidden_item": "comment",
+   "left": "yes",
+   "note": "printed on a page of its own",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "iLovePDF",
+   "operation": "Excel to PDF",
+   "hidden_item": "hidden sheets",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "iLovePDF",
+   "operation": "Excel to PDF",
+   "hidden_item": "hidden row and hidden column",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "iLovePDF",
+   "operation": "Excel to PDF",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "PDF24",
+   "operation": "Excel to PDF",
+   "hidden_item": "hidden sheets",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "PDF24",
+   "operation": "Excel to PDF",
+   "hidden_item": "hidden row and hidden column",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "PDF24",
+   "operation": "Excel to PDF",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "Google Sheets",
+   "operation": "Excel to CSV",
+   "hidden_item": "hidden sheets",
+   "left": "no",
+   "note": "only the first sheet is exported",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "Google Sheets",
+   "operation": "Excel to CSV",
+   "hidden_item": "hidden row and hidden column",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "Google Sheets",
+   "operation": "Excel to CSV",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "FileForge",
+   "operation": "Excel to CSV",
+   "hidden_item": "hidden sheets",
+   "left": "yes",
+   "note": "one file per sheet; the app says that they are hidden",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "FileForge",
+   "operation": "Excel to CSV",
+   "hidden_item": "hidden row and hidden column",
+   "left": "yes",
+   "note": "the app says that they are hidden",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "excel-export",
+   "tool": "FileForge",
+   "operation": "Excel to CSV",
+   "hidden_item": "comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "Google Slides",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "hidden slide",
+   "left": "yes",
+   "note": "printed as an ordinary page",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "Google Slides",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "speaker notes and comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "Google Slides",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "author and title in the properties",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "iLovePDF",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "hidden slide",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "iLovePDF",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "speaker notes and comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "iLovePDF",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "author and title in the properties",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "PDF24",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "hidden slide",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "PDF24",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "speaker notes and comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "PDF24",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "author and title in the properties",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "Convertio",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "hidden slide",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "Convertio",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "speaker notes and comment",
+   "left": "no",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  },
+  {
+   "test": "slides-to-pdf",
+   "tool": "Convertio",
+   "operation": "PowerPoint to PDF",
+   "hidden_item": "author and title in the properties",
+   "left": "yes",
+   "note": "",
+   "page": "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+   "tested": "2026-12-27"
+  }
+ ]
+}

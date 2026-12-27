@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "What stays hidden in files after common tools (December 2026)"
+version: "1.0.0"
+date-released: 2026-12-27
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/tools/fileforge/guides/#tests"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/hidden-data-after-conversion"
+abstract: "111 results of 10 hands-on tests: a file with invented private data (GPS coordinates, author, comments, hidden rows and slides, a deleted page, a cropped margin) went through 24 services, programs and system components, and the result was read to see what is still in it. One small file and one run each, default settings, 27 December 2026."
+keywords:
+  - "metadata"
+  - "EXIF"
+  - "GPS"
+  - "PDF"
+  - "redaction"
+  - "file privacy"
+  - "hidden data"
+  - "file converter"
+  - "Microsoft Office"
+  - "document security"

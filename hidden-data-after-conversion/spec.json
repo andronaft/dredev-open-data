@@ -1,0 +1,93 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-27",
+  "title": "What stays hidden in files after common tools",
+  "title_long": "What stays hidden in files after common tools (December 2026)",
+  "subtitle": "111 test results: GPS, comments, deleted pages in converted files",
+  "description": "111 results of 10 hands-on tests: a file with invented private data (GPS coordinates, author, comments, hidden rows and slides, a deleted page, a cropped margin) went through 24 services, programs and system components, and the result was read to see what is still in it. One small file and one run each, default settings, 27 December 2026.",
+  "keywords": [
+    "metadata",
+    "EXIF",
+    "GPS",
+    "PDF",
+    "redaction",
+    "file privacy",
+    "hidden data",
+    "file converter",
+    "Microsoft Office",
+    "document security"
+  ],
+  "page": "https://zhukovskyi.space/tools/fileforge/guides/#tests",
+  "calculator": "https://zhukovskyi.space/tools/fileforge/guides/#tests",
+  "app": [
+    "FileForge",
+    "https://zhukovskyi.space/apps/fileforge/"
+  ],
+  "sources": [
+    "https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/",
+    "https://zhukovskyi.space/tools/fileforge/guides/cropped-picture-in-word/",
+    "https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/",
+    "https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/",
+    "https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/",
+    "https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/",
+    "https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/",
+    "https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/",
+    "https://zhukovskyi.space/tools/fileforge/guides/video-location/",
+    "https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/"
+  ],
+  "files": [
+    "hidden-data-after-conversion.csv",
+    "hidden-data-after-conversion.json"
+  ],
+  "columns": [
+    [
+      "test",
+      "string",
+      "",
+      "Id of the test: one test file and one question."
+    ],
+    [
+      "tool",
+      "string",
+      "",
+      "Service, program or system component, with its version when it has one."
+    ],
+    [
+      "operation",
+      "string",
+      "",
+      "What was done with the file."
+    ],
+    [
+      "hidden_item",
+      "string",
+      "",
+      "What was in the test file and is easy to overlook."
+    ],
+    [
+      "left",
+      "string",
+      "",
+      "yes = it is in the result (visible or readable from the file), no = it is not."
+    ],
+    [
+      "note",
+      "string",
+      "",
+      "Conditions and details."
+    ],
+    [
+      "page",
+      "string",
+      "URL",
+      "The page that describes the test file and the method."
+    ],
+    [
+      "tested",
+      "date",
+      "YYYY-MM-DD",
+      "The day of the test."
+    ]
+  ],
+  "notice": "Service and product names are trademarks of their owners; not affiliated with or endorsed by any of them."
+}

@@ -1,0 +1,112 @@
+test,tool,operation,hidden_item,left,note,page,tested
+pdf-delete-page,PDF24,delete a page,picture from the deleted page,no,,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,PDF24,delete a page,bookmark with the name,no,,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,Smallpdf,delete a page,picture from the deleted page,no,,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,Smallpdf,delete a page,bookmark with the name,no,,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,FileForge,delete a page,picture from the deleted page,no,version after 1.10,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,FileForge,delete a page,bookmark with the name,no,version after 1.10,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,macOS 26 PDFKit,delete a page,picture from the deleted page,no,,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,macOS 26 PDFKit,delete a page,bookmark with the name,yes,,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,iLovePDF,delete a page,picture from the deleted page,yes,with a block of text,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-delete-page,BentoPDF,delete a page,picture from the deleted page,yes,with a block of text,https://zhukovskyi.space/tools/fileforge/guides/deleted-page-still-in-pdf/,2026-12-27
+pdf-crop,PDF24,crop a page,name and picture in the cut-off margin,yes,,https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/,2026-12-27
+pdf-crop,BentoPDF,crop a page,name and picture in the cut-off margin,yes,default mode,https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/,2026-12-27
+pdf-crop,macOS 26 PDFKit,crop a page,name and picture in the cut-off margin,yes,,https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/,2026-12-27
+pdf-crop,FileForge,crop a page,name and picture in the cut-off margin,yes,default mode,https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/,2026-12-27
+pdf-crop,FileForge,"crop, option to remove for good",name and picture in the cut-off margin,no,the page becomes a picture; version after 1.10,https://zhukovskyi.space/tools/fileforge/guides/cropped-pdf-hidden-part/,2026-12-27
+document-cropped-picture,Google Docs,export as Word,cropped-away part of a picture,yes,,https://zhukovskyi.space/tools/fileforge/guides/cropped-picture-in-word/,2026-12-27
+document-cropped-picture,Google Docs,export as PDF,cropped-away part of a picture,yes,,https://zhukovskyi.space/tools/fileforge/guides/cropped-picture-in-word/,2026-12-27
+pdf-redact,PDF24,redact,text under the black box,no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,PDF24,redact,"the same name in title, bookmark and comment",no,an option that is on by default,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,BentoPDF,redact,text under the black box,no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,BentoPDF,redact,"the same name in title, bookmark and comment",no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,FileForge,redact,text under the black box,no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,FileForge,redact,"the same name in title, bookmark and comment",no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,iLovePDF,redact,text under the black box,no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,iLovePDF,redact,"the same name in title, bookmark and comment",yes,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,Smallpdf,redact,text under the black box,no,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+pdf-redact,Smallpdf,redact,"the same name in title, bookmark and comment",yes,,https://zhukovskyi.space/tools/fileforge/guides/redact-pdf-properly/,2026-12-27
+photo-convert,TinyPNG,compress JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,TinyPNG,compress JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,Squoosh,compress JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,Squoosh,compress JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,Image Compressor,compress JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,Image Compressor,compress JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,iLoveIMG,compress JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,iLoveIMG,compress JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,iLoveIMG,resize JPG,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,iLoveIMG,resize JPG,"author name, camera and serial number",yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,iLoveIMG,HEIC to JPG,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,iLoveIMG,HEIC to JPG,"author name, camera and serial number",yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,Convertio,HEIC to JPG,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,Convertio,HEIC to JPG,"author name, camera and serial number",yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,heictojpg.com,HEIC to JPG,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,heictojpg.com,HEIC to JPG,"author name, camera and serial number",yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,FreeConvert,HEIC to JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,FreeConvert,HEIC to JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,macOS 26 sips,HEIC to JPG,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,macOS 26 sips,HEIC to JPG,"author name, camera and serial number",yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,FileForge,compress JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,FileForge,compress JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,FileForge,HEIC to JPG,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-convert,FileForge,HEIC to JPG,"author name, camera and serial number",no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-after-converting/,2026-12-27
+photo-to-pdf,Chrome 159,photo to PDF,GPS coordinates,yes,"page with the photo, Save as PDF",https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/,2026-12-27
+photo-to-pdf,macOS 26 sips,photo to PDF,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/,2026-12-27
+photo-to-pdf,macOS 26 PDFKit,photo to PDF,GPS coordinates,yes,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/,2026-12-27
+photo-to-pdf,macOS 26 cupsfilter,photo to PDF,GPS coordinates,yes,the print system,https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/,2026-12-27
+photo-to-pdf,Pillow,photo to PDF,GPS coordinates,no,saves the picture anew,https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/,2026-12-27
+photo-to-pdf,FileForge,photo to PDF,GPS coordinates,no,,https://zhukovskyi.space/tools/fileforge/guides/photo-location-in-pdf/,2026-12-27
+video-convert,FreeConvert,compress,GPS coordinates in an iPhone-style MOV,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,FreeConvert,compress,GPS coordinates in an Android-style MP4,yes,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,Clideo,compress,GPS coordinates in an iPhone-style MOV,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,Clideo,compress,GPS coordinates in an Android-style MP4,yes,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,123apps Online Video Cutter,trim,GPS coordinates in an iPhone-style MOV,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,123apps Online Video Cutter,trim,GPS coordinates in an Android-style MP4,yes,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,ffmpeg 7.1,"new encoding, default settings",GPS coordinates in an iPhone-style MOV,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,ffmpeg 7.1,"new encoding, default settings",GPS coordinates in an Android-style MP4,yes,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,macOS 26 avconvert,new encoding,GPS coordinates in an iPhone-style MOV,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,macOS 26 avconvert,new encoding,GPS coordinates in an Android-style MP4,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,FileForge,trim or convert,GPS coordinates in an iPhone-style MOV,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+video-convert,FileForge,trim or convert,GPS coordinates in an Android-style MP4,no,,https://zhukovskyi.space/tools/fileforge/guides/video-location/,2026-12-27
+word-to-pdf,Convertio,Word to PDF,comment,yes,printed in the margin,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,Convertio,Word to PDF,deleted text of a tracked change,yes,printed crossed out,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,Convertio,Word to PDF,author in the properties,yes,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,Google Docs,Word to PDF,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,Google Docs,Word to PDF,deleted text of a tracked change,yes,printed crossed out,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,Google Docs,Word to PDF,author in the properties,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,iLovePDF,Word to PDF,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,iLovePDF,Word to PDF,deleted text of a tracked change,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,iLovePDF,Word to PDF,author in the properties,yes,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,PDF24,Word to PDF,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,PDF24,Word to PDF,deleted text of a tracked change,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,PDF24,Word to PDF,author in the properties,yes,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,FileForge,Word to PDF,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,FileForge,Word to PDF,deleted text of a tracked change,no,,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+word-to-pdf,FileForge,Word to PDF,author in the properties,no,read from the page sent to the print window,https://zhukovskyi.space/tools/fileforge/guides/word-to-pdf-comments-and-author/,2026-12-27
+excel-export,Google Sheets,Excel to PDF,hidden sheets,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,Google Sheets,Excel to PDF,hidden row and hidden column,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,Google Sheets,Excel to PDF,comment,yes,printed on a page of its own,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,iLovePDF,Excel to PDF,hidden sheets,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,iLovePDF,Excel to PDF,hidden row and hidden column,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,iLovePDF,Excel to PDF,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,PDF24,Excel to PDF,hidden sheets,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,PDF24,Excel to PDF,hidden row and hidden column,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,PDF24,Excel to PDF,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,Google Sheets,Excel to CSV,hidden sheets,no,only the first sheet is exported,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,Google Sheets,Excel to CSV,hidden row and hidden column,yes,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,Google Sheets,Excel to CSV,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,FileForge,Excel to CSV,hidden sheets,yes,one file per sheet; the app says that they are hidden,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,FileForge,Excel to CSV,hidden row and hidden column,yes,the app says that they are hidden,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+excel-export,FileForge,Excel to CSV,comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-rows-and-sheets-in-excel/,2026-12-27
+slides-to-pdf,Google Slides,PowerPoint to PDF,hidden slide,yes,printed as an ordinary page,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,Google Slides,PowerPoint to PDF,speaker notes and comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,Google Slides,PowerPoint to PDF,author and title in the properties,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,iLovePDF,PowerPoint to PDF,hidden slide,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,iLovePDF,PowerPoint to PDF,speaker notes and comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,iLovePDF,PowerPoint to PDF,author and title in the properties,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,PDF24,PowerPoint to PDF,hidden slide,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,PDF24,PowerPoint to PDF,speaker notes and comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,PDF24,PowerPoint to PDF,author and title in the properties,yes,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,Convertio,PowerPoint to PDF,hidden slide,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,Convertio,PowerPoint to PDF,speaker notes and comment,no,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27
+slides-to-pdf,Convertio,PowerPoint to PDF,author and title in the properties,yes,,https://zhukovskyi.space/tools/fileforge/guides/hidden-slides-and-notes-in-pdf/,2026-12-27

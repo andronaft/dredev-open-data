@@ -1,0 +1,39 @@
+{
+  "title": "What stays hidden in files after common tools (December 2026)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-27",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>111 results of 10 hands-on tests: a file with invented private data (GPS coordinates, author, comments, hidden rows and slides, a deleted page, a cropped margin) went through 24 services, programs and system components, and the result was read to see what is still in it. One small file and one run each, default settings, 27 December 2026.</p><p>Test files and method: <a href=\"https://zhukovskyi.space/tools/fileforge/guides/#tests\">https://zhukovskyi.space/tools/fileforge/guides/#tests</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "metadata",
+    "EXIF",
+    "GPS",
+    "PDF",
+    "redaction",
+    "file privacy",
+    "hidden data",
+    "file converter",
+    "Microsoft Office",
+    "document security"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/tools/fileforge/guides/#tests",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/hidden-data-after-conversion",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "How long online file converters keep uploaded files (December 2026)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-27",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>The longest time each of 14 online file converters says it keeps an uploaded or converted file, in hours, with the exceptions and a link to the page that says so. Read from the services' own privacy, terms, help or home pages on 27 December 2026. Statements by the services, not a measurement of what their servers do.</p><p>Article: <a href=\"https://zhukovskyi.space/blog/how-long-converters-keep-files/\">https://zhukovskyi.space/blog/how-long-converters-keep-files/</a>. Documentation and columns: README.md.</p>",
+  "keywords": [
+    "online file converter",
+    "file retention",
+    "data deletion",
+    "privacy policy",
+    "PDF converter",
+    "image converter",
+    "file upload",
+    "iLovePDF",
+    "Smallpdf",
+    "CloudConvert"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/blog/how-long-converters-keep-files/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/converter-file-retention",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://heictojpg.com/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://smallpdf.com/privacy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.pdf24.org/en/privacy-policy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://combinepdf.com/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.ilovepdf.com/help/security",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.iloveimg.com/help/security",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.freeconvert.com/privacy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://cloudconvert.com/privacy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://convertio.co/privacy/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://tinypng.com/terms",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.online-convert.com/privacy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.pdf2go.com/privacy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.zamzar.com/privacy/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.sejda.com/privacy",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

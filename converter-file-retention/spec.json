@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-27",
+  "title": "How long online converters keep files",
+  "title_long": "How long online file converters keep uploaded files (December 2026)",
+  "subtitle": "Stated file retention time of 14 online converters, with sources",
+  "description": "The longest time each of 14 online file converters says it keeps an uploaded or converted file, in hours, with the exceptions and a link to the page that says so. Read from the services' own privacy, terms, help or home pages on 27 December 2026. Statements by the services, not a measurement of what their servers do.",
+  "keywords": [
+    "online file converter",
+    "file retention",
+    "data deletion",
+    "privacy policy",
+    "PDF converter",
+    "image converter",
+    "file upload",
+    "iLovePDF",
+    "Smallpdf",
+    "CloudConvert"
+  ],
+  "page": "https://zhukovskyi.space/blog/how-long-converters-keep-files/",
+  "calculator": "https://zhukovskyi.space/blog/how-long-converters-keep-files/",
+  "app": [
+    "FileForge",
+    "https://zhukovskyi.space/apps/fileforge/"
+  ],
+  "sources": [
+    "https://heictojpg.com/",
+    "https://smallpdf.com/privacy",
+    "https://www.pdf24.org/en/privacy-policy",
+    "https://combinepdf.com/",
+    "https://www.ilovepdf.com/help/security",
+    "https://www.iloveimg.com/help/security",
+    "https://www.freeconvert.com/privacy",
+    "https://cloudconvert.com/privacy",
+    "https://convertio.co/privacy/",
+    "https://tinypng.com/terms",
+    "https://www.online-convert.com/privacy",
+    "https://www.pdf2go.com/privacy",
+    "https://www.zamzar.com/privacy/",
+    "https://www.sejda.com/privacy"
+  ],
+  "files": [
+    "converter-file-retention.csv",
+    "converter-file-retention.json"
+  ],
+  "columns": [
+    [
+      "service",
+      "string",
+      "",
+      "Name of the converter."
+    ],
+    [
+      "max_hours_kept",
+      "integer",
+      "h",
+      "Longest time the service says it keeps a file in ordinary use; 0 = deleted right after conversion, empty = no number given."
+    ],
+    [
+      "note",
+      "string",
+      "",
+      "Conditions and exceptions, in our own words."
+    ],
+    [
+      "source",
+      "string",
+      "URL",
+      "The service's own page where the time was read."
+    ],
+    [
+      "checked",
+      "date",
+      "YYYY-MM-DD",
+      "The day the page was read."
+    ]
+  ],
+  "notice": "Facts only, in our own words: no policy text is copied. Service names are trademarks of their owners; not affiliated with or endorsed by any of them."
+}

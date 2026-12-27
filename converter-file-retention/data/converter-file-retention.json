@@ -1,0 +1,107 @@
+{
+ "title": "How long online file converters keep uploaded files (December 2026)",
+ "version": "1.0.0",
+ "checked": "2026-12-27",
+ "license": "CC-BY-4.0",
+ "url": "https://zhukovskyi.space/blog/how-long-converters-keep-files/",
+ "rows": [
+  {
+   "service": "HEICtoJPG.com",
+   "max_hours_kept": 0,
+   "note": "deleted right after conversion",
+   "source": "https://heictojpg.com/",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "Smallpdf",
+   "max_hours_kept": 1,
+   "note": "with an account, unless saved to its storage",
+   "source": "https://smallpdf.com/privacy",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "PDF24",
+   "max_hours_kept": 1,
+   "note": "usually; longer when the job takes more than an hour",
+   "source": "https://www.pdf24.org/en/privacy-policy",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "CombinePDF",
+   "max_hours_kept": 1,
+   "note": "",
+   "source": "https://combinepdf.com/",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "iLovePDF",
+   "max_hours_kept": 2,
+   "note": "signed documents: 5 years",
+   "source": "https://www.ilovepdf.com/help/security",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "iLoveIMG",
+   "max_hours_kept": 2,
+   "note": "",
+   "source": "https://www.iloveimg.com/help/security",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "FreeConvert",
+   "max_hours_kept": 8,
+   "note": "",
+   "source": "https://www.freeconvert.com/privacy",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "CloudConvert",
+   "max_hours_kept": 24,
+   "note": "at the latest",
+   "source": "https://cloudconvert.com/privacy",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "Convertio",
+   "max_hours_kept": 24,
+   "note": "the result; the original is deleted right after conversion",
+   "source": "https://convertio.co/privacy/",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "TinyPNG",
+   "max_hours_kept": 48,
+   "note": "",
+   "source": "https://tinypng.com/terms",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "Online-Convert",
+   "max_hours_kept": 72,
+   "note": "at the latest, unless saved in an account",
+   "source": "https://www.online-convert.com/privacy",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "PDF2Go",
+   "max_hours_kept": 72,
+   "note": "at the latest, unless saved in an account",
+   "source": "https://www.pdf2go.com/privacy",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "Zamzar",
+   "max_hours_kept": 168,
+   "note": "without an account",
+   "source": "https://www.zamzar.com/privacy/",
+   "checked": "2026-12-27"
+  },
+  {
+   "service": "Sejda",
+   "max_hours_kept": null,
+   "note": "no number on the privacy page; files shared by link: 7 days",
+   "source": "https://www.sejda.com/privacy",
+   "checked": "2026-12-27"
+  }
+ ]
+}

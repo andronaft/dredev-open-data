@@ -9,6 +9,7 @@ calculators at [zhukovskyi.space/calculators](https://zhukovskyi.space/calculato
 |---|---|---|---|---|
 | [`refrigerant-pt`](refrigerant-pt/) | 883 | Refrigerant PT tables: 22 refrigerants | [page](https://zhukovskyi.space/calculators/hvac/refrigerant-pt-data.html) | [10.5281/zenodo.24545607](https://doi.org/10.5281/zenodo.24545607) |
 | [`refrigerant-gwp-safety`](refrigerant-gwp-safety/) | 22 | Refrigerant GWP, ODP and safety class (US EPA) | [page](https://zhukovskyi.space/calculators/hvac/pt-chart/) | [10.5281/zenodo.24545617](https://doi.org/10.5281/zenodo.24545617) |
+| [`converter-file-retention`](converter-file-retention/) | 14 | How long online file converters keep uploaded files | [page](https://zhukovskyi.space/blog/how-long-converters-keep-files/) | after the page is live |
 | [`nec-edition-by-state`](nec-edition-by-state/) | 52 | NEC edition in force by US state (2026) | [page](https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html) | [10.5281/zenodo.24545613](https://doi.org/10.5281/zenodo.24545613) |
 | [`awg-to-mm2`](awg-to-mm2/) | 20 | AWG and kcmil to mm²: sizes and resistance | [page](https://zhukovskyi.space/calculators/electrical/awg-to-mm2.html) | [10.5281/zenodo.24545621](https://doi.org/10.5281/zenodo.24545621) |
 | [`aquarium-ammonia-fraction`](aquarium-ammonia-fraction/) | 961 | Un-ionized ammonia (NH3) % by pH and temperature | [page](https://zhukovskyi.space/calculators/aquarium/ammonia-toxicity-chart.html) | [10.5281/zenodo.24547079](https://doi.org/10.5281/zenodo.24547079) |

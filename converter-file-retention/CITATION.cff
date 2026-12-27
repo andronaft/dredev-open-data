@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "How long online file converters keep uploaded files (December 2026)"
+version: "1.0.0"
+date-released: 2026-12-27
+authors:
+  - family-names: "Zhukovskyi"
+    given-names: "Andrii"
+    website: "https://zhukovskyi.space/"
+license: CC-BY-4.0
+url: "https://zhukovskyi.space/blog/how-long-converters-keep-files/"
+repository: "https://github.com/andronaft/dredev-open-data/tree/main/converter-file-retention"
+abstract: "The longest time each of 14 online file converters says it keeps an uploaded or converted file, in hours, with the exceptions and a link to the page that says so. Read from the services' own privacy, terms, help or home pages on 27 December 2026. Statements by the services, not a measurement of what their servers do."
+keywords:
+  - "online file converter"
+  - "file retention"
+  - "data deletion"
+  - "privacy policy"
+  - "PDF converter"
+  - "image converter"
+  - "file upload"
+  - "iLovePDF"
+  - "Smallpdf"
+  - "CloudConvert"

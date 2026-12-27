@@ -28,7 +28,10 @@ Each folder has a README (columns, units, sources, limits, how to cite), `CITATI
 
 - Every value either comes from a named public source (with the link and the day it was read) or is computed from a
   published definition with the formula written down.
-- Nothing measured by us, nothing estimated. Where a source was unclear, the cell is left empty and the README says why.
+- In the reference tables nothing is measured by us and nothing is estimated. Where a source was unclear, the cell is left
+  empty and the README says why.
+- The three sets about games (`no-ads-game-search`, `no-ads-search-seven-countries`, `durak-odds`) are our own counts and
+  simulations. Their READMEs say how each was made and what it can’t tell you.
 - No copyrighted code tables: NFPA 70 and IEC 60364 ampacity tables are not here.
 
 ## Check the files

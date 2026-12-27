@@ -1,0 +1,37 @@
+{
+  "title": "Durak odds: who becomes the fool in two million simulated games",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-27",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>How often each seat ends up as the fool in the card game Durak with 36 cards, from 2,000,000 games between simple computer players: throw-in and passing Durak, 2 to 6 players, first player drawn at random or by the lowest trump, 100,000 games for each of the 20 combinations. Each row also has the share of draws, the mean number of rounds and how often a player became the fool with 0, 1, 2, 3 and 4 or more trumps in the starting hand. With four players in throw-in Durak and a random first player, the player who starts loses 19.9 % of the games and the player who defends first 28.0 %. The computer players are simple, so the numbers for people can differ.</p>",
+  "keywords": [
+    "durak",
+    "card games",
+    "game simulation",
+    "Monte Carlo",
+    "first-move advantage",
+    "probability",
+    "trump cards",
+    "game balance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/blog/how-to-play-durak/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/durak-odds",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}

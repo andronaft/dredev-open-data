@@ -1,0 +1,115 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-27",
+  "title": "Games “without ads” in store search",
+  "title_long": "Do searches for games without ads return games without ads? 903 results from Google Play (US, Germany) and the App Store (US)",
+  "subtitle": "903 results of 33 “no ads” searches, with the ads label of each app",
+  "description": "What the stores return for searches such as “solitaire no ads”: 903 results of 33 searches on 27 December 2026, on Google Play in the US (12 searches) and Germany (9) and on the App Store in the US (12). Each row has the position in the results, the app, whether its store page says it contains ads, whether it sells in-app purchases, and its price. Counting each app once per store and country, 241 of 315 apps (77 %) in the US Google Play results, 180 of 235 (77 %) in the German ones and 159 of 247 (64 %) in the App Store results are marked as containing ads, although every search asked for games without them. The mark comes from the developer. The data behind three articles on zhukovskyi.space.",
+  "keywords": [
+    "mobile games",
+    "advertising",
+    "Google Play",
+    "App Store",
+    "app store search",
+    "contains ads",
+    "puzzle games",
+    "older adults",
+    "in-app purchases"
+  ],
+  "page": "https://zhukovskyi.space/blog/phone-games-without-ads-for-older-parents/",
+  "calculator": "https://zhukovskyi.space/games/",
+  "app": [
+    "Tidy Tubes",
+    "https://zhukovskyi.space/apps/tidy-tubes/"
+  ],
+  "sources": [
+    "https://play.google.com/store/games",
+    "https://apps.apple.com/",
+    "https://support.google.com/googleplay/answer/6270207"
+  ],
+  "files": [
+    "no-ads-game-search.csv",
+    "no-ads-game-search.json"
+  ],
+  "columns": [
+    [
+      "store",
+      "string",
+      "",
+      "Google Play or App Store."
+    ],
+    [
+      "country",
+      "string",
+      "",
+      "Store country: US or DE."
+    ],
+    [
+      "search",
+      "string",
+      "",
+      "The search phrase as typed."
+    ],
+    [
+      "position",
+      "numeric",
+      "",
+      "Place in the results of that search, from 1."
+    ],
+    [
+      "app_id",
+      "string",
+      "",
+      "Package name (Google Play) or numeric id (App Store)."
+    ],
+    [
+      "name",
+      "string",
+      "",
+      "App name on that day, extra spaces removed."
+    ],
+    [
+      "has_ads",
+      "string",
+      "",
+      "yes if Google Play shows “Contains ads” / “Enthält Werbung”, or if the App Store age rating lists advertising; otherwise no."
+    ],
+    [
+      "collects_ad_data",
+      "string",
+      "",
+      "App Store only: yes if the privacy label lists data used for third-party advertising. Empty for Google Play."
+    ],
+    [
+      "in_app_purchases",
+      "string",
+      "",
+      "yes if the store page says the app has in-app purchases."
+    ],
+    [
+      "price",
+      "numeric",
+      "currency",
+      "Price of the download; 0.00 is free. Empty for one App Store app whose price was not returned."
+    ],
+    [
+      "currency",
+      "string",
+      "",
+      "USD or EUR."
+    ],
+    [
+      "ratings",
+      "numeric",
+      "",
+      "App Store only: number of ratings in the US. Empty for Google Play."
+    ],
+    [
+      "checked",
+      "string",
+      "",
+      "Date, YYYY-MM-DD."
+    ]
+  ],
+  "notice": "App names belong to their owners and are used only to identify the apps. Dre Dev, the author, publishes games without ads and is not neutral."
+}

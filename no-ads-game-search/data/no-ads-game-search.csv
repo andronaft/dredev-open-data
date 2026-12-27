@@ -1,0 +1,904 @@
+store,country,search,position,app_id,name,has_ads,collects_ad_data,in_app_purchases,price,currency,ratings,checked
+Google Play,US,solitaire no ads,1,com.potatojam.classic.solitaire.klondike,Classic Solitaire Klondike,no,,no,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,2,com.korsour.solitaire,Solitaire - No Forced Ads,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,3,com.cronoprice.solitaire,"Klondike Solitaire, No Ads",no,,no,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,4,com.cardpro.solitaire.pro,Solitaire Classic+,no,,no,1.99,USD,,2026-12-27
+Google Play,US,solitaire no ads,5,com.vitastudio.solitaire,Vita Solitaire for Seniors,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,6,beetles.puzzle.solitaire,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,7,com.microsoft.microsoftsolitairecollection,Microsoft Solitaire Collection,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,8,solitaire.patience.card.games.klondike.free,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,9,com.solitaire.card,Classic Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,10,com.tripledot.solitaire,Solitaire.com - Classic Cards,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,11,uk.co.aifactory.solitaire,Solitaire Pro,no,,no,4.99,USD,,2026-12-27
+Google Play,US,solitaire no ads,12,solitaire.collection.klondike.card.games.free.game,Solitaire for Seniors Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,13,at.ner.SolitaireKlondike,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,14,com.mobilityware.solitaire,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,15,classic.card.solitaire.pgmaker,Solitaire Classic Card,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,16,solitaire.classic.cardgames,Solitaire Pro : Card Games,no,,no,2.99,USD,,2026-12-27
+Google Play,US,solitaire no ads,17,com.mobilityware.spider,Spider Solitaire: Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,18,com.mongoosenet.bliss,Solitaire Collection,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,19,linkdesks.classicsolitaire.klondike.cardgames,Solitaire Ocean,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,20,com.zeeron.solitaire,Solitaire Collection Game,no,,no,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,21,nova.solitaire.patience.card.games.klondike.free,Klondike Solitaire Card Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,22,com.mobilityware.freecell,FreeCell Solitaire: Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,23,org.rrl.android.solitairecollectiondeluxe,Solitaire Collection Premium,no,,no,2.99,USD,,2026-12-27
+Google Play,US,solitaire no ads,24,ee.dustland.android.solitaire,Solitaire - The Clean One,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,25,com.superplaystudios.disneysolitairedreams,Disney Solitaire,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,26,com.zg.solitaire.farm,Solitaire Klondike Card Game,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,27,com.gsn.android.tripeaks,Tiki Solitaire TriPeaks,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,28,com.infiniteworld.solitairefishw2.google,Klondike Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,29,com.easybrain.solitaire.klondike.free,Solitaire - Classic Card Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,solitaire no ads,30,com.gosub60.sol5,Solitaire Deluxe® 2: Card Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,1,com.tripledot.solitaire,Solitaire.com - Classic Cards,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,2,com.potatojam.classic.solitaire.klondike,Classic Solitaire Klondike,no,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,3,solitaire.patience.card.games.klondike.free,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,4,beetles.puzzle.solitaire,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,5,com.korsour.solitaire,Solitaire - No Forced Ads,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,6,at.ner.SolitaireKlondike,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,7,com.mintgames.solitaire.classic.card.game.free,Solitaire Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,8,com.sngict.sngsolitaire,Solitaire - Offline Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,9,com.microsoft.microsoftsolitairecollection,Microsoft Solitaire Collection,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,10,com.smilerlee.klondike,Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,11,com.lemongame.klondike.solitaire,Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,12,studio.sun.solitaire.classic.card.klondike.patience,Solitaire Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,13,com.solitaire.card,Classic Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,14,com.mongoosenet.bliss,Solitaire Collection,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,15,com.SNG.Solitaire.Free,Solitaire - Offline Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,16,solitaire.collection.klondike.card.games.free.game,Solitaire for Seniors Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,17,classic.card.solitaire.pgmaker,Solitaire Classic Card,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,18,linkdesks.classicsolitaire.klondike.cardgames,Solitaire Ocean,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,19,com.mobilityware.solitaire,Solitaire - Classic Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,20,com.playvalve.solitaire,Solitaire - Classic Card Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,21,game.card.solitaire.klondike.classic,Solitaire Classic Klondike,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,22,solitaire.solitairemaker.solitaire.klondike.card,Solitaire: Classic Klondike,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,23,com.vitastudio.solitaire,Vita Solitaire for Seniors,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,24,linkdesks.classic.solitaire.klondike,Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,25,com.didenko.and.partners.klondike,Klondike Solitaire Offline,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,26,com.frigatestudios.klondike,Classic Solitaire Klondike,no,,no,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,27,com.mobilityware.freecell,FreeCell Solitaire: Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,28,solitaire.spider.card.free.mania,Spider Solitaire Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,29,com.homa.free.solitaire.card.game,Solitaire Classic – Klondike,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,free solitaire without ads offline,30,com.solitaire.daily.challenge.card.game,"Solitaire, Klondike Card Games",yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,1,com.cronoprice.sudoku,Sudoku without ads,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,2,com.ANOOGAMES.SudokuMasterPremiumOffline,Sudoku Master Premium: Offline,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,3,com.simplyplaylabs.sudoku,Sudoku NO ADS - Offline Puzzle,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,4,easy.sudoku.puzzle.solver.free,Sudoku - Classic Sudoku Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,5,com.perry.sudoku,Sudoku Clean - No Ads,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,6,com.anonymous.Sudoku,Sudoku Without Ads,no,,no,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,7,techmasterplus.sudokupuzzlepro,Sudoku Ultimate Offline puzzle,no,,no,3.99,USD,,2026-12-27
+Google Play,US,sudoku no ads,8,app.illebra.sudoku,Sudoku Offline: Classic Puzzle,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,9,com.easybrain.sudoku.android,Sudoku.com - Sudoku Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,10,sudoku.puzzle.free.game.brain,Sudoku - Classic Sudoku Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,11,com.rubigogames.sudoku,Sudoku - Classic Number Puzzle,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,12,org.moire.opensudoku,Open Sudoku,no,,no,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,13,com.sudoku.puzzles.free.killer.classic.fun,Sudoku - Classic Sudoku Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,14,com.SparksGames.SudokuCash,Sudoku Play to Earn - No ads,no,,no,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,15,com.happy_devs.sudoku,Friendly Sudoku - Puzzle Game,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,16,sudoku.puzzle.brain.games.number.puzzles.free,Sudoku - Classic Sudoku Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,17,andrei.brusentsov.sudoku.nostalgia,Sudoku Premium,no,,no,1.99,USD,,2026-12-27
+Google Play,US,sudoku no ads,18,ee.dustland.android.dustlandsudoku,Sudoku - The Clean One,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,19,com.pinkpointer.sudoku,Sudoku: Classic & 5 Variants,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,20,com.easybrain.killer.sudoku.free,Killer Sudoku by Sudoku.com,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,21,com.gamovation.sudoku,Sudoku Game - Daily Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,22,easy.killer.sudoku.puzzle.solver.free,Killer Sudoku - Sudoku Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,23,com.icenta.sudoku,Sudoku Premium,no,,no,4.99,USD,,2026-12-27
+Google Play,US,sudoku no ads,24,com.uvmlab.usudoku,Sudoku & Variants by Logic Wiz,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,25,com.mnemonemo.sudoku2,Sudoku Ninja: Classic & Killer,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,26,com.mathbrain.sudoku,Sudoku Blast!,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,27,uk.co.aifactory.sudoku,Sudoku Pro,no,,no,4.99,USD,,2026-12-27
+Google Play,US,sudoku no ads,28,com.hashcube.sudokuquest,Sudoku Quest - Logic Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,29,com.theangrykraken.sudoku,Sudoku - Offline Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,sudoku no ads,30,com.hrincescumihai.sudoku,Sudoku Dojo: Logic Mastery,no,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,1,com.bitmango.go.mahjongsolitaireclassic,Mahjong Solitaire: Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,2,com.BeruGames.MahjongSolitairePremium,Mahjong Solitaire Premium,no,,no,2.99,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,3,mahjong.solitaire.card.games.free.senior.match.puzzle,Mahjong Solitaire Classic Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,4,com.gamovation.mahjongclub,Mahjong Club - Solitaire Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,5,com.mobilityware.MahjongSolitaire,Mahjong Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,6,com.BeruGames.MahjongSolitaireClassic,Mahjong Solitaire: Classic,no,,no,2.09,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,7,com.nebula.mahjongtile,Mahjong Blast,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,8,com.mahjong.solitaire.tile.pair.match,Mahjong Solitaire: Match Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,9,mahjong.arcadegame.panda.mahjong.solitaire.freemahjong,Mahjong Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,10,com.noforcedads.mahjong,Mahjong - N.F.A.,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,11,com.joewaldow.mahjong,Mahjong Solitaire Offline Game,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,12,mahjong.solitaire.puzzle.game,Mahjong Solitaire-Match Master,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,13,com.zen.mahjong.daily.calm.tile.match.puzzle,Mahjong Solitaire-Match Puzzle,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,14,com.kiwifun.game.android.mahjong,Mahjong Solitaire - Master,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,15,com.vitastudio.mahjong,Vita Mahjong,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,16,com.cwgame.app.mahjong,Zen Mahjong Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,17,com.sofish.soeasymahjong.gp,SoEasy Mahjong: Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,18,com.paleblue.mahjong2,Mahjong Solitaire Quest,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,19,com.free.classic.mahjong.match.puzzle.game,Mahjong Solitaire - Tile Match,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,20,com.BeruGames.MahjongSolitaireWorld,Mahjong Solitaire World,no,,no,2.99,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,21,com.godlike.vigormahjong,Vigor Mahjong,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,22,com.BeruGames.MahjongSolitaireTripleMatch,Mahjong Solitaire Triple Match,no,,no,1.99,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,23,com.joostmuijsenberg.willowmahjong,Mahjong Solitaire: Big Tiles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,24,com.hungrystudio.mahjong,Double Tile! - Mahjong Puzzle,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,25,com.puzzle.matchtile,Zen Mahjong: Classic Tiles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,26,com.plummahjong,Plum Mahjong Solitaire,no,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,27,com.anka.mahjong,Mahjong Solitaire No Ads,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,28,zen.mahjong.solitaire.block.classic,Jolly Mahjong - Solitaire Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,29,com.netflix.NGP.Mahjong,Mahjong Solitaire NETFLIX,no,,no,0.00,USD,,2026-12-27
+Google Play,US,mahjong solitaire no ads,30,com.fenghenda.mahjong,Mahjong,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,1,com.gamebros.interactive.hidden.tales.word.search.saga,Word Search: Offline Word Game,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,2,com.ANOOGAMES.WordscapesWordSearchGame,Word Search Game: Offline,no,,yes,1.99,USD,,2026-12-27
+Google Play,US,word search no ads,3,in.playsimple.wordsearch,Word Search Explorer,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,4,com.mobilegame.wordsearch,Word Search,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,5,com.cronoprice.sopadeletras,"Word Search: No Ads, Offline",no,,no,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,6,com.BeruGames.wordsearchpremium,Word Search Premium,no,,no,0.99,USD,,2026-12-27
+Google Play,US,word search no ads,7,com.playvalve.wsjourney,Word Search - Word Puzzle Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,8,com.smartgames.word.puzzle.block.crush,Words Search - Word Puzzles,yes,,yes,2.99,USD,,2026-12-27
+Google Play,US,word search no ads,9,word.search.cross.games,Word Search,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,10,com.openmygame.games.android.fillwordsoffline,Fillwords: Word Search Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,11,com.blackout.word,Word Search Quest - Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,12,com.peoplefun.wordsearch,Wordscapes Search: Word Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,13,com.tellmewow.senior.word.search,Word Search,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,14,com.puzzlegamelab.wordsearchpopg,Word Search Pop: Brain Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,15,air.com.littlebigplay.games.premium.wordsearchgames,Word Search Games PRO,no,,no,1.79,USD,,2026-12-27
+Google Play,US,word search no ads,16,com.word.search.butterfly.puzzle.game,Word Search,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,17,com.iscoolentertainment.word.search,Word Search 2 - Hidden Words,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,18,in.playsimple.newwordsearch,Word Search Bliss,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,19,word.search.games.free,Word Search Nature Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,20,com.wordsearch.megarama,WordSearch: Master Word Search,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,21,com.best.wordsearch.free,Word Search,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,22,word.search.puzzle.games.free.puzzles.find.words.explorer,Word Search: Word Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,23,com.niryph.wordsearchpuzzles,Word Search Puzzles: Offline,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,24,com.hamdaanstudio.wordsearch,Word Search Challenge Offline,no,,no,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,25,com.word.search.connect.finder.puzzle.link,Word Search - Find Arrow Words,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,26,com.lotum.wordsearchhotel,Word Search Hotel,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,27,com.rvappstudios.word.search.puzzle.game,Word Search Games: Word Find,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,28,com.word.block.puzzle.free.relax,Word Search Block Puzzle Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,29,com.tarkinstudios.game.wordhunter,Word Search Puzzle Hunt,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word search no ads,30,com.baiduca.cacapalavras,Word Search - Classic Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,1,mobi.redstonegames.crossword.en,Crossword Puzzle Redstone,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,2,in.crossy.daily_crossword,Daily Themed Crossword Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,3,com.teazel.crossword.full,Crossword,no,,yes,3.99,USD,,2026-12-27
+Google Play,US,crossword no ads,4,in.daily_puzzle.crossword,Crossword Puzzle Explorer,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,5,com.easybrain.crossword.puzzles,Crossword Master - Word Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,6,in.playsimple.crossword.go,Crossword Go!,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,7,com.fanatee.cody,CodyCross: Crossword Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,8,in.playsimple.tripcross,Crossword Jam,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,9,com.fgcos.crossword_puzzle,Crossword Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,10,com.joyvendor.wordsmore.android.en,Words More -Ultimate Crossword,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,11,com.appspot.orium_blog.crossword.eng,English Crossword Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,12,com.nytimes.crossword,NYT Games: Wordle & Crossword,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,13,com.teazel.crossword.us.full,Crossword (US),no,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,14,com.zynga.crosswordswithfriends,Crosswords With Friends,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,15,com.romainimberti.word.cross.puzzle,Word Cross - Crossword Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,16,com.fugo.wow,Words of Wonders: Crossword,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,17,com.funcraft.acw,Arrow Crosswords,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,18,crossword.puzzles.free.mini.daily,Crossword World: Mini Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,19,com.funcraft.wordgrams,Wordgrams - Crossword & Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,20,word.cross.connect.puzzle.games,Word Cross - Crossword Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,21,com.fillword.cross.wordmind.en,Word Crossy - A crossword game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,22,in.playsimple.crossword.search.fun.word.puzzles,Crossword Search: Word Puzzles,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,23,com.havos.crosswordplus,Crossword Unlimited,no,,no,6.49,USD,,2026-12-27
+Google Play,US,crossword no ads,24,air.com.littlebigplay.games.crosswordspro,Crosswords Word Fill PRO,no,,no,0.49,USD,,2026-12-27
+Google Play,US,crossword no ads,25,com.theangrykraken.wordgame,Word Connect: Crossword Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,26,com.minikara.crossword.easy.clues,Easy Crossword with More Clues,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,27,com.peoplefun.wordcross,Wordscapes: Word puzzle game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,28,com.mnogoteams.crossworld,Cross World: Trivia Crossword,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,29,crossword.daily.puzzle.word.free,Crossword Daily,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,crossword no ads,30,com.appynation.wbcw,Crossword by puzzling.com,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,1,com.robert.purepuzzle,Pure Puzzle: ad-free jigsaw,no,,no,1.95,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,2,com.easybrain.jigsaw.puzzles,Jigsaw Puzzles - Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,3,jigsaw.puzzle.game.banana,Jigsawscapes® - Jigsaw Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,4,jigsaw.puzzle.free.games,Jigsaw Puzzles HD Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,5,com.inertiasoftware.justjigsaws,Just Jigsaws,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,6,tek.games.net.jigsawpuzzle,Jigsaw Puzzles Crown: HD Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,7,com.veraxen.jigsaw,Jigsaw Puzzles for Adults,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,8,com.zimad.puzzle.villa.jigsaw,Puzzle Villa－Jigsaw Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,9,com.criticalhitsoftware.jigsawpuzzle,Jigsaw Puzzle - Daily Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,10,com.kristanix.android.jigsawpuzzleepic,Jigsaw Puzzles Epic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,11,com.bandagames.mpuzzle.gp,Magic Jigsaw Puzzles－Games HD,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,12,com.rottzgames.realjigsaw,Jigsaw Puzzles Real,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,13,com.bigcake.jigsaw.puzzles,Jigsaw Puzzles - Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,14,in.playsimple.jigsaw_puzzle,Jigsaw Puzzle Explorer,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,15,com.block.jigsaw.puzzle.gallery,Jigsaw Puzzles - Block Puzzle,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,16,com.whimsy.happy.art.jigsaw.puzzle.free.game,Whimsy Jigsaw Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,17,com.nature.happy.art.jigsaw.puzzle.free.game,Nature Jigsaw - Jigsaw Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,18,com.digitalstrawberry.jigsawbug,Jigsaw Puzzle Bug,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,19,com.retro.jigsaw.puzzles.classic,Retro Jigsaw Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,20,com.bigc.daily.jigsaw.puzzles,Daily Jigsaw Puzzles,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,21,com.shansu.jigsaw,Jigsaw Puzzles - Daily HD Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,22,com.sd.jigsaw.puzzle.fantasy,Jigsaw Puzzles - HD Adventure,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,23,com.rvappstudios.jigsaw.puzzles.kids,Puzzle Kids: Jigsaw Puzzles,no,,no,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,24,jigsaw.puzzle.casual.games.word.brain,Jigsaw Puzzles for Kids,no,,no,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,25,linkdesks.jigsaw.family,Jigsaw Family - Jigsaw Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,26,enjoy.jigsaw.puzzles.game,Jigsaw Puzzles & Story,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,27,com.neptune.jigsaw.countryside,Jigsaw Puzzle - Countryside,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,28,com.inertiasoftware.jigsawworld,Jigsaw World,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,29,jigsaw.puzzle.game,Jigsaw Puzzles HD for Adults,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,jigsaw puzzle no ads,30,jigsaw.picture.puzzles.games.free,Jigsaw Puzzle Art: Relax Book,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,1,solitaire.collection.klondike.card.games.free.game,Solitaire for Seniors Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,2,com.vitastudio.solitaire,Vita Solitaire for Seniors,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,3,com.cronoprice.sudoku,Sudoku without ads,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,4,com.vitastudio.wordsearch,Vita Word Search for Seniors,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,5,com.peoplefun.wordcross,Wordscapes: Word puzzle game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,6,in.playsimple.triple.tile.matchgame.pair.three.puzzle.object.royale,Tile Match puzzle - Tiletopia,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,7,com.potatojam.classic.solitaire.klondike,Classic Solitaire Klondike,no,,no,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,8,com.vitastudio.senior.jigsaw,Vita Jigsaw for Seniors,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,9,com.nebula.mahjongtile,Mahjong Blast,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,10,name.boyle.chris.sgtpuzzles,Simon Tatham's Puzzles,no,,no,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,11,com.easybrain.sudoku.android,Sudoku.com - Sudoku Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,12,com.hyperfun.jigsaw.seniors,Puzzles for Seniors,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,13,easy.sudoku.puzzle.solver.free,Sudoku - Classic Sudoku Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,14,com.epicpandagames.word.connect.search,Senior Word Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,15,com.fiogonia.blockjam,Shape Escape: Block Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,16,com.dreamgames.royalmatch,Royal Match,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,17,com.Brullworfel.BubbleShootPlanets,Bubble Shooter offline no ads,no,,no,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,18,dk.tactile.lilysgarden,Lily’s Garden - Design & Relax,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,19,com.fanatee.keep,Everyday Puzzles: Mini Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,20,jigsaw.puzzles.hd.artgame.pgmaker,Amor Jigsaw - Seniors Game,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,21,com.joycastle.mergematch,Matching Story - Puzzle Games,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,22,com.dreamgames.royalkingdom,Royal Kingdom,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,23,com.lumoslabs.lumosity,Lumosity: Brain Training Games,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,24,com.tripledot.woodoku,Woodoku - Wood Block Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,25,com.bitmango.go.bubblepop,Bubble Pop! Puzzle Game Legend,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,26,com.n3twork.tetris,Tetris®,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,27,com.block.juggle,Block Blast!,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,28,com.vitastudio.mahjong,Vita Mahjong,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,29,com.gamovation.tileclub,Tile Club - Match Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,games for seniors no ads,30,in.playsimple.wordtrip,Word Trip - Word Puzzle Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,1,com.ANOOGAMES.WordConnect2022Offline,Word Connect - Offline,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,2,com.platinumplayer.word.addict,Word Collect Word Games Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,3,com.iscoolentertainment.word.classic,Word Game Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,4,com.vottzapps.wordle,Wordle!,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,5,com.peoplefun.wordcross,Wordscapes: Word puzzle game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,6,com.playvalve.wsjourney,Word Search - Word Puzzle Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,7,com.ANOOGAMES.WordscapesWordSearchGame,Word Search Game: Offline,no,,yes,1.99,USD,,2026-12-27
+Google Play,US,word game no ads offline,8,com.openmygame.games.android.wordsearchsea,Word Search Sea: Offline Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,9,in.playsimple.wordsearch,Word Search Explorer,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,10,com.wordgame.words.connect,Word Connect,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,11,games.underwater.words,Word Games: CrossWord & Search,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,12,com.nytimes.crossword,NYT Games: Wordle & Crossword,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,13,kidultlovin.word.zen,Zen Word® - Relax Puzzle Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,14,word.riddles.guess.brain.test.tricky.puzzle.quiz.game.free,Word Riddle: Offline Word Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,15,com.TinyBit.GameOfWords,Game of Words: Word Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,16,com.fugo.wow,Words of Wonders: Crossword,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,17,com.robus.wordsearchgame,Word Explorer: Relaxing Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,18,com.joyvendor.wordsmore.android.en,Words More -Ultimate Crossword,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,19,in.playsimple.tripcross,Crossword Jam,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,20,com.mobilegame.wordsearch,Word Search,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,21,com.fanatee.cody,CodyCross: Crossword Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,22,com.easybrain.word.puzzle.game,Easy Words - Word Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,23,com.chippymediallc.word.nut.android,Word Nut - Word Puzzle Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,24,com.zynga.words,Classic Words With Friends,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,25,com.zynga.words3,Words With Friends Word Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,26,com.randomlogicgames.wordsearch,Infinite Word Search Puzzles,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,27,in.playsimple.wordtrip,Word Trip - Word Puzzle Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,28,mobi.redstonegames.crossword.en,Crossword Puzzle Redstone,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,29,com.theangrykraken.wordgame,Word Connect: Crossword Puzzle,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,word game no ads offline,30,com.matchasaucellc.word.hound.android,Wordlook - Guess The Word Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,1,com.mobilityware.spider,Spider Solitaire: Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,2,spider.classic.solitaire.card.pgmaker,Spider Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,3,spider.solitaire.card.games.free.klondike.patience,Spider Solitaire Classic Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,4,solitaire.spider.card.free.mania,Spider Solitaire Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,5,com.crazygames.spider.pro,Spider Solitaire Pro+,yes,,yes,2.99,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,6,at.ner.SolitaireSpider,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,7,com.viveal100.spidersolitaire,Spider Solitaire,no,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,8,com.humblelogicgames.spider,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,9,com.easybrain.spider.solitaire,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,10,com.bigcake.android.spidersolitaire,Daily Spider Solitaire Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,11,com.gimica.spidersolitaire,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,12,com.worthyjourney.spider,Spider Solitaire - Retro Card,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,13,com.softick.android.spider,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,14,com.spider.solitaire.card.puzzles,Spider Solitaire Classic 2026,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,15,spider.solitaire.classic.card.games.makeup,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,16,com.infinitygames.spidersolitaire,Spider Solitaire Plus,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,17,com.andreyrebrik.spider,Spider Solitaire: Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,18,spider.solitaire.free.cardgames.classic,Spider Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,19,spider.solitaire.pets.town,Spider Solitaire: Pet Town,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,20,com.BeruGames.SolitaireSpiderPremium,Solitaire Spider Premium,no,,no,1.39,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,21,com.appburst.spider,Spider Solitaire Offline,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,22,spider.solitaire.card.games.free.no.ads.klondike.solitare.patience.king,Spider Solitaire - Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,23,com.vitastudio.spider,Vita Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,24,com.akuapps.spidersolitaire,Spider Solitaire: Offline,no,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,25,com.onecmobile.spidersolitaire,Spider Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,26,simple_games.solitaire_spider,Simple Spider Solitaire,no,,no,1.99,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,27,com.sharkingstudio.spidersolitaire,Spider Solitaire Classic Game,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,28,com.frigatestudios.spider,Spider Solitaire,no,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,29,com.ew.solitaire,Fun Spider Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,spider solitaire no ads,30,com.randomsaladgames.spider,Simple Spider Solitaire,no,,no,1.99,USD,,2026-12-27
+Google Play,US,freecell no ads,1,com.card.freecell.solitaire.pro,FreeCell Solitaire Premium,no,,no,3.99,USD,,2026-12-27
+Google Play,US,freecell no ads,2,com.mobilityware.freecell,FreeCell Solitaire: Card Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,3,au.com.bure.apps.freecell,FreeCell Solitaire,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,4,com.crazygame.card.freecell,FreeCell Pro - No Wifi,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,5,card.games.free.cell.freecell.solitaire,FreeCell Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,6,com.LoopGames.Freecell,FreeCell Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,7,com.softick.android.freecell,FreeCell,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,8,com.clockwatchers.freecell,FreeCell Solitaire,no,,no,0.99,USD,,2026-12-27
+Google Play,US,freecell no ads,9,com.nxgentech.simple_freecell,Freecell - No Ads,no,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,10,com.cardpro.freecell.pro,FreeCell Classic+,no,,no,2.99,USD,,2026-12-27
+Google Play,US,freecell no ads,11,com.antada.klondike.freecellsolitaire,FreeCell Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,12,com.karmangames.freecell,FreeCell,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,13,com.crazygame.card.freecell.pro,FreeCell Pro+,no,,yes,1.99,USD,,2026-12-27
+Google Play,US,freecell no ads,14,com.randomsaladgames.simplefreecell,Simple FreeCell,no,,no,1.99,USD,,2026-12-27
+Google Play,US,freecell no ads,15,dev.managedbyai.freecellsolo,FreeCell Solitaire: No Ads,no,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,16,at.ner.SolitaireFreeCell,FreeCell Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,17,com.clockwatchers.freecelllte,FreeCell Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,18,freecell.solitaire.free.cardgame.king.spades.klondike.no.ads.pro.patience,FreeCell Solitaire - Card Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,19,com.papp.freeCellsolitaire,Freecell Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,20,com.mggames.freecell,FreeCell Solitaire classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,21,com.andreyrebrik.freecell,FreeCell Solitaire: Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,22,com.brainium.freecellfree,FreeCell Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,23,com.card.freecell.solitaire,FreeCell Solitaire,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,24,com.solebon.freecell,FreeCell Solitaire Classic,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,freecell no ads,25,com.queensgame.freecell,FreeCell Solitaire,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,1,com.ballgame.bingofun,Bingo Play: Bingo Offline Fun,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,2,com.absolute.bingo,Absolute Bingo,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,3,com.tvy.bingoclassic.bingooffline,Bingo Offline: Bingo Money Fun,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,4,com.alpg.bingo,Bingo Classic - Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,5,com.sngict.bingo,Bingo - Offline Bingo Game,yes,,no,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,6,com.bingo.games.offline.fight.quest.battle,Offline Games - Casual Bingo,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,7,com.miniit.bingo,Bingo: Classic Board Game,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,8,com.abradoodle.bingo,Bingo Abradoodle: Mobile Bingo,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,9,air.com.bitrhymes.bingo,Bingo Bash: Live Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,10,com.theangrykraken.bingo,Bingo Odyssey - Offline Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,11,com.arcadegame.games.bingo.holiday.free.slots.bash,Bingo Holiday - Play Offline,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,12,com.blackcircleapps.christmasbingo,Christmas Bingo Santa's Gifts,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,13,com.bingo.games.ukbingo.offline,Offline Bingo Fun Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,14,com.aemobile.bingo,AE Bingo: Offline Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,15,com.bingo.scape.android.free,Bingo Journey - Lucky Casino,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,16,com.clipwiregames.monopolybingo,MONOPOLY: Bingo!,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,17,com.blackcircleapps.halloweenbingo,Wizard of Bingo,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,18,com.cooking.bingo.ldkwh,Bingo Frenzy™-Live Bingo Games,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,19,com.theotino.bingo.luckybingo.wonderland,Bingo: Play Lucky Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,20,com.casualgamesempire.bingocountry,Bingo Madness Live Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,21,com.devflovv.bingorally,Bingo Rally: Offline Bingo,no,,no,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,22,com.uken.BingoPop,Bingo Pop: Play Live Online,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,23,com.robokick.bingoboss,Bingo Boss: Offline Bingo,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,24,com.tamalaki.bingo.free.the.pets,Bingo: Free the Pets,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,25,com.luabingo,Lua Bingo Online & Offline,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,26,air.com.spicerackmedia.bingoshowdown,Bingo Showdown - Classic Bingo,no,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,27,com.reels.bingobattleandroid,Bingo Battle - Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,28,air.com.ievogames.superbingo,Super Bingo HD - Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,29,com.bingo.wild.android,Bingo Wild - Bingo Games,yes,,yes,0.00,USD,,2026-12-27
+Google Play,US,bingo no ads offline,30,com.gm11.bingocraze,Bingo Aloha-Bingo Live at home,yes,,yes,0.00,USD,,2026-12-27
+Google Play,DE,solitär ohne werbung,1,com.potatojam.classic.solitaire.klondike,Classic Solitaire Klondike,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,2,com.korsour.solitaire,Solitär & Spider Solitaire,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,3,solitaire.classic.cardgames,Solitaire Pro : Card Games,no,,no,2.89,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,4,at.ner.SolitaireKlondike,Solitär - Deutsch,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,5,com.mobilityware.solitaire,Solitaire - Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,6,beetles.puzzle.solitaire,Solitaire - Klassische Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,7,solitaire.patience.card.games.klondike.free,Solitär Kartenspiele Solitaire,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,8,com.vitastudio.solitaire,Vita Solitaire für Senioren,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,9,com.SNG.Solitaire.Free,Solitaire - Offline-Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,10,linkdesks.classic.solitaire.klondike,Solitaire - Solitär,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,11,com.easybrain.solitaire.klondike.free,Solitär - Kartenspiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,12,com.microsoft.microsoftsolitairecollection,Microsoft Solitaire Collection,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,13,com.clockwatchers.solitaire,Solitaire,no,,no,0.99,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,14,com.solitaire.klondike.patience.ocean.aquarium,Aquarium-Solitaire,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,15,com.agedstudio.card.solitaire.klondike,Solitär,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,16,com.bigcake.android.solitairefish,Solitaire,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,17,com.mobilityware.freecell,FreeCell Solitaire Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,18,com.solitaire.daily.challenge.card.game,"Patience, Klondike-Kartenspiel",yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,19,com.LoopGames.Solitaire,Solitaire,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,20,linkdesks.classicsolitaire.klondike.cardgames,Solitaire Ocean - Solitär,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,21,solitaire.klondike.patience.spider.freecell.card.free.daily,Solitär,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,22,com.tripledot.solitaire,Solitär,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,23,net.supertreat.solitaire,Spiele Solitaire Grand Harvest,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,24,com.zg.solitaire.farm,Solitaire Card：Klondike Game,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,25,com.mintgames.jack.solitaire,Solitaire Classic Game,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,26,com.mongoosenet.bliss,Solitär-Sammlung,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,27,com.solitaire.card,Klassischer Solitär,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,28,linkdesks.classic.solitaire,Solitaire - Solitär,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,29,solitaire.collection.klondike.card.games.free.game,Solitaire für Senioren,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,solitär ohne werbung,30,com.frigatestudios.klondike,Solitaire Klondike,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,1,com.cronoprice.sudoku,Sudoku ohne Werbung,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,2,easy.sudoku.puzzle.solver.free,Sudoku – Sudoku-Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,3,com.ANOOGAMES.SudokuMasterPremiumOffline,Sudoku Master Premium: Offline,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,4,app.illebra.sudoku,Sudoku Offline: Ohne Werbung,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,5,techmasterplus.sudokupuzzlepro,Sudoku ohne Werbung offline,no,,no,3.99,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,6,com.easybrain.sudoku.android,Sudoku.com - Geduldsspiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,7,com.sudoku.puzzles.free.killer.classic.fun,Sudoku - Klassisches Sudoku,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,8,com.perry.sudoku,Sudoku Clean - Ohne Werbung,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,9,com.easybrain.killer.sudoku.free,Killer Sudoku von Sudoku.com,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,10,com.simplyplaylabs.sudoku,Sudoku NO ADS - Offline Puzzle,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,11,com.anonymous.Sudoku,Sudoku Without Ads,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,12,com.theangrykraken.sudoku,Sudoku - Offline Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,13,sudoku.puzzle.free.game.brain,Sudoku Klassische Puzzlespiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,14,sudoku.puzzle.brain.games.number.puzzles.free,Sudoku - Klassisches Sudoku,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,15,com.gamovation.sudoku,Sudoku - Daily Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,16,sudoku.puzzle.math.games,Sudoku - Classic Puzzle Game,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,17,com.mnemonemo.sudoku2,Sudoku – Klassisch & Killer,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,18,com.happy_devs.sudoku,Friendly Sudoku - Puzzlespiel,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,19,com.rubigogames.sudoku,Sudoku - Klassisches Puzzle,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,20,ee.dustland.android.dustlandsudoku,Sudoku - The Clean One,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,21,org.moire.opensudoku,Open Sudoku,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,22,uk.co.aifactory.sudoku,Sudoku Pro,no,,no,4.59,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,23,com.hashcube.sudokuquest,Sudoku Quest - Logik Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,24,com.odeya.sudoku,Sudoku Offline - Ohne Internet,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,25,com.hrincescumihai.sudoku,Sudoku Dojo: Logik & Strategie,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,26,easy.killer.sudoku.puzzle.solver.free,Killer Sudoku - Sudoku Puzzles,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,27,andrei.brusentsov.sudoku.nostalgia,Sudoku Erstklassig,no,,no,1.99,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,28,killer.sudoku.free.brain.puzzle,Killer-Sudoku - Sudoku-Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,29,com.henzerboss.sudokuapp,Sudoku Klassik Puzzle by Evsi,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,sudoku ohne werbung,30,com.ddlnsights.sudokuv20,Sudoku – Rätsel & Denkspiel,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,1,com.vitastudio.mahjong,Vita Mahjong,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,2,com.nebula.mahjongtile,Mahjong Blast,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,3,com.gamovation.mahjongclub,Mahjong Club - Solitaire Spiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,4,com.onecwireless.mahjong3.google.full,Mahjong 3 (Full),yes,,no,2.99,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,5,com.onecwireless.mahjong.full,Mahjong (Full),no,,no,1.99,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,6,com.BeruGames.MahjongSolitairePremium,Mahjong Solitaire Premium,no,,no,3.09,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,7,com.wonderful.mahjong,Jade Mahjong,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,8,com.kristanix.android.mahjongsolitairetitan,Mahjong Titan,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,9,com.bigcake.android.mahjongmatch,Mahjong Match Täglich,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,10,com.fenghenda.mahjong,Mahjong,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,11,com.brainium.mahjongfree,Mahjong,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,12,com.bitmango.go.mahjongsolitaireclassic,Mahjong Solitaire: Classic,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,13,com.hungrystudio.mahjong,Double Tile! Mahjong Puzzle,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,14,com.PayloadGamesLtd.MahjongPuzzle,Mahjong-Puzzle,no,,no,1.89,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,15,mahjong.solitaire.card.games.free.senior.match.puzzle,Mahjong Solitaire Classic,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,16,com.zen.mahjong.solitaire.match.daily.puzzle,Zen Mahjong Täglich,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,17,com.kristanix.android.mahjongsolitaireepic,Mahjong Epic,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,18,com.puzzle.matchtile,Zen Mahjong: Classic Tiles,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,19,com.match.meditation,Mahjong Scapes®,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,20,com.godlike.vigormahjong,Vigor Mahjong,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,21,com.otium.mahjong.android,Otium Mahjong: Wafū Tile Match,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,mahjong ohne werbung,22,com.match.mahjong.pair.puzzle,Mahjong Hybrid™: Match & Relax,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,1,com.ucdevs.jcross,Nonogramme Katana,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,2,com.easybrain.nonogram,Nonogram.com - Zahlenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,3,com.hangxunspace.nonogram,Nonogram - Kreuzworträtsel,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,4,com.yunbu.nonogram.puzzle,Nonogram - Puzzelkreuz,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,5,com.easybrain.nonogram.color,Nonogram Color - Zahlenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,6,com.gmail.joystudio808.nonogram,Nonogramm Galaxy - Logikrätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,7,nonogram.free.griddlers.picture.cross.piccross.hanjie.numbers.logic.puzzle,Nonogram: Logik Zahlenrätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,8,com.legacy.nonogram.pixel,Nonogram: Pixel Legacy Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,9,com.mkene.no2g,No2g: Nonogramm – Logikrätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,10,com.omninative.quietgrids,Nonogramme: Quiet Grids,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,11,nonogram.puzzle.picross.free.android,Nonogram Jigsaw-Logic Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,12,com.kb.nemonemo,Nonogram Square - Logikrätsel,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,13,com.nonogram.color.picturecross.sudoku.puzzle,Nonogram Color - Kreuzpuzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,14,com.gamefox.eyes,Eyes : Nonogramm,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,15,com.mobiledynamix.crossme,Nonogramm CrossMe,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,16,com.Papps.Nonogram,Nonogram,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,17,com.twodesperados.pic.cross.picross.logic,Nonogram Crossing Logic Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,18,de.sutajservices.nonogramm,Nonogramm – Logikrätsel,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,19,com.four4tc.nonogram_basic,Nonogramm: Reines Logikrätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,20,com.microjoy.nonogram.number.art.logic.sudoku.puzzle,Nonogram - Number Art Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,21,com.grapetree.meowtower,Miau-Turm - Nonogramm-Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,22,com.gouqinglin.nonogram,Nonogram 数织 - 像素逻辑拼图,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,23,com.severex.nonograms.griddlers.picross.puzzles,nonograms.com: Logikrätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,24,com.hawumo.nonogramclassic,Nonogramm Classic: Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,25,com.kavas.nonogram,Nonogram: Pixel Logic,no,,no,1.19,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,26,com.riseofbrains.nonogram,Nonogram,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,27,com.erekstudio.saku,Nonogramm offline: Saku-Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,28,my.nonogram.app,Nonogram Zen: Nonogramm,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,29,com.yunbu.nonogram3.merge.free,Nonogramm Puzzle - Elfeninsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,nonogramm ohne werbung,30,com.mevaapp.nonogramapp,Nonogramm: Pixel-Logikrätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,1,com.isarinteractive.skat.android.hd,Skat HD,no,,yes,7.99,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,2,com.isarinteractive.skat.android.ad,Skat,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,3,com.zariba.skat.offline,Skat Offline - Kartenspiel,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,4,air.de.rgerlach.skatpalast,Skat Palast: Live Skat spielen,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,5,com.gameduell.skat.treff.kartenspiel,Skat Treff: Werde Skat Meister,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,6,com.ydhproductions.skat,Skat Kartenspiel Offline,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,7,com.pikkogames.skat,Skat - Offline gegen Computer,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,8,de.brockdesign.skat,Skat spielen: Lernen & Online,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,9,com.isarinteractive.skatcoach.android,Skat Coach,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,10,de.sbcomputing.skat.android,Skat,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,11,de.spielepalast.skatpalastpro,Skat Palast Pro – Skat live,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,12,de.offlinelernen.skat,Skat Offline Lernen,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,13,de.Bestjack.Skat,Skat Freunde,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,14,com.cardgame.kartenspiel.skat.de,Skat - Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,15,com.narvil.skat,Skat offline - lernen spielen,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,16,com.xentrinon.skatmaster,Skatplanet: Skat spielen,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,17,com.majopi.skatfree,Skat Onkel – Kartenspiel Skat,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,18,skat.am.stammtisch.frei,Skat am Stammtisch,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,19,com.markigames.skat,Skat Skat,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,20,de.skatfit.app,Skat online & offline: Skatfit,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,21,com.game.good.skat,Skat,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,22,com.neuragrowth.grandskat,Grand Skat: Skat lernen,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,skat ohne werbung,23,rp.skat,Skat – Kartenspiel zu dritt,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,1,com.gameduell.romme.treff.kartenspiel,Rommé Treff - Spaß mit Karten,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,2,com.mobilityware.Rummy,Rummy - Classic Card Game,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,3,de.spielepalast.rummypalace,Rommé Palast - Karten und Spaß,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,4,com.eryodsoft.android.cards.rummy.lite,Rommé,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,5,com.litegames.rummy_free__aat_google,Rommé - Karten spielen offline,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,6,rummy.free.online.offline.classic.card.game,Rommé: Kartenspiele,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,7,com.ahoygames.rummy,Rommé Rummy Club,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,8,com.bbumgames.rummyrush,Rummy Rush -Rommé Kartenspiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,9,com.clover.ctrummy,Rummy City : Cozy & Classic,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,10,com.gameduell.rummy.relax.classic.card.game,Rummy Relax: Classic Card Game,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,11,com.sngict.rummy,Rommé - Rummy Offline,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,12,com.appgeneration.rummy.classic,Rommé: Klassisches Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,13,com.tradigames.rummy,Rommé Online,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,14,com.bbumgames.rummystars,Gin Rummy - Online Rommé,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,15,loppipoppi.ginrummy,Gin Rommé: Kartenspiele Online,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,16,air.com.pkama.rummyworld3,Rummy World,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,17,net.peakgames.mobile.rummi.android,Rummy Plus - Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,18,com.sngict.rummy.gin,Gin Romme - Offline,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,19,com.zarzilla.GinRummy,Gin Rummy Super – Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,20,com.eryodsoft.android.cards.rummy.full,Rommé +,no,,no,9.99,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,21,com.gameduell.skat.treff.kartenspiel,Skat Treff: Werde Skat Meister,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,22,com.fiogonia.rummy500,Rummy 500 - Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,23,com.hyilmaz.rummy.gin,Gin Rummy,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,24,net.peakgames.ginrummyplus,Gin Rummy Plus – Kartenspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,25,rummy500.free.online.offline.classic.card.game,Rummy 500: Klassisches Spiel,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,26,gin.rummy.ginrummy.free.online.offline.classic.card.game,Gin Rummy: Classic Card Game,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,27,uk.co.aifactory.ginrummy,Gin Rummy Pro,no,,no,4.59,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,28,com.mobilityware.GinRummySolitaire,Gin Rummy Classic,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,29,com.gariagames.card.offline.rummy500,Rommé 500,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,rommé ohne werbung,30,com.gameduell.canasta.treff.kartenspiel,Canasta Treff: Spaß mit Karten,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,1,com.belkatechnologies.clockmaker,Uhrmacher: 3-Gewinnt-Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,2,com.dream.free.games.match3,Dream Mania - Match 3 Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,3,com.linkdesks.jewellegend,Jewel Legend - Puzzle Spielen,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,4,com.PuzzlePoint.Tropicmania,Tropicmania: Puzzle 3-gewinnt,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,5,air.com.smileygamer.christmassweeper3,Christmas Sweeper 3 - Match 3,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,6,com.fenomen.redhoodf2p,Fancy Blast: 3-Gewinnt-Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,7,com.bitmango.go.jewelsmagicmysterymatch3,Juwelenmagie: 3-Gewinnt-Spiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,8,com.g5.spooky.suites.match3.puzzle.android,Spooky Suites: Match-3-Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,9,com.bigfishgames.gummydropgoogle,Gummy Drop! Match 3 & Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,10,com.Seriously.BestFiends,Best Fiends - 3-Gewinnt-Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,11,air.com.sgn.cookiejam.gp,Cookie Jam™ 3-gewinnt-Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,12,com.awemgames.puzzleheart.andr,Puzzle Heart: 3 gewinnt spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,13,quickclickgames.magicaTA,Magica Reise: 3-Gewinnt Spiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,14,com.gamegos.mobile.manorcafe,Manor Cafe: 3-Gewinnt-Spiele,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,15,com.clockmaker.jewellegend.classic.match3.puzzle,Jewels Charm: Match 3 Game Pro,yes,,yes,2.89,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,16,com.phonemaster.jewelhunter,Jewel Hunter - 3-Gewinnt-Spiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,17,com.dreamgames.royalmatch,Royal Match,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,18,com.g5e.jewelsofegypt.android,Jewels of Egypt: 3 Gewinnt,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,19,com.playpaeez.match3game,Anna's Garden: Match 3 Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,20,com.cookapps.watersplash,Water Splash - Wasser Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,21,net.peakgames.lostjewels,Lost Jewels: Juwelen 3 Gewinnt,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,22,com.artifactquestgame.aq2free,Artifact Quest 2: 3-Gewinnt,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,23,com.awem.cradleofempires.andr,Cradle of Empire・Puzzle Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,24,casual.match3.theme.parks.puzzles,Match Carnival: Match 3 Game,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,25,net.wooga.tropicats_tropical_cats_puzzle_paradise,Tropicats: Match3,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,26,com.matchington.mansion,Matchington Mansion: Match 3,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,27,com.nevosoft.mylittleplanet,Gemmy Lands: Match 3 Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,28,com.sohi.sptilehome.gp,SoPure Tile: 3-Gewinnt-Puzzle,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,29,games.bit.storyngtonhall,Storyngton Hall: Haus Spiele,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,3 gewinnt ohne werbung,30,com.evastudio.Mermaid,Mermaid-puzzle match-3 schätze,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,1,com.JindoBlu.OfflineGames,Offline Games - No Wifi Games,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,2,com.media720.games2020,Offline Spiele - Ohne Internet,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,3,casual.match3.pets.blast.matching.game,Offline 3 Gewinnt Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,4,app.illebra.sudoku,Sudoku Offline: Ohne Werbung,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,5,com.cronoprice.sudoku,Sudoku ohne Werbung,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,6,com.potatojam.classic.solitaire.klondike,Classic Solitaire Klondike,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,7,com.korsour.solitaire,Solitär & Spider Solitaire,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,8,com.theangrykraken.sudoku,Sudoku - Offline Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,9,com.block.juggle,Block Blast!,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,10,com.openmygame.games.android.wordsearchsea,Meer der Wörter: Worträtsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,11,easy.sudoku.puzzle.solver.free,Sudoku – Sudoku-Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,12,home.match3.matching.puzzle.relaxing.brain.fun.lockdown.calm.forest.nature.stress.relief.games,Entspannung - 3 Gewinnt Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,13,com.Zonmob.ShadowofDeath.FightingGames,Shadow of Death: Fighting RPG,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,14,com.infinitygames.singleplayergames,Singleplayerspil: Minispil,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,15,com.aemobile.offline.games.no.wifi.relaxing.fun,Spiele ohne WLAN & Internet,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,16,no.wifi.offline.games.puzzle.games,Fun Offline Spiele: Mini Games,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,17,com.SNG.Solitaire.Free,Solitaire - Offline-Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,18,name.boyle.chris.sgtpuzzles,Simon Tatham's Puzzles,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,19,at.ner.SolitaireKlondike,Solitär - Deutsch,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,20,com.ironhidegames.android.ironmarines,Iron Marines RTS Offlin spiel,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,21,com.nebula.mahjongtile,Mahjong Blast,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,22,net.bat.store,AHA Games: 10K+ Offline Games,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,23,com.zymobile.merge.magical.gp,Merge Dreamland - Offline Game,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,24,com.zeptolab.ctr.ads,Cut the Rope Classic,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,25,com.king.candycrushsaga,Candy Crush Saga,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,26,net.peakgames.match,Match Factory!,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,27,com.easybrain.sudoku.android,Sudoku.com - Geduldsspiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,28,in.playsimple.wordsearch,Wortsuche Wortspiel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,29,com.JindoBlu.FourPlayers,1 2 3 4 Player Games - Offline,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,offline spiele ohne werbung,30,com.fanatee.cody,Codycross - Kreuzworträtsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,1,com.tellmewow.senior.memory,Gedächtnisspielen,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,2,com.epicpandagames.word.connect.search,Wortspiel für Senioren,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,3,com.akinilkyaz.alzheimergamesmatch,"Oya: Alzheimer Game, Match",no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,4,com.tellmewow.senior.brain.training,Train your Brain,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,5,com.hyperfun.jigsaw.seniors,Puzzles for Seniors,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,6,com.vitastudio.senior.jigsaw,Vita Jigsaw for Seniors,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,7,com.tellmewow.senior.attention,Aufmerksamkeitsspiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,8,com.cronoprice.sudoku,Sudoku ohne Werbung,no,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,9,com.memory.match.fun.brain,Memory: Gehirntraining & Paare,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,10,com.vitastudio.solitaire,Vita Solitaire für Senioren,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,11,solitaire.collection.klondike.card.games.free.game,Solitaire für Senioren,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,12,com.JindoBlu.OfflineGames,Offline Games - No Wifi Games,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,13,com.tellmewow.senior.reasoning,Trainiere dein Gehirn – Denken,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,14,com.vitastudio.wordsearch,Vita Word Search for Seniors,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,15,com.potatojam.classic.solitaire.klondike,Classic Solitaire Klondike,no,,no,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,16,jigsaw.puzzles.hd.artgame.pgmaker,Amor Jigsaw,yes,,no,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,17,com.korsour.solitaire,Solitär & Spider Solitaire,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,18,com.unicostudio.braintest,Brain Test: Knifflige Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,19,and.lhhpub.mahjongmatch,Mahjong ZenLand: Senior Match,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,20,com.vitastudio.mahjong,Vita Mahjong,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,21,com.tellmewow.senior.word.search,Wortsuche,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,22,newspaper.games,Minipuzzles - Tägliche Ziele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,23,de.lotum.whatsinthefoto.de,4 Bilder 1 Wort,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,24,easy.sudoku.puzzle.solver.free,Sudoku – Sudoku-Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,25,com.tellmewow.focus,Focus: Gehirnjogging & Rätsel,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,26,jigsaw.puzzle.free.games,Jigsaw Puzzles - Puzzle Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,27,com.fanatee.keep,Everyday Puzzles: Minigames,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,28,com.nebula.mahjongtile,Mahjong Blast,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,29,com.easybrain.jigsaw.puzzles,Jigsaw Puzzles - Puzzle-Spiele,yes,,yes,0.00,EUR,,2026-12-27
+Google Play,DE,spiele für senioren ohne werbung,30,com.veraxen.jigsaw,Puzzle für Erwachsene,yes,,yes,0.00,EUR,,2026-12-27
+App Store,US,solitaire no ads,1,1435578046,No Ads Solitaire,no,no,yes,0.00,USD,11833,2026-12-27
+App Store,US,solitaire no ads,2,1476181427,Solitaire,no,no,yes,0.00,USD,1117,2026-12-27
+App Store,US,solitaire no ads,3,1073936461,Solitaire: Cards Games Classic,yes,yes,yes,0.00,USD,254555,2026-12-27
+App Store,US,solitaire no ads,4,1191435163,Solitaire.com: Classic Cards,yes,yes,no,0.00,USD,907652,2026-12-27
+App Store,US,solitaire no ads,5,359917414,Solitaire,yes,yes,yes,0.00,USD,2080730,2026-12-27
+App Store,US,solitaire no ads,6,6766383362,Solitaire (no ads),no,no,no,0.00,USD,10,2026-12-27
+App Store,US,solitaire no ads,7,1632339696,Solitaire Collection – No Ads!,no,no,yes,0.00,USD,5567,2026-12-27
+App Store,US,solitaire no ads,8,1476370680,Solitaire - Card Solitaire,yes,yes,no,0.00,USD,732418,2026-12-27
+App Store,US,solitaire no ads,9,284791396,Solitaire by MobilityWare,no,no,no,4.99,USD,139457,2026-12-27
+App Store,US,solitaire no ads,10,1066752474,Solitaire Ⓞ,yes,yes,no,0.00,USD,450200,2026-12-27
+App Store,US,solitaire no ads,11,6446669987,Vita Solitaire for Seniors,yes,yes,yes,0.00,USD,472449,2026-12-27
+App Store,US,solitaire no ads,12,287197884,Solitaire - 50 Classic Games,yes,yes,yes,0.00,USD,75343,2026-12-27
+App Store,US,solitaire no ads,13,1554560020,Solitaire - No Ads,no,no,no,0.00,USD,41,2026-12-27
+App Store,US,solitaire no ads,14,395979574,Spider Solitaire: Card Game,yes,yes,yes,0.00,USD,876171,2026-12-27
+App Store,US,solitaire no ads,15,6759114042,Solitaire: No Ads,no,no,yes,0.00,USD,1,2026-12-27
+App Store,US,solitaire no ads,16,6747029004,Solitaire No Ads,no,no,yes,0.00,USD,33,2026-12-27
+App Store,US,solitaire no ads,17,1103438575,Microsoft Solitaire Collection,yes,yes,yes,0.00,USD,258901,2026-12-27
+App Store,US,solitaire no ads,18,1564391515,Solitaire - Card Games Classic,yes,yes,yes,0.00,USD,115850,2026-12-27
+App Store,US,solitaire no ads,19,6840979480,Papercut Solitaire,no,no,yes,0.00,USD,1,2026-12-27
+App Store,US,solitaire no ads,20,1277486668,Solitaire Classic Games,no,yes,no,0.00,USD,47261,2026-12-27
+App Store,US,solitaire no ads,21,6755098198,Solitaire · No Ads,no,no,yes,0.00,USD,56,2026-12-27
+App Store,US,solitaire no ads,22,6760652393,Solitaire Pics: Match & Sort,yes,yes,yes,0.00,USD,3,2026-12-27
+App Store,US,solitaire no ads,23,1454538656,Solitaire by Staple Games,yes,yes,no,0.00,USD,545285,2026-12-27
+App Store,US,solitaire no ads,24,6822353154,Pyramid Solitaire: No Ads,no,no,yes,0.00,USD,1,2026-12-27
+App Store,US,solitaire no ads,25,6464113198,Solitaire Master！,no,yes,no,0.00,USD,34954,2026-12-27
+App Store,US,free solitaire without ads,1,1435578046,No Ads Solitaire,no,no,yes,0.00,USD,11833,2026-12-27
+App Store,US,free solitaire without ads,2,1066752474,Solitaire Ⓞ,yes,yes,no,0.00,USD,450200,2026-12-27
+App Store,US,free solitaire without ads,3,1476370680,Solitaire - Card Solitaire,yes,yes,no,0.00,USD,732418,2026-12-27
+App Store,US,free solitaire without ads,4,1360098321,Solitaire Card Games ·,yes,yes,yes,0.00,USD,406974,2026-12-27
+App Store,US,free solitaire without ads,5,1476181427,Solitaire,no,no,yes,0.00,USD,1117,2026-12-27
+App Store,US,free solitaire without ads,6,1103438575,Microsoft Solitaire Collection,yes,yes,yes,0.00,USD,258901,2026-12-27
+App Store,US,free solitaire without ads,7,1632339696,Solitaire Collection – No Ads!,no,no,yes,0.00,USD,5567,2026-12-27
+App Store,US,free solitaire without ads,8,6737788333,Solitaire-Classic Deluxe Cards,yes,no,yes,0.00,USD,345158,2026-12-27
+App Store,US,free solitaire without ads,9,359917414,Solitaire,yes,yes,yes,0.00,USD,2080730,2026-12-27
+App Store,US,free solitaire without ads,10,1073936461,Solitaire: Cards Games Classic,yes,yes,yes,0.00,USD,254555,2026-12-27
+App Store,US,free solitaire without ads,11,1667538256,Solitaire Verse,yes,yes,no,0.00,USD,70317,2026-12-27
+App Store,US,free solitaire without ads,12,1578681725,Solitaire - The #1 Card Game,yes,yes,yes,0.00,USD,80364,2026-12-27
+App Store,US,free solitaire without ads,13,1277486668,Solitaire Classic Games,no,yes,no,0.00,USD,47261,2026-12-27
+App Store,US,free solitaire without ads,14,364502845,Free Cell Classic,yes,yes,yes,0.00,USD,1960,2026-12-27
+App Store,US,free solitaire without ads,15,6747065291,Classic Solitaire:Brain Games,yes,no,no,0.00,USD,4119,2026-12-27
+App Store,US,free solitaire without ads,16,1411588970,FreeCell Solitaire (Classic),yes,no,yes,0.00,USD,24867,2026-12-27
+App Store,US,free solitaire without ads,17,1151538812,Solitaire ◆,no,yes,yes,0.00,USD,5041,2026-12-27
+App Store,US,free solitaire without ads,18,457535034,FreeCell Solitaire Card Game.,yes,yes,yes,0.00,USD,3425,2026-12-27
+App Store,US,free solitaire without ads,19,6478738305,Vigor Solitaire for Seniors,yes,yes,no,0.00,USD,46502,2026-12-27
+App Store,US,free solitaire without ads,20,6476732051,The Original Solitaire+ Peek,yes,yes,yes,0.00,USD,3859,2026-12-27
+App Store,US,free solitaire without ads,21,516483886,FreeCell Solitaire Classic ◆,yes,yes,yes,0.00,USD,3300,2026-12-27
+App Store,US,free solitaire without ads,22,1249968208,Solitaire∗,no,yes,no,0.00,USD,1601,2026-12-27
+App Store,US,free solitaire without ads,23,1492735850,Solitaire Play - Card Klondike,no,yes,yes,0.00,USD,16517,2026-12-27
+App Store,US,free solitaire without ads,24,1424301610,Solitaire: Classic,yes,yes,yes,0.00,USD,2736,2026-12-27
+App Store,US,free solitaire without ads,25,1140186382,Solitaire ▪,yes,yes,yes,0.00,USD,1777,2026-12-27
+App Store,US,sudoku no ads,1,1624437334,Sudoku No Pop-up Ads,yes,yes,yes,0.00,USD,13125,2026-12-27
+App Store,US,sudoku no ads,2,6502922368,Sudoku - No Ads & Offline,no,no,yes,0.00,USD,1105,2026-12-27
+App Store,US,sudoku no ads,3,6784529870,Sudoku - Quiet,no,no,no,0.00,USD,53,2026-12-27
+App Store,US,sudoku no ads,4,1533935003,Sudoku - No ads,no,no,yes,0.00,USD,4452,2026-12-27
+App Store,US,sudoku no ads,5,329981776,Sudoku ′ No ads,no,no,no,1.99,USD,29509,2026-12-27
+App Store,US,sudoku no ads,6,1193508329,Sudoku.com - Number Games,yes,yes,yes,0.00,USD,1889777,2026-12-27
+App Store,US,sudoku no ads,7,366247306,▻Sudoku - Classic Brain Game,yes,yes,yes,0.00,USD,667730,2026-12-27
+App Store,US,sudoku no ads,8,1442749804,Sudoku - Brain Puzzle Games,yes,yes,yes,0.00,USD,319690,2026-12-27
+App Store,US,sudoku no ads,9,6801787891,Pawdoku: No Ads Dog Puzzle,no,no,yes,0.00,USD,141,2026-12-27
+App Store,US,sudoku no ads,10,1561193287,Sudoku by Staple Games,yes,yes,no,0.00,USD,105401,2026-12-27
+App Store,US,sudoku no ads,11,1492978794,Sudoku Puzzle - Brain Games,yes,yes,yes,0.00,USD,95335,2026-12-27
+App Store,US,sudoku no ads,12,1522685808,Sudoku ∙ Classic Sudoku Games,no,yes,yes,0.00,USD,24992,2026-12-27
+App Store,US,sudoku no ads,13,1505735640,Killer Sudoku by Sudoku.com,yes,yes,yes,0.00,USD,219644,2026-12-27
+App Store,US,sudoku no ads,14,1624333551,Sudoku - No Ads Puzzle Games.,no,no,yes,0.00,USD,490,2026-12-27
+App Store,US,sudoku no ads,15,408188960,Sudoku ′,no,yes,yes,0.00,USD,38915,2026-12-27
+App Store,US,sudoku no ads,16,1242854141,Sudoku - Classic Sudoku Games,yes,yes,no,0.00,USD,20780,2026-12-27
+App Store,US,sudoku no ads,17,418044512,⋆Sudoku,yes,yes,yes,0.00,USD,161247,2026-12-27
+App Store,US,sudoku no ads,18,1407780576,Sudoku ▦,yes,yes,no,0.00,USD,104259,2026-12-27
+App Store,US,sudoku no ads,19,6793156691,Sudoku · No Ads · Brain Puzzle,no,no,yes,0.00,USD,1,2026-12-27
+App Store,US,sudoku no ads,20,6797374366,CapySudoku: No Ads Puzzle,no,no,yes,0.00,USD,16,2026-12-27
+App Store,US,sudoku no ads,21,6817510508,Bare Sudoku: No Ads,no,no,yes,0.00,USD,117,2026-12-27
+App Store,US,sudoku no ads,22,6468650387,Sudoku Master®: Number Puzzle,yes,yes,yes,0.00,USD,18023,2026-12-27
+App Store,US,sudoku no ads,23,6798293767,Sudoku | No ads,no,no,no,0.99,USD,1,2026-12-27
+App Store,US,sudoku no ads,24,6740772715,Sudoku Custom - No Ads,no,no,yes,0.00,USD,64,2026-12-27
+App Store,US,mahjong solitaire no ads,1,6760566383,Mahjong - No Forced Ads,yes,yes,yes,0.00,USD,4253,2026-12-27
+App Store,US,mahjong solitaire no ads,2,6478847787,Vigor Mahjong,yes,yes,no,0.00,USD,318260,2026-12-27
+App Store,US,mahjong solitaire no ads,3,1444813385,Mahjong Solitaire•,yes,yes,yes,0.00,USD,268679,2026-12-27
+App Store,US,mahjong solitaire no ads,4,490142440,Mahjong Delight,yes,yes,yes,0.00,USD,152306,2026-12-27
+App Store,US,mahjong solitaire no ads,5,6468921495,Vita Mahjong,yes,yes,yes,0.00,USD,1897055,2026-12-27
+App Store,US,mahjong solitaire no ads,6,6747492600,Mahjong Blast,yes,yes,yes,0.00,USD,740215,2026-12-27
+App Store,US,mahjong solitaire no ads,7,1565374299,Mahjong Club - Solitaire Game,no,yes,yes,0.00,USD,210587,2026-12-27
+App Store,US,mahjong solitaire no ads,8,1329803869,Mahjong: Matching Games,yes,yes,yes,0.00,USD,72862,2026-12-27
+App Store,US,mahjong solitaire no ads,9,6479984405,Mahjong Solitaire: Match Game,no,yes,yes,0.00,USD,166919,2026-12-27
+App Store,US,mahjong solitaire no ads,10,1288458862,Mahjong Solitaire: Classic,yes,yes,yes,0.00,USD,48979,2026-12-27
+App Store,US,mahjong solitaire no ads,11,347878114,Mahjong!!,no,no,yes,0.00,USD,343635,2026-12-27
+App Store,US,mahjong solitaire no ads,12,1066752474,Solitaire Ⓞ,yes,yes,no,0.00,USD,450200,2026-12-27
+App Store,US,mahjong solitaire no ads,13,6449729010,Mahjong Solitaire - Zen Match,yes,yes,yes,0.00,USD,89662,2026-12-27
+App Store,US,mahjong solitaire no ads,14,6812964598,Mahjong: No Ads!,no,no,yes,0.00,USD,587,2026-12-27
+App Store,US,mahjong solitaire no ads,15,1551538909,Mahjong Titan+,no,no,no,,,22876,2026-12-27
+App Store,US,mahjong solitaire no ads,16,477091717,1001 Ultimate Mahjong ™,no,yes,yes,0.00,USD,15946,2026-12-27
+App Store,US,mahjong solitaire no ads,17,1564391515,Solitaire - Card Games Classic,yes,yes,yes,0.00,USD,115850,2026-12-27
+App Store,US,mahjong solitaire no ads,18,1070255846,Mahjöng,no,no,yes,0.00,USD,68881,2026-12-27
+App Store,US,mahjong solitaire no ads,19,375149734,Mahjong Titan,yes,yes,yes,0.00,USD,24189,2026-12-27
+App Store,US,mahjong solitaire no ads,20,6758609907,Sola Mahjong: Match Tiles Game,yes,yes,no,0.00,USD,14653,2026-12-27
+App Store,US,mahjong solitaire no ads,21,6504851426,Mahjong Solitaire Card Games,yes,yes,yes,0.00,USD,131560,2026-12-27
+App Store,US,mahjong solitaire no ads,22,6503700976,Arcadia Mahjong,yes,yes,no,0.00,USD,142685,2026-12-27
+App Store,US,mahjong solitaire no ads,23,1191435163,Solitaire.com: Classic Cards,yes,yes,no,0.00,USD,907652,2026-12-27
+App Store,US,mahjong solitaire no ads,24,6739490118,Mahjong Match：Classic Tiles！,yes,yes,no,0.00,USD,26205,2026-12-27
+App Store,US,mahjong solitaire no ads,25,1485199427,Mahjong Classic: Solitaire,no,yes,no,0.00,USD,2074,2026-12-27
+App Store,US,word search no ads,1,6751156230,"Word Search - No Ads, No Wifi",no,no,yes,0.00,USD,1036,2026-12-27
+App Store,US,word search no ads,2,1533569824,Word Search - Fun Word Puzzle,yes,yes,no,0.00,USD,123601,2026-12-27
+App Store,US,word search no ads,3,1581677528,WordsSoup - Word Search Puzzle,yes,yes,yes,0.00,USD,24226,2026-12-27
+App Store,US,word search no ads,4,1572293845,Word Search + Infinite Puzzles,no,no,yes,0.00,USD,1584,2026-12-27
+App Store,US,word search no ads,5,1357802596,Word Search ·,yes,yes,yes,0.00,USD,172637,2026-12-27
+App Store,US,word search no ads,6,1123930673,Word Search Pro‧,no,yes,yes,0.00,USD,39083,2026-12-27
+App Store,US,word search no ads,7,1602508478,Word Search Explorer®,yes,yes,yes,0.00,USD,882763,2026-12-27
+App Store,US,word search no ads,8,1420294918,Wordscapes Search - Word Game,yes,yes,yes,0.00,USD,193838,2026-12-27
+App Store,US,word search no ads,9,1023782170,Infinite Word Search Puzzles,yes,yes,yes,0.00,USD,116453,2026-12-27
+App Store,US,word search no ads,10,1036709031,Word Search Daily,yes,yes,no,0.00,USD,1,2026-12-27
+App Store,US,word search no ads,11,1461131874,Stress Free Word Search,yes,yes,no,0.00,USD,1371,2026-12-27
+App Store,US,word search no ads,12,6769814765,Word Puzzle: No Ads,no,no,yes,0.00,USD,56,2026-12-27
+App Store,US,word search no ads,13,1226926872,Word Connect ¤,yes,yes,yes,0.00,USD,1476517,2026-12-27
+App Store,US,word search no ads,14,609067187,Word Search Puzzles,yes,yes,no,0.00,USD,3222,2026-12-27
+App Store,US,word search no ads,15,306245714,Word Search Unlimited Free,no,no,no,0.00,USD,2758,2026-12-27
+App Store,US,word search no ads,16,6801154952,Word Search: The Lost Lexicon,yes,yes,yes,0.00,USD,2,2026-12-27
+App Store,US,word search no ads,17,6800084079,Needle: Word Search,no,no,yes,0.00,USD,3,2026-12-27
+App Store,US,word search no ads,18,1357352041,Word Hunt ·,yes,yes,yes,0.00,USD,66667,2026-12-27
+App Store,US,word search no ads,19,543054341,Word Search Colorful,yes,yes,yes,0.00,USD,9615,2026-12-27
+App Store,US,word search no ads,20,6801467281,Word Search Passport,yes,yes,yes,0.00,USD,64,2026-12-27
+App Store,US,word search no ads,21,6843500156,Word Search – No Ads!,no,no,yes,0.00,USD,2,2026-12-27
+App Store,US,word search no ads,22,1660171117,Zen Word® - Relax Puzzle Game,yes,yes,yes,0.00,USD,503190,2026-12-27
+App Store,US,word search no ads,23,1472059843,Word Search Classic Ultimate,yes,yes,no,0.00,USD,20310,2026-12-27
+App Store,US,word search no ads,24,1513129141,Word Search 2 - Hidden Words,no,yes,yes,0.00,USD,15911,2026-12-27
+App Store,US,word search no ads,25,6756492651,Word Search Vortoserc,no,no,yes,0.00,USD,12,2026-12-27
+App Store,US,crossword no ads,1,957848865,Crossword Puzzle Redstone,yes,yes,yes,0.00,USD,117079,2026-12-27
+App Store,US,crossword no ads,2,1521339753,Classic Crossword Puzzles,no,yes,yes,0.00,USD,9427,2026-12-27
+App Store,US,crossword no ads,3,1530129670,Omni Crosswords,no,no,no,0.00,USD,238,2026-12-27
+App Store,US,crossword no ads,4,576525179,Crossword,yes,no,yes,0.00,USD,5545,2026-12-27
+App Store,US,crossword no ads,5,6835027793,Crossy,no,no,no,0.00,USD,0,2026-12-27
+App Store,US,crossword no ads,6,1197354394,Daily Themed Crossword Puzzles,yes,yes,yes,0.00,USD,151423,2026-12-27
+App Store,US,crossword no ads,7,859866568,Crossword - by puzzling.com,yes,yes,yes,0.00,USD,43602,2026-12-27
+App Store,US,crossword no ads,8,727364962,Crossword Jewels™,yes,yes,no,0.00,USD,5428,2026-12-27
+App Store,US,crossword no ads,9,1308181322,Puzzle Page - Daily Games!,yes,yes,yes,0.00,USD,73906,2026-12-27
+App Store,US,crossword no ads,10,1552720930,Crossword Puzzle Universe,yes,yes,yes,0.00,USD,10445,2026-12-27
+App Store,US,crossword no ads,11,1471967529,Word Search - Crossword Game,yes,yes,yes,0.00,USD,419834,2026-12-27
+App Store,US,crossword no ads,12,1123930673,Word Search Pro‧,no,yes,yes,0.00,USD,39083,2026-12-27
+App Store,US,crossword no ads,13,6739069151,Crossword Go!,yes,yes,yes,0.00,USD,93081,2026-12-27
+App Store,US,crossword no ads,14,6804591588,BreakTime: Word Play,no,no,no,0.00,USD,0,2026-12-27
+App Store,US,crossword no ads,15,6837564181,Crossword Faceoff,no,no,no,0.00,USD,0,2026-12-27
+App Store,US,crossword no ads,16,6836344176,Word Search: Daily Word Game,yes,yes,yes,0.00,USD,5,2026-12-27
+App Store,US,crossword no ads,17,1330947092,Crossword+,no,no,yes,0.00,USD,11959,2026-12-27
+App Store,US,crossword no ads,18,1269540854,Crossword Jam: Wordjam Search,yes,yes,yes,0.00,USD,521538,2026-12-27
+App Store,US,crossword no ads,19,1447483685,English Crosswords Puzzle Game,yes,yes,yes,0.00,USD,777,2026-12-27
+App Store,US,crossword no ads,20,1092689152,CodyCross: Crossword Puzzles,yes,yes,yes,0.00,USD,285209,2026-12-27
+App Store,US,crossword no ads,21,6741474981,Crossword Challenge,yes,yes,yes,0.00,USD,19945,2026-12-27
+App Store,US,crossword no ads,22,655645841,Penny Dell Daily Crossword,yes,no,yes,0.00,USD,8915,2026-12-27
+App Store,US,crossword no ads,23,1633021483,Crossword - Word Hike,yes,yes,yes,0.00,USD,69907,2026-12-27
+App Store,US,crossword no ads,24,6759012760,Word Puzzle: Wheel Crossword,yes,yes,no,0.00,USD,1,2026-12-27
+App Store,US,crossword no ads,25,6788818100,Joinery: Daily Crosswords,no,no,no,0.00,USD,0,2026-12-27
+App Store,US,jigsaw puzzle no ads,1,6762405588,Jigsaw Puzzles: No Ads,no,no,yes,0.00,USD,165,2026-12-27
+App Store,US,jigsaw puzzle no ads,2,804982722,Jigsaw Bug: HD Puzzle Game,yes,no,yes,0.00,USD,25240,2026-12-27
+App Store,US,jigsaw puzzle no ads,3,1589762792,Jigsawscapes® - Jigsaw Puzzles,yes,yes,yes,0.00,USD,443628,2026-12-27
+App Store,US,jigsaw puzzle no ads,4,495583717,Jigsaw Puzzle: Daily Puzzles,yes,yes,yes,0.00,USD,402297,2026-12-27
+App Store,US,jigsaw puzzle no ads,5,796882776,Jigsaw Puzzles Epic,yes,yes,yes,0.00,USD,49368,2026-12-27
+App Store,US,jigsaw puzzle no ads,6,642831690,Jigsaw Puzzles for Adults HD,yes,yes,yes,0.00,USD,842156,2026-12-27
+App Store,US,jigsaw puzzle no ads,7,6445890717,Jigsaw Puzzles Explorer,yes,yes,no,0.00,USD,56789,2026-12-27
+App Store,US,jigsaw puzzle no ads,8,1324604053,Jigsaw Puzzles - Puzzle Games,yes,yes,yes,0.00,USD,1121422,2026-12-27
+App Store,US,jigsaw puzzle no ads,9,6754964161,Classic Jigsaw - HD Puzzle,yes,yes,yes,0.00,USD,6105,2026-12-27
+App Store,US,jigsaw puzzle no ads,10,439873467,Magic Jigsaw Puzzles - Games,yes,yes,yes,0.00,USD,388713,2026-12-27
+App Store,US,jigsaw puzzle no ads,11,6451403685,Vita Jigsaw for Seniors,yes,yes,no,0.00,USD,146055,2026-12-27
+App Store,US,jigsaw puzzle no ads,12,6749558340,Jigsaw Puzzles & Story,yes,yes,yes,0.00,USD,14328,2026-12-27
+App Store,US,jigsaw puzzle no ads,13,6754900673,Jigsawcard Solitaire Puzzle,yes,yes,no,0.00,USD,271486,2026-12-27
+App Store,US,jigsaw puzzle no ads,14,1113263978,Jigsaw Puzzle Ultimate,no,no,no,0.00,USD,29063,2026-12-27
+App Store,US,jigsaw puzzle no ads,15,6739035759,Jigsawgram: Jigsaw Puzzles,yes,yes,yes,0.00,USD,13337,2026-12-27
+App Store,US,jigsaw puzzle no ads,16,6755670637,Jigsort®: Solitaire,yes,yes,no,0.00,USD,9540,2026-12-27
+App Store,US,jigsaw puzzle no ads,17,6479604972,Jigsaw Master - Jigsaw Puzzles,yes,yes,yes,0.00,USD,10668,2026-12-27
+App Store,US,jigsaw puzzle no ads,18,1519174001,Art Puzzle - Jigsaw Games,yes,yes,yes,0.00,USD,294446,2026-12-27
+App Store,US,jigsaw puzzle no ads,19,1510189987,Puzzle Games: Jigsaw Puzzles,yes,yes,yes,0.00,USD,74981,2026-12-27
+App Store,US,jigsaw puzzle no ads,20,6767091927,Jigsaw Drop: Solitaire Puzzle,yes,yes,no,0.00,USD,119221,2026-12-27
+App Store,US,jigsaw puzzle no ads,21,898285634,Stress Free Jigsaw Puzzles,yes,yes,no,0.00,USD,38588,2026-12-27
+App Store,US,jigsaw puzzle no ads,22,6776189843,Pure Jigsaw Puzzles,yes,yes,no,0.00,USD,750,2026-12-27
+App Store,US,jigsaw puzzle no ads,23,6757166587,MasterPiece: Art Jigsaw Puzzle,no,no,yes,0.00,USD,23,2026-12-27
+App Store,US,jigsaw puzzle no ads,24,6754307505,Classic Jigsaw - Puzzle Games,yes,yes,yes,0.00,USD,8075,2026-12-27
+App Store,US,games for seniors no ads,1,6747492600,Mahjong Blast,yes,yes,yes,0.00,USD,740215,2026-12-27
+App Store,US,games for seniors no ads,2,1664162753,Solitaire for Seniors Game,yes,yes,yes,0.00,USD,127053,2026-12-27
+App Store,US,games for seniors no ads,3,6478847787,Vigor Mahjong,yes,yes,no,0.00,USD,318260,2026-12-27
+App Store,US,games for seniors no ads,4,6807637561,Offline Games - No Ads,no,no,no,0.00,USD,8,2026-12-27
+App Store,US,games for seniors no ads,5,6451403685,Vita Jigsaw for Seniors,yes,yes,no,0.00,USD,146055,2026-12-27
+App Store,US,games for seniors no ads,6,1660171117,Zen Word® - Relax Puzzle Game,yes,yes,yes,0.00,USD,503190,2026-12-27
+App Store,US,games for seniors no ads,7,6451130237,Vita Word Search for Seniors,yes,yes,yes,0.00,USD,48963,2026-12-27
+App Store,US,games for seniors no ads,8,6446669987,Vita Solitaire for Seniors,yes,yes,yes,0.00,USD,472449,2026-12-27
+App Store,US,games for seniors no ads,9,6449570140,Vita Spider for Seniors,yes,yes,yes,0.00,USD,133904,2026-12-27
+App Store,US,games for seniors no ads,10,1482155847,Royal Match,no,no,yes,0.00,USD,3928458,2026-12-27
+App Store,US,games for seniors no ads,11,6760566383,Mahjong - No Forced Ads,yes,yes,yes,0.00,USD,4253,2026-12-27
+App Store,US,games for seniors no ads,12,1542930270,Word Spells: Game for Seniors,yes,yes,yes,0.00,USD,33567,2026-12-27
+App Store,US,games for seniors no ads,13,6783815362,Word Tiles - Relaxing Puzzle,yes,yes,yes,0.00,USD,149638,2026-12-27
+App Store,US,games for seniors no ads,14,1523148570,Brain Games : Logic Puzzles,yes,yes,no,0.00,USD,18965,2026-12-27
+App Store,US,games for seniors no ads,15,6479585058,Spades For Seniors: Card Game,yes,yes,no,0.00,USD,1158,2026-12-27
+App Store,US,games for seniors no ads,16,1196764367,Words With Friends Word Game,yes,yes,yes,0.00,USD,755242,2026-12-27
+App Store,US,games for seniors no ads,17,6473152241,Goods 3D Sorting: Match Games,yes,yes,yes,0.00,USD,87721,2026-12-27
+App Store,US,games for seniors no ads,18,1360098321,Solitaire Card Games ·,yes,yes,yes,0.00,USD,406974,2026-12-27
+App Store,US,games for seniors no ads,19,1191435163,Solitaire.com: Classic Cards,yes,yes,no,0.00,USD,907652,2026-12-27
+App Store,US,games for seniors no ads,20,903185352,Big Time Games,no,yes,no,0.00,USD,6215,2026-12-27
+App Store,US,games for seniors no ads,21,6478738305,Vigor Solitaire for Seniors,yes,yes,no,0.00,USD,46502,2026-12-27
+App Store,US,games for seniors no ads,22,887025430,Brain Puzzle Games for Adults,no,yes,yes,0.00,USD,17681,2026-12-27
+App Store,US,games for seniors no ads,23,1451683705,Sudoku Extreme No Ads Offline,no,no,yes,0.00,USD,828,2026-12-27
+App Store,US,word game no ads offline,1,1660171117,Zen Word® - Relax Puzzle Game,yes,yes,yes,0.00,USD,503190,2026-12-27
+App Store,US,word game no ads offline,2,1293658302,WordWhizzle Pop - word search,no,yes,yes,0.00,USD,21040,2026-12-27
+App Store,US,word game no ads offline,3,1153883316,Word Cookies!®,yes,yes,yes,0.00,USD,207604,2026-12-27
+App Store,US,word game no ads offline,4,600674056,Pictoword: Fun Word Quiz Games,yes,yes,yes,0.00,USD,92468,2026-12-27
+App Store,US,word game no ads offline,5,1123930673,Word Search Pro‧,no,yes,yes,0.00,USD,39083,2026-12-27
+App Store,US,word game no ads offline,6,6783815362,Word Tiles - Relaxing Puzzle,yes,yes,yes,0.00,USD,149638,2026-12-27
+App Store,US,word game no ads offline,7,1533569824,Word Search - Fun Word Puzzle,yes,yes,no,0.00,USD,123601,2026-12-27
+App Store,US,word game no ads offline,8,1226926872,Word Connect ¤,yes,yes,yes,0.00,USD,1476517,2026-12-27
+App Store,US,word game no ads offline,9,6751156230,"Word Search - No Ads, No Wifi",no,no,yes,0.00,USD,1036,2026-12-27
+App Store,US,word game no ads offline,10,670587290,Classic Words (solo word game),yes,yes,no,0.00,USD,126042,2026-12-27
+App Store,US,word game no ads offline,11,1357802596,Word Search ·,yes,yes,yes,0.00,USD,172637,2026-12-27
+App Store,US,word game no ads offline,12,1438250448,Words Story,yes,yes,yes,0.00,USD,195659,2026-12-27
+App Store,US,word game no ads offline,13,1542930270,Word Spells: Game for Seniors,yes,yes,yes,0.00,USD,33567,2026-12-27
+App Store,US,word game no ads offline,14,979597990,Word Master - Classic,yes,yes,no,0.00,USD,19156,2026-12-27
+App Store,US,word game no ads offline,15,1299956969,Word Collect: Word Search Game,yes,yes,yes,0.00,USD,584033,2026-12-27
+App Store,US,word game no ads offline,16,1467451327,Word Pearls: Word Games,yes,yes,yes,0.00,USD,38304,2026-12-27
+App Store,US,word game no ads offline,17,1483222663,Words of Wonders: Search,yes,yes,yes,0.00,USD,105732,2026-12-27
+App Store,US,word game no ads offline,18,1507173665,Text Express: Word Adventure,yes,yes,yes,0.00,USD,6234,2026-12-27
+App Store,US,word game no ads offline,19,6753799160,Word Solitaire Now!,yes,yes,yes,0.00,USD,31290,2026-12-27
+App Store,US,word game no ads offline,20,1641155025,"Word Puzzle: No Ads, No Wifi!",no,no,yes,0.00,USD,5791,2026-12-27
+App Store,US,word game no ads offline,21,1269460400,Word Connect - Word Games,yes,yes,yes,0.00,USD,16907,2026-12-27
+App Store,US,word game no ads offline,22,6476164708,Connect Words - Puzzle Game,no,yes,no,0.00,USD,52859,2026-12-27
+App Store,US,word game no ads offline,23,1351459613,Word Cross: Search Word Games,no,yes,yes,0.00,USD,4660,2026-12-27
+App Store,US,word game no ads offline,24,1375993101,Hangman - Guess the Word Game,yes,yes,yes,0.00,USD,17166,2026-12-27
+App Store,US,spider solitaire no ads,1,6813564441,Spider Solitaire • No Ads,no,no,yes,0.00,USD,13,2026-12-27
+App Store,US,spider solitaire no ads,2,395979574,Spider Solitaire: Card Game,yes,yes,yes,0.00,USD,876171,2026-12-27
+App Store,US,spider solitaire no ads,3,1021946968,Spider Solitaire ・2026,yes,yes,yes,0.00,USD,71411,2026-12-27
+App Store,US,spider solitaire no ads,4,487025819,⋆Spider Solitaire: Card Games,yes,yes,yes,0.00,USD,283524,2026-12-27
+App Store,US,spider solitaire no ads,5,500962489,Spider ▻ Solitaire,yes,yes,no,0.00,USD,229534,2026-12-27
+App Store,US,spider solitaire no ads,6,1632339696,Solitaire Collection – No Ads!,no,no,yes,0.00,USD,5567,2026-12-27
+App Store,US,spider solitaire no ads,7,1447178516,Spider Solitaire Card Games ·,yes,yes,yes,0.00,USD,40741,2026-12-27
+App Store,US,spider solitaire no ads,8,1488238124,Spider Solitaire,no,no,yes,0.00,USD,460,2026-12-27
+App Store,US,spider solitaire no ads,9,1584596271,Classic Spider Solitaire Mania,yes,yes,no,0.00,USD,71057,2026-12-27
+App Store,US,spider solitaire no ads,10,1508356462,.Spider Solitaire!,yes,yes,no,0.00,USD,101171,2026-12-27
+App Store,US,spider solitaire no ads,11,1435578046,No Ads Solitaire,no,no,yes,0.00,USD,11833,2026-12-27
+App Store,US,spider solitaire no ads,12,1066752474,Solitaire Ⓞ,yes,yes,no,0.00,USD,450200,2026-12-27
+App Store,US,spider solitaire no ads,13,1619320898,Spider Solitaire – Card Games,yes,yes,yes,0.00,USD,40343,2026-12-27
+App Store,US,spider solitaire no ads,14,1103438575,Microsoft Solitaire Collection,yes,yes,yes,0.00,USD,258901,2026-12-27
+App Store,US,spider solitaire no ads,15,6449570140,Vita Spider for Seniors,yes,yes,yes,0.00,USD,133904,2026-12-27
+App Store,US,spider solitaire no ads,16,391855805,Spider Solitaire MobilityWare,no,no,no,4.99,USD,40769,2026-12-27
+App Store,US,spider solitaire no ads,17,6444312211,Spider Solitaire #1 Card Game,yes,yes,yes,0.00,USD,62174,2026-12-27
+App Store,US,spider solitaire no ads,18,950268624,Spider Solitaire ‏,yes,yes,no,0.00,USD,6590,2026-12-27
+App Store,US,spider solitaire no ads,19,1526615135,Spider – Classic Card Game,yes,yes,no,0.00,USD,472,2026-12-27
+App Store,US,spider solitaire no ads,20,1636236989,Spider Solitaire (Classic),no,yes,yes,0.00,USD,13588,2026-12-27
+App Store,US,spider solitaire no ads,21,284791396,Solitaire by MobilityWare,no,no,no,4.99,USD,139457,2026-12-27
+App Store,US,spider solitaire no ads,22,1476370680,Solitaire - Card Solitaire,yes,yes,no,0.00,USD,732418,2026-12-27
+App Store,US,spider solitaire no ads,23,1483313778,Spider Solitaire * Card Game,yes,yes,yes,0.00,USD,10999,2026-12-27
+App Store,US,spider solitaire no ads,24,1564143097,Spider Solitaire Deluxe® 2,yes,yes,yes,0.00,USD,17238,2026-12-27
+App Store,US,spider solitaire no ads,25,6756004390,Spider Solitaire - Retro Card,yes,yes,no,0.00,USD,4582,2026-12-27
+App Store,US,freecell no ads,1,6818786544,FreeCell: No Ads,no,no,yes,0.00,USD,30,2026-12-27
+App Store,US,freecell no ads,2,1645268425,FreeCell Ad-Free,no,no,yes,0.00,USD,48,2026-12-27
+App Store,US,freecell no ads,3,1501715495,Freecell - No Ads,no,no,no,0.00,USD,13,2026-12-27
+App Store,US,freecell no ads,4,301987699,FreeCell: Card Game,yes,yes,yes,0.00,USD,531342,2026-12-27
+App Store,US,freecell no ads,5,504368649,⋆FreeCell,yes,yes,yes,0.00,USD,134576,2026-12-27
+App Store,US,freecell no ads,6,1488397878,FreeCell Solitaire,no,no,yes,0.00,USD,482,2026-12-27
+App Store,US,freecell no ads,7,1632339696,Solitaire Collection – No Ads!,no,no,yes,0.00,USD,5567,2026-12-27
+App Store,US,freecell no ads,8,1047661985,FreeCell Solitaire ∙ Card Game,yes,yes,yes,0.00,USD,21321,2026-12-27
+App Store,US,freecell no ads,9,1506267119,FreeCell (Classic Card Game),yes,yes,no,0.00,USD,17699,2026-12-27
+App Store,US,freecell no ads,10,284862767,FreeCell,no,no,no,4.99,USD,22831,2026-12-27
+App Store,US,freecell no ads,11,6807637561,Offline Games - No Ads,no,no,no,0.00,USD,8,2026-12-27
+App Store,US,freecell no ads,12,6764465274,FreeCell Unlocked,no,no,yes,0.00,USD,5,2026-12-27
+App Store,US,freecell no ads,13,364502845,Free Cell Classic,yes,yes,yes,0.00,USD,1960,2026-12-27
+App Store,US,freecell no ads,14,500964912,FreeCell ▻ Solitaire,yes,yes,no,0.00,USD,76245,2026-12-27
+App Store,US,freecell no ads,15,6785593786,Just: Freecell,no,no,no,0.99,USD,2,2026-12-27
+App Store,US,freecell no ads,16,516483886,FreeCell Solitaire Classic ◆,yes,yes,yes,0.00,USD,3300,2026-12-27
+App Store,US,freecell no ads,17,1191435163,Solitaire.com: Classic Cards,yes,yes,no,0.00,USD,907652,2026-12-27
+App Store,US,freecell no ads,18,1411588970,FreeCell Solitaire (Classic),yes,no,yes,0.00,USD,24867,2026-12-27
+App Store,US,freecell no ads,19,464658535,FreeCell Classic :),yes,yes,yes,0.00,USD,3498,2026-12-27
+App Store,US,freecell no ads,20,6819486825,FreeCell Solitaire by Upstory,no,no,no,0.00,USD,0,2026-12-27
+App Store,US,freecell no ads,21,6808043402,Solitaire: No Ads Card Games,no,no,no,0.00,USD,270,2026-12-27
+App Store,US,freecell no ads,22,457535034,FreeCell Solitaire Card Game.,yes,yes,yes,0.00,USD,3425,2026-12-27
+App Store,US,freecell no ads,23,1272040721,FreeCell Solitaire Classic.,yes,yes,yes,0.00,USD,11094,2026-12-27
+App Store,US,freecell no ads,24,1073936461,Solitaire: Cards Games Classic,yes,yes,yes,0.00,USD,254555,2026-12-27
+App Store,US,bingo no ads offline,1,778295559,Bingo!!,no,no,yes,0.00,USD,59154,2026-12-27
+App Store,US,bingo no ads offline,2,1402297528,Abradoodle: Live bingo games!,yes,yes,yes,0.00,USD,23773,2026-12-27
+App Store,US,bingo no ads offline,3,529996768,Bingo Blitz™ - BINGO Games,yes,yes,yes,0.00,USD,619163,2026-12-27
+App Store,US,bingo no ads offline,4,1366158922,Bingo Lucky - Live Bingo Games,yes,yes,yes,0.00,USD,24139,2026-12-27
+App Store,US,bingo no ads offline,5,763809737,Absolute Bingo! Play Fun Games,yes,yes,yes,0.00,USD,52416,2026-12-27
+App Store,US,bingo no ads offline,6,694653121,Alisa Bingo - Live Games,no,no,yes,0.00,USD,2343,2026-12-27
+App Store,US,bingo no ads offline,7,1193183171,Bingo Drive: Live Clash Tour,no,yes,yes,0.00,USD,19725,2026-12-27
+App Store,US,bingo no ads offline,8,6743370882,Bingo Classic - Bingo Games,yes,yes,yes,0.00,USD,7736,2026-12-27
+App Store,US,bingo no ads offline,9,546871573,Bingo!™,yes,yes,yes,0.00,USD,7537,2026-12-27
+App Store,US,bingo no ads offline,10,762493782,Super Bingo HD™ - Bingo Live,no,no,yes,0.00,USD,2357,2026-12-27
+App Store,US,bingo no ads offline,11,1581521241,Bingo Lucky: Happy Bingo Games,no,yes,yes,0.00,USD,1752,2026-12-27
+App Store,US,bingo no ads offline,12,1615747852,Live Party Bingo -Casino Bingo,yes,yes,yes,0.00,USD,13144,2026-12-27
+App Store,US,bingo no ads offline,13,1179108009,Bingo Story Live Bingo Games,yes,yes,yes,0.00,USD,16801,2026-12-27
+App Store,US,bingo no ads offline,14,1538265800,Jackpot Bingo: Bingo Games,no,yes,yes,0.00,USD,1166,2026-12-27
+App Store,US,bingo no ads offline,15,1562265193,Bingo Aloha-Vegas Bingo Games,yes,yes,yes,0.00,USD,60790,2026-12-27
+App Store,US,bingo no ads offline,16,1119076708,Bingo Holiday - BINGO Games,yes,yes,yes,0.00,USD,22639,2026-12-27
+App Store,US,bingo no ads offline,17,1542926387,Bingo Wild - Bingo Games,yes,yes,yes,0.00,USD,33561,2026-12-27
+App Store,US,bingo no ads offline,18,6737223902,Bingo Legend : Win Real Cash,yes,yes,no,0.00,USD,22244,2026-12-27
+App Store,US,bingo no ads offline,19,6615077767,Bingo Voyage: Live Bingo Games,no,no,yes,0.00,USD,74431,2026-12-27
+App Store,US,bingo no ads offline,20,915469477,Bingo Showdown - Live Games,no,no,yes,0.00,USD,86500,2026-12-27
+App Store,US,bingo no ads offline,21,6746847085,Custom Bingo | No signup,no,no,yes,0.00,USD,22,2026-12-27
+App Store,US,bingo no ads offline,22,1059456702,BINGO Superstars™ – Bingo Live,no,no,yes,0.00,USD,3504,2026-12-27
+App Store,US,bingo no ads offline,23,6752648562,Bingo Toys,yes,yes,yes,0.00,USD,25721,2026-12-27
+App Store,US,bingo no ads offline,24,1464235676,Blackout Bingo - Win Real Cash,yes,yes,no,0.00,USD,95426,2026-12-27

@@ -1,0 +1,38 @@
+{
+  "title": "Do searches for games without ads return games without ads? 903 results from Google Play (US, Germany) and the App Store (US)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-27",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "description": "<p>What the stores return for searches such as “solitaire no ads”: 903 results of 33 searches on 27 December 2026, on Google Play in the US (12 searches) and Germany (9) and on the App Store in the US (12). Each row has the position in the results, the app, whether its store page says it contains ads, whether it sells in-app purchases, and its price. Counting each app once per store and country, 241 of 315 apps (77 %) in the US Google Play results, 180 of 235 (77 %) in the German ones and 159 of 247 (64 %) in the App Store results are marked as containing ads, although every search asked for games without them. The mark comes from the developer. The data behind three articles on zhukovskyi.space.</p>",
+  "keywords": [
+    "mobile games",
+    "advertising",
+    "Google Play",
+    "App Store",
+    "app store search",
+    "contains ads",
+    "puzzle games",
+    "older adults",
+    "in-app purchases"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/blog/phone-games-without-ads-for-older-parents/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/andronaft/dredev-open-data/tree/main/no-ads-game-search",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}

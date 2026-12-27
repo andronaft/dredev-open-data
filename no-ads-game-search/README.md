@@ -60,13 +60,17 @@ It is the data behind three articles:
 
 Open an issue with the app and a link to its store page, or write to mobile.support@zhukovskyi.space.
 
+## Copies
+
+[Zenodo (DOI)](https://doi.org/10.5281/zenodo.25680525), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/no-ads-game-search), [Hugging Face](https://huggingface.co/datasets/dredeveloper/no-ads-game-search)
+
 ## Version
 
 1.0.0, 2026-12-27.
 
 ## How to cite
 
-> Zhukovskyi, A. (2026). Do searches for games without ads return games without ads? 903 results from Google Play (US, Germany) and the App Store (US) (Version 1.0.0) [Data set]. Dre Dev. https://github.com/andronaft/dredev-open-data/tree/main/no-ads-game-search
+> Zhukovskyi, A. (2026). Do searches for games without ads return games without ads? 903 results from Google Play (US, Germany) and the App Store (US) (Version 1.0.0) [Data set]. Dre Dev. https://doi.org/10.5281/zenodo.25680525
 
 ## Licence
 

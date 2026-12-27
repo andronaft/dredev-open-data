@@ -72,13 +72,17 @@ It is the data behind [How to play Durak](https://zhukovskyi.space/blog/how-to-p
 
 Open an issue with the row and what looks wrong, or write to mobile.support@zhukovskyi.space.
 
+## Copies
+
+[Zenodo (DOI)](https://doi.org/10.5281/zenodo.25680531), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/durak-odds), [Hugging Face](https://huggingface.co/datasets/dredeveloper/durak-odds)
+
 ## Version
 
 1.0.0, 2026-12-27.
 
 ## How to cite
 
-> Zhukovskyi, A. (2026). Durak odds: who becomes the fool in two million simulated games (Version 1.0.0) [Data set]. Dre Dev. https://github.com/andronaft/dredev-open-data/tree/main/durak-odds
+> Zhukovskyi, A. (2026). Durak odds: who becomes the fool in two million simulated games (Version 1.0.0) [Data set]. Dre Dev. https://doi.org/10.5281/zenodo.25680531
 
 ## Licence
 

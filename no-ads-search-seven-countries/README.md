@@ -17,7 +17,7 @@ The first result is the exception: 52 of 54 are marked in the plain search, 37 o
 
 It is the data behind [Does adding “no ads” to a Google Play search help?](https://zhukovskyi.space/blog/does-searching-no-ads-work-on-google-play/)
 ([Ukrainian version](https://zhukovskyi.space/blog/chy-dopomahaie-poshuk-bez-reklamy/)). A smaller, earlier set with the App Store
-and prices is in [`no-ads-game-search`](../no-ads-game-search/).
+and prices is in [`no-ads-game-search`](https://github.com/andronaft/dredev-open-data/tree/main/no-ads-game-search).
 
 ## Files
 
@@ -64,13 +64,17 @@ and prices is in [`no-ads-game-search`](../no-ads-game-search/).
 
 Open an issue with the app and a link to its store page, or write to mobile.support@zhukovskyi.space.
 
+## Copies
+
+[Zenodo (DOI)](https://doi.org/10.5281/zenodo.25680529), [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/no-ads-search-seven-countries), [Hugging Face](https://huggingface.co/datasets/dredeveloper/no-ads-search-seven-countries)
+
 ## Version
 
 1.0.0, 2026-12-27.
 
 ## How to cite
 
-> Zhukovskyi, A. (2026). Does adding “no ads” to a Google Play search help? 3,203 results in seven countries (Version 1.0.0) [Data set]. Dre Dev. https://github.com/andronaft/dredev-open-data/tree/main/no-ads-search-seven-countries
+> Zhukovskyi, A. (2026). Does adding “no ads” to a Google Play search help? 3,203 results in seven countries (Version 1.0.0) [Data set]. Dre Dev. https://doi.org/10.5281/zenodo.25680529
 
 ## Licence
 

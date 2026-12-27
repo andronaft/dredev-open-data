@@ -20,6 +20,9 @@ calculators at [zhukovskyi.space/calculators](https://zhukovskyi.space/calculato
 | [`seawater-salinity-specific-gravity`](seawater-salinity-specific-gravity/) | 91 | Seawater salinity to specific gravity (EOS-80) | [page](https://zhukovskyi.space/calculators/aquarium/salinity-to-specific-gravity.html) | [10.5281/zenodo.24547081](https://doi.org/10.5281/zenodo.24547081) |
 | [`shift-rota-patterns`](shift-rota-patterns/) | 13 | Shift rota patterns: hours and days off | [page](https://zhukovskyi.space/calculators/shifts/) | [10.5281/zenodo.24547071](https://doi.org/10.5281/zenodo.24547071) |
 | [`vpd-table`](vpd-table/) | 273 | VPD table: 15–35 °C × 30–90 % RH (FAO-56) | [page](https://zhukovskyi.space/calculators/hydroponics/vpd-chart.html) | [10.5281/zenodo.24547085](https://doi.org/10.5281/zenodo.24547085) |
+| [`no-ads-game-search`](no-ads-game-search/) | 903 | Games “without ads” in store search | [page](https://zhukovskyi.space/blog/phone-games-without-ads-for-older-parents/) | [10.5281/zenodo.25680525](https://doi.org/10.5281/zenodo.25680525) |
+| [`no-ads-search-seven-countries`](no-ads-search-seven-countries/) | 3,203 | “No ads” in Google Play search, seven countries | [page](https://zhukovskyi.space/blog/does-searching-no-ads-work-on-google-play/) | [10.5281/zenodo.25680529](https://doi.org/10.5281/zenodo.25680529) |
+| [`durak-odds`](durak-odds/) | 20 | Durak odds by seat and trumps | [page](https://zhukovskyi.space/blog/how-to-play-durak/) | [10.5281/zenodo.25680531](https://doi.org/10.5281/zenodo.25680531) |
 
 Each folder has a README (columns, units, sources, limits, how to cite), `CITATION.cff`, `LICENSE.md` and the data in
 `data/`. Each dataset is also on Zenodo with its own DOI; the links are in its README.

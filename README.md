@@ -9,7 +9,7 @@ calculators at [zhukovskyi.space/calculators](https://zhukovskyi.space/calculato
 |---|---|---|---|---|
 | [`refrigerant-pt`](refrigerant-pt/) | 883 | Refrigerant PT tables: 22 refrigerants | [page](https://zhukovskyi.space/calculators/hvac/refrigerant-pt-data.html) | [10.5281/zenodo.24545607](https://doi.org/10.5281/zenodo.24545607) |
 | [`refrigerant-gwp-safety`](refrigerant-gwp-safety/) | 22 | Refrigerant GWP, ODP and safety class (US EPA) | [page](https://zhukovskyi.space/calculators/hvac/pt-chart/) | [10.5281/zenodo.24545617](https://doi.org/10.5281/zenodo.24545617) |
-| [`hidden-data-after-conversion`](hidden-data-after-conversion/) | 111 | What stays hidden in files after common tools: GPS, comments, deleted pages | [page](https://zhukovskyi.space/tools/fileforge/guides/#tests) | after the page is live |
+| [`hidden-data-after-conversion`](hidden-data-after-conversion/) | 111 | What stays hidden in files after common tools: GPS, comments, deleted pages | [page](https://zhukovskyi.space/blog/what-converters-leave-in-your-files/) | after the page is live |
 | [`converter-file-retention`](converter-file-retention/) | 14 | How long online file converters keep uploaded files | [page](https://zhukovskyi.space/blog/how-long-converters-keep-files/) | after the page is live |
 | [`nec-edition-by-state`](nec-edition-by-state/) | 52 | NEC edition in force by US state (2026) | [page](https://zhukovskyi.space/calculators/electrical/nec-edition-by-state.html) | [10.5281/zenodo.24545613](https://doi.org/10.5281/zenodo.24545613) |
 | [`awg-to-mm2`](awg-to-mm2/) | 20 | AWG and kcmil to mm²: sizes and resistance | [page](https://zhukovskyi.space/calculators/electrical/awg-to-mm2.html) | [10.5281/zenodo.24545621](https://doi.org/10.5281/zenodo.24545621) |

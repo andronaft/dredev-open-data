@@ -9,7 +9,7 @@ authors:
     given-names: "Andrii"
     website: "https://zhukovskyi.space/"
 license: CC-BY-4.0
-url: "https://zhukovskyi.space/tools/fileforge/guides/#tests"
+url: "https://zhukovskyi.space/blog/what-converters-leave-in-your-files/"
 repository: "https://github.com/andronaft/dredev-open-data/tree/main/hidden-data-after-conversion"
 abstract: "111 results of 10 hands-on tests: a file with invented private data (GPS coordinates, author, comments, hidden rows and slides, a deleted page, a cropped margin) went through 24 services, programs and system components, and the result was read to see what is still in it. One small file and one run each, default settings, 27 December 2026."
 keywords:

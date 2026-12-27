@@ -3,7 +3,7 @@
  "version": "1.0.0",
  "tested": "2026-12-27",
  "license": "CC-BY-4.0",
- "url": "https://zhukovskyi.space/tools/fileforge/guides/#tests",
+ "url": "https://zhukovskyi.space/blog/what-converters-leave-in-your-files/",
  "rows": [
   {
    "test": "pdf-delete-page",

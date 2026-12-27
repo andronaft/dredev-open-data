@@ -59,7 +59,7 @@ Do you get another result? Open an issue with the tool, the date and, if you can
 
 ## Related
 
-- Pages: [https://zhukovskyi.space/tools/fileforge/guides/#tests](https://zhukovskyi.space/tools/fileforge/guides/#tests)
+- Pages: [https://zhukovskyi.space/blog/what-converters-leave-in-your-files/](https://zhukovskyi.space/blog/what-converters-leave-in-your-files/)
 - Copies of this dataset: [GitHub](https://github.com/andronaft/dredev-open-data/tree/main/hidden-data-after-conversion)
 
 ## Version
